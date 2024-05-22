@@ -46,7 +46,7 @@ echo "$json_data" | jq -c '.[]' | while read -r entry; do
         # Check and replace the old lifter in entries.csv
         if grep -q "$old_lifter" "$entries_csv_path"; then
             log "Replacing '$old_lifter' with '$new_lifter' in $entries_csv_path"
-            sed -i "s/$old_lifter/$new_lifter/g" "$entries_csv_path"
+            sed -i '' "s|$old_lifter|$new_lifter|g" "$entries_csv_path"
             log "Update completed for $entries_csv_path"
         else
             error_log "'$old_lifter' not found in $entries_csv_path. SOMETHING WENT WRONG."
