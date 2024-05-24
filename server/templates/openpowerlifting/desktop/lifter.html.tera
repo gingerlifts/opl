@@ -44,7 +44,7 @@
 
     <table>
       <thead><tr>
-        <th>Input</th>
+        <th>Actual name (and #?)</th>
         <th>{{strings.columns.place}}</th>
         <th>{{strings.columns.federation}}</th>
         <th>{{strings.columns.date}}</th>
@@ -112,7 +112,7 @@
       </tbody>
     </table>
 
-    <button id="export-button">Export Input</button>
+    <button id="export-button">Export name changes</button>
 
   </div>
 
@@ -124,14 +124,14 @@
         textInputs.forEach(function(input) {
             if (input.value.trim() !== '') {
                 var row = input.closest('tr');
-                var lifterName = document.querySelector('h1 span').innerText;
+                var oldLifterName = document.querySelector('h1 span').innerText;
                 var meetName = row.cells[5].innerText;
                 var meetDate = row.cells[3].innerText;
                 var rowData = {
-                    lifter: lifterName,
-                    input: input.value,
-                    meetname: meetName,
-                    meetdate: meetDate
+                    oldLifterName: oldLifterName,
+                    newLifterName: input.value,
+                    meetName: meetName,
+                    meetDate: meetDate
                 };
                 inputData.push(rowData);
             }
@@ -140,7 +140,7 @@
         var dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(inputData));
         var downloadAnchorNode = document.createElement('a');
         downloadAnchorNode.setAttribute("href", dataStr);
-        downloadAnchorNode.setAttribute("download", "input_data.json");
+        downloadAnchorNode.setAttribute("download", "disambiguation_data.json");
         document.body.appendChild(downloadAnchorNode); // required for firefox
         downloadAnchorNode.click();
         downloadAnchorNode.remove();
