@@ -1,5 +1,5 @@
 Place,Name,BirthYear,Team,BodyweightKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Event,TotalKg,WeightClassKg,Equipment,Sex,BirthDate,Division
-1,Szebenyi Gergõ,2005,BelmeCegl,53.4,110.0,120.0,-130.0,120.0,B,120.0,59,Raw,M,,Open
+1,Szebenyi Gergő,2005,BelmeCegl,53.4,110.0,120.0,-130.0,120.0,B,120.0,59,Raw,M,,Open
 2,Sajben Dániel,2006,BcsSúlySza,58.5,85.0,90.0,95.0,95.0,B,95.0,59,Raw,M,,Open
 3,Lõkös Norbert,2000,Mérk SE,55.8,75.0,80.0,-85.0,80.0,B,80.0,59,Raw,M,,Open
 4,Freund József,2009,Mérk SE,53.0,55.0,60.0,65.0,65.0,B,65.0,59,Raw,M,,Open
@@ -41,7 +41,7 @@ Place,Name,BirthYear,Team,BodyweightKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,E
 2,Gerencsér Éva Kincsõ,1997,RozsomákSE,75.0,67.5,-70.0,-70.0,67.5,B,67.5,76,Raw,F,,Open
 3,Bartos Krisztina,1989,Fortius SE,72.5,55.0,57.5,-60.0,57.5,B,57.5,76,Raw,F,,Open
 1,Schneider Erzsébet,1965,BcsSúlySza,82.4,65.0,-70.0,70.0,70.0,B,70.0,84,Raw,F,,Open
-2,Ujvári Dóra,2002,Wolf SE,77.8,65.0,-70.0,-70.0,65.0,B,65.0,84,Raw,F,,Open
+2,Újvári Dóra,2002,Wolf SE,77.8,65.0,-70.0,-70.0,65.0,B,65.0,84,Raw,F,,Open
 3,Belme Barbara,2005,BelmeCegl,83.8,55.0,60.0,-65.0,60.0,B,60.0,84,Raw,F,,Open
 1,Szabó Ágnes,1988,BcsSúlySza,115.5,135.0,142.5,147.5,147.5,B,147.5,84+,Raw,F,,Open
 2,Lovas Mónika,1994,BcsSúlySza,127.0,120.0,127.5,-132.5,127.5,B,127.5,84+,Raw,F,,Open
