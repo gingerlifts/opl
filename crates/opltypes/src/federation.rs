@@ -861,6 +861,11 @@ pub enum Federation {
     LPF,
 
     /// Unaffiliated meets held in Malaysia.
+    #[serde(rename = "Madagascar-UA")]
+    #[strum(to_string = "Madagascar-UA", serialize = "madagascar-ua")]
+    MadagascarUA,
+
+    /// Unaffiliated meets held in Malaysia.
     #[serde(rename = "Malaysia-UA")]
     #[strum(to_string = "Malaysia-UA", serialize = "malaysia-ua")]
     MalaysiaUA,
@@ -1050,6 +1055,10 @@ pub enum Federation {
     /// Polska Liga Trójboju RAW, unaffiliated.
     #[strum(to_string = "PLTRAW", serialize = "pltraw")]
     PLTRAW,
+
+    /// Powerlifting United, forked from WRPF-USA.
+    #[strum(to_string = "PLU", serialize = "plu")]
+    PLU,
 
     /// Powerlifting zveza Slovenije, IPF.
     #[strum(to_string = "PLZS", serialize = "plzs")]
@@ -2158,6 +2167,7 @@ impl Federation {
             Federation::LJTF => FULLY_TESTED,
             Federation::LMP => false,
             Federation::LPF => FULLY_TESTED,
+            Federation::MadagascarUA => false,
             Federation::MalaysiaUA => false,
             Federation::MaltaPA => FULLY_TESTED,
             Federation::ManxPL => FULLY_TESTED,
@@ -2206,6 +2216,7 @@ impl Federation {
             Federation::PLRD => FULLY_TESTED,
             Federation::PLSS => FULLY_TESTED,
             Federation::PLTRAW => false,
+            Federation::PLU => false,
             Federation::PLZS => FULLY_TESTED,
             Federation::PNGPF => FULLY_TESTED,
             Federation::PolandUA => false,
@@ -2604,6 +2615,7 @@ impl Federation {
             Federation::LJTF => Some(Country::Lithuania),
             Federation::LMP => Some(Country::Mexico),
             Federation::LPF => Some(Country::Latvia),
+            Federation::MadagascarUA => Some(Country::Madagascar),
             Federation::MalaysiaUA => Some(Country::Malaysia),
             Federation::MaltaPA => Some(Country::Malta),
             Federation::ManxPL => Some(Country::IsleOfMan),
@@ -2652,6 +2664,7 @@ impl Federation {
             Federation::PLRD => Some(Country::DominicanRepublic),
             Federation::PLSS => Some(Country::Serbia),
             Federation::PLTRAW => Some(Country::Poland),
+            Federation::PLU => Some(Country::USA),
             Federation::PLZS => Some(Country::Slovenia),
             Federation::PNGPF => Some(Country::PapuaNewGuinea),
             Federation::PolandUA => Some(Country::Poland),
@@ -3117,6 +3130,7 @@ impl Federation {
             Federation::LJTF => Some(Federation::IPF),
             Federation::LMP => Some(Federation::IPL),
             Federation::LPF => Some(Federation::IPF),
+            Federation::MadagascarUA => None,
             Federation::MalaysiaUA => None,
             Federation::MaltaPA => Some(Federation::IPF),
             Federation::ManxPL => Some(Federation::IPF),
@@ -3178,6 +3192,7 @@ impl Federation {
             Federation::PLRD => Some(Federation::IPF),
             Federation::PLSS => Some(Federation::IPF),
             Federation::PLTRAW => None,
+            Federation::PLU => None,
             Federation::PLZS => Some(Federation::IPF),
             Federation::PNGPF => Some(Federation::IPF),
             Federation::PolandUA => None,
@@ -3677,6 +3692,7 @@ impl Federation {
             Federation::LJTF => Federation::ipf_rules_on(date),
             Federation::LMP => Federation::ipl_rules_on(date),
             Federation::LPF => Federation::ipf_rules_on(date),
+            Federation::MadagascarUA => PointsSystem::Dots,
             Federation::MalaysiaUA => PointsSystem::Wilks,
             Federation::MaltaPA => Federation::ipf_rules_on(date),
             Federation::ManxPL => Federation::ipf_rules_on(date),
@@ -3733,6 +3749,7 @@ impl Federation {
             Federation::PLRD => Federation::ipf_rules_on(date),
             Federation::PLSS => Federation::ipf_rules_on(date),
             Federation::PLTRAW => PointsSystem::Dots,
+            Federation::PLU => PointsSystem::Dots,
             Federation::PLZS => Federation::ipf_rules_on(date),
             Federation::PNGPF => Federation::ipf_rules_on(date),
             Federation::PolandUA => PointsSystem::Wilks,
