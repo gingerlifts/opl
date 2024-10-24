@@ -96,7 +96,7 @@ Place,Name,Sex,BirthDate,BirthYear,Age,Country,State,Equipment,Division,Bodyweig
 1,Adrian Smith #2,M,,1995,29,England,,Single-ply,Open,102.6,105,,,,,220,227.5,232.5,232.5,,,,,232.5,B
 2,Thomas Morgan #1,M,,1996,28,Wales,,Single-ply,Open,91.5,93,,,,,222.5,230,-240,230,,,,,230,B
 1,Pranjal Rathore,M,,1998,26,India,,Single-ply,Open,57.85,59,,,,,140,142.5,147.5,147.5,,,,,147.5,B
-3,James Taylor #1,M,,1998,26,England,,Single-ply,Open,91.45,93,,,,,205,-215,-215,205,,,,,205,B
+3,James Taylor #10,M,,1998,26,England,,Single-ply,Open,91.45,93,,,,,205,-215,-215,205,,,,,205,B
 1,Joseph Shaw,M,,1998,26,England,,Single-ply,Open,116.3,120,,,,,-255,-255,255,255,,,,,255,B
 1,Divyanshu Anand,M,,2001,23,India,,Single-ply,Juniors,138.4,120+,,,,,-200,200,230,230,,,,,230,B
 1,Adam McAlpine,M,,2001,23,N.Ireland,,Single-ply,Juniors,87.05,93,,,,,230,-242.5,-242.5,230,,,,,230,B
@@ -237,7 +237,7 @@ DQ,Joanne Laird,F,,1972,52,England,,Single-ply,Masters 2,135.4,84+,,,,,-155,-155
 2,Matthew Martynyszyn,M,,1990,34,England,,Single-ply,Open,126.6,120+,275,-295,295,295,175,185,-200,185,255,272.5,285,285,765,SBD
 2,Uvindu Jayasinghe,M,,1996,28,Sri Lanka,,Single-ply,Open,103.7,105,275,290,-305,290,160,170,177.5,177.5,275,290,302.5,302.5,770,SBD
 1,Muhammad Nooh Dastgir Butt,M,,1998,26,Pakistan,,Single-ply,Open,184,120+,340,-360,,340,200,210,-215,210,290,300,,300,850,SBD
-1,James Taylor #1,M,,1998,26,England,,Single-ply,Open,93,93,165,-177.5,-227.5,165,200,210,215,215,220,232.5,-240,232.5,612.5,SBD
+1,James Taylor #10,M,,1998,26,England,,Single-ply,Open,93,93,165,-177.5,-227.5,165,200,210,215,215,220,232.5,-240,232.5,612.5,SBD
 1,Joseph Shaw,M,,1998,26,England,,Single-ply,Open,115.65,120,265,280,292.5,292.5,250,260,-270,260,225,240,247.5,247.5,800,SBD
 3,Thomas Shaw,M,,2000,24,England,,Single-ply,Open,96.5,105,275,290,305,305,190,205,215,215,230,247.5,-255,247.5,767.5,SBD
 1,Sheik Abdulla S,M,,2001,23,India,,Single-ply,Juniors,57.7,59,185,210,-238,210,107.5,115,125,125,170,200,205,205,540,SBD
@@ -431,7 +431,7 @@ DQ,Ruth Moore,F,,1988,36,N.Ireland,,Raw,Open,61.75,63,-145,145,-150,145,-72.5,-7
 4,Angela Lauder,F,,1970,54,Scotland,,Raw,Masters 2,83.85,84,115,120,125,125,75,80,82.5,82.5,145,157.5,-167.5,157.5,365,SBD
 1,Lisa Herrington,F,,1971,53,Scotland,,Raw,Masters 2,82.15,84,142.5,150,157.5,157.5,77.5,82.5,-85,82.5,182.5,195,-200,195,435,SBD
 5,Senga Dent,F,,1972,52,Scotland,,Raw,Masters 2,112,84+,127.5,137.5,147.5,147.5,62.5,70,-80,70,125,140,-160,140,357.5,SBD
-1,Pamela Sainsbury,F,,1973,51,Scotland,,Raw,Masters 2,65.05,69,107.5,112.5,-117.5,112.5,60,62.5,65,65,140,150,-157.5,150,327.5,SBD
+1,Pam Sainsbury,F,,1973,51,Scotland,,Raw,Masters 2,65.05,69,107.5,112.5,-117.5,112.5,60,62.5,65,65,140,150,-157.5,150,327.5,SBD
 1,Elisabeth Barry,F,,1973,51,South Africa,,Raw,Masters 2,46.9,47,65,75,82.5,82.5,32.5,35,37.5,37.5,80,95,105,105,225,SBD
 6,Elizabeth Hill,F,,1973,51,Scotland,,Raw,Masters 2,60.9,63,87.5,95,100,100,50,55,57.5,57.5,100,110,-115,110,267.5,SBD
 3,Karen Fender,F,,1974,50,Scotland,,Raw,Masters 2,61.25,63,90,100,110,110,40,45,-47.5,45,135,142.5,145,145,300,SBD
