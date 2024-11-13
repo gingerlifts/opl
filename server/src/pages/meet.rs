@@ -575,6 +575,7 @@ fn make_tables_by_points<'db>(
     });
 
     // Select the best entry (by Wilks score) for each group
+    // FIXME: This should use the current PointsSystem, not Wilks.
     let mut entries: Vec<&opldb::Entry> = groups
         .into_iter()
         .map(|((_lifter_id, _adjusted_equipment), group)| {
