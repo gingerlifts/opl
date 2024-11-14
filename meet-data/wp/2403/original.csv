@@ -3,7 +3,7 @@ OPL Format v1 (OpenLifter 1.4),Submit by email:,issues@openpowerlifting.org,,,,,
 Federation,Date,MeetCountry,MeetState,MeetTown,MeetName,Formula,,,,,,,,,,,,,,,,,,,
 World Powerlifting,2024/10/11,Australia,NSW,Sydney,World Powerlifting Championships,Wilks2020,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,
-Place,Name,Sex,BirthDate,Age,Country,Equipment,Division,BodyweightKg,WeightClassKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Best3DeadliftKg,TotalKg,Points,Event,Team
+Place,Name,Sex,BirthDate,Age,Country,Equipment,Division,BodyweightKg,WeightClassKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Best3DeadliftKg,TotalKg,Wilks2020,Event,Country
 1,Archita Shirodkar,F,2005/02/10,19,INDIA,Sleeves,J19-23,62.1,64,105,115,120,120,60,65,-71,65,115,125,132,132,317,408.97,SBD,INDIA
 2,Lalita Gadeanang,F,2004/10/10,20,NAURU,Sleeves,J19-23,61,64,100,110,115,115,45,55,57,57,110,125,-130,125,297,387.55,SBD,NAURU
 1,Joelie Scott,F,2004/05/09,20,NEW ZEALAND,Sleeves,J19-23,70.85,72,130,135,140,140,82,87,-90,87,145,155,163,163,390,466.71,SBD,NEW ZEALAND
