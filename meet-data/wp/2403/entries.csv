@@ -68,11 +68,11 @@ Place,Name,Sex,BirthDate,Age,Country,Equipment,Division,BodyweightKg,WeightClass
 1,Archita Shorodkar,F,2005/02/10,19,INDIA,Sleeves,Open,62.75,64,,,,,-60,65,70,70,,,,,70,B,INDIA
 1,Lidia Paul,F,1972/04/08,52,SRI LANKA,Sleeves,M50-54,97.15,100,,,,,-35,40,50,50,,,,,50,B,SRI LANKA
 1,Archita Shorodkar,F,2005/02/10,19,INDIA,Multi-ply,J19-23,62.75,64,,,,,75,80,-83,80,,,,,80,B,INDIA
-1,Archita Shorodkar,F,2005/02/10Multi-ply,Open,62.75,64,,,,,75,80,-83,80,,,,,80,B,INDIA
-1,Archita Shorodkar,F,2005/02/10Sleeves,J19-23,62.75,64,,,,,,,,,125,,,125,125,D,INDIA
-1,Archita Shorodkar,F,2005/02/10Sleeves,Open,62.75,64,,,,,,,,,125,,,125,125,D,INDIA
-1,Archita Shorodkar,F,2005/02/10Multi-ply,J19-23,62.75,64,,,,,,,,,135,140,145,145,145,D,INDIA
-1,Archita Shorodkar,F,2005/02/10Multi-ply,Open,62.75,64,,,,,,,,,135,140,145,145,145,D,INDIA
+1,Archita Shorodkar,F,2005/02/10,19,INDIA,Multi-ply,Open,62.75,64,,,,,75,80,-83,80,,,,,80,B,INDIA
+1,Archita Shorodkar,F,2005/02/10,19,INDIA,Sleeves,J19-23,62.75,64,,,,,,,,,125,,,125,125,D,INDIA
+1,Archita Shorodkar,F,2005/02/10,19,INDIA,Sleeves,Open,62.75,64,,,,,,,,,125,,,125,125,D,INDIA
+1,Archita Shorodkar,F,2005/02/10,19,INDIA,Multi-ply,J19-23,62.75,64,,,,,,,,,135,140,145,145,145,D,INDIA
+1,Archita Shorodkar,F,2005/02/10,19,INDIA,Multi-ply,Open,62.75,64,,,,,,,,,135,140,145,145,145,D,INDIA
 1,Jiarui Cao,M,2001/10/24,22,CHINA,Sleeves,J19-23,66.75,69,200,210,216,216,152,158,160,160,220,-235,-235,220,596,SBD,CHINA
 2,Yameow Kepae,M,2004/03/22,20,NAURU,Sleeves,J19-23,66.95,69,-215,215,-227,215,115,120,-125,120,195,-200,200,200,535,SBD,NAURU
 1,KD Dabwido,M,2004/08/01,20,NAURU,Sleeves,J19-23,74,77,-210,-210,210,210,130,136,-140,136,205,215,220,220,566,SBD,NAURU
