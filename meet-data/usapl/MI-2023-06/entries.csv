@@ -1,5 +1,5 @@
 Place,Name,Sex,Event,Division,WeightClassKg,Equipment,BirthYear,Team,State,BodyweightKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Best3DeadliftKg,TotalKg,Age,BirthDate
-1,Anthony Jones,M,B,M-M2b,90,Single-ply,1965,,MI,88.6,,,,,145,150,155,155,,,,,155,,
+1,Anthony Jones #12,M,B,M-M2b,90,Single-ply,1965,,MI,88.6,,,,,145,150,155,155,,,,,155,,
 1,Carlo E Melendez,M,B,M-O,82.5,Single-ply,1983,,MI,82.5,,,,,125,-195,-205,125,,,,,125,,
 1,John Curtin,M,B,MR-M4a,100,Raw,1949,,MI,99.7,,,,,75,80,85,85,,,,,85,,
 1,Andy Carter,M,B,MR-O,140,Raw,1985,,MI,126.7,,,,,197.5,207.5,212.5,212.5,,,,,212.5,,
@@ -13,7 +13,7 @@ Place,Name,Sex,Event,Division,WeightClassKg,Equipment,BirthYear,Team,State,Bodyw
 1,Abbigale McClellan,F,SBD,FR-O,52,Raw,2008,,MI,49.4,42.5,50,57.5,57.5,-35,35,40,40,80,85,92.5,92.5,190,,
 1,Rayna Mata,F,SBD,FR-O,60,Raw,2001,,MI,60,97.5,105,110,110,72.5,75,77.5,77.5,132.5,137.5,142.5,142.5,330,,
 1,Keara Wilson,F,SBD,FR-O,75,Raw,1996,,MI,73.4,182.5,192.5,202.5,202.5,112.5,120,-122.5,120,192.5,205,-217.5,205,527.5,,
-2,Mckenna Rybka,F,SBD,FR-O,75,Raw,1997,Bress and Barbell,MI,72.1,140,147.5,155,155,90,95,100,100,145,155,-160,155,410,,
+2,McKenna Rybka,F,SBD,FR-O,75,Raw,1997,Bress and Barbell,MI,72.1,140,147.5,155,155,90,95,100,100,145,155,-160,155,410,,
 3,McKenna Daulton,F,SBD,FR-O,75,Raw,1996,,MI,73.7,130,132.5,142.5,142.5,77.5,85,-92.5,85,140,150,160,160,387.5,,
 1,Nicolette Zeigler,F,SBD,FR-O,90,Raw,1994,,MI,89.2,195,202.5,210,210,115,120,-125,120,220,230,235,235,565,,
 1,Jenna Spence,F,SBD,FR-O,100,Raw,2007,,MI,98.1,125,-137.5,142.5,142.5,57.5,70,77.5,77.5,137.5,160,170,170,390,,

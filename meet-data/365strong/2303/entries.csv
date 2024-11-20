@@ -9,18 +9,18 @@ Place,Name,Sex,BirthDate,Age,Country,State,Equipment,Division,BodyweightKg,Weigh
 1,Kristen Smith #6,F,1997-11-15,25,USA,NC,Wraps,N-X,84.8,90,147.5,152.5,157.5,,157.5,65,70,72.5,,72.5,137.5,145,160,,160,390,SBD,Nebobarbell
 1,Katy Silvers,F,1981-06-08,41,USA,NC,Wraps,O-T,105.4,110,145,157.5,177.5,,177.5,67.5,77.5,80,,80,142.5,157.5,-182.5,,157.5,415,SBD,Nebobarbell
 1,Kristen Smith #6,F,1997-11-15,25,USA,NC,Wraps,O-U,84.8,90,147.5,152.5,157.5,,157.5,65,70,72.5,,72.5,137.5,145,160,,160,390,SBD,Nebobarbell
-1,Anika Harper,F,1980-04-03,42,USA,NC,Single-ply,M1-U,95.8,100,,,,,,110,115,117.5,,117.5,137.5,155,167.5,,167.5,285,BD,Nebobarbell
-1,Anika Harper,F,1980-04-03,42,USA,NC,Single-ply,O-U,95.8,100,,,,,,110,115,117.5,,117.5,137.5,155,167.5,,167.5,285,BD,Nebobarbell
+1,Anika Harper,F,1980-04-03,42,USA,NC,Single-ply,M1-T,95.8,100,,,,,,110,115,117.5,,117.5,137.5,155,167.5,,167.5,285,BD,Nebobarbell
+1,Anika Harper,F,1980-04-03,42,USA,NC,Single-ply,O-T,95.8,100,,,,,,110,115,117.5,,117.5,137.5,155,167.5,,167.5,285,BD,Nebobarbell
 1,Shelley Yates,F,1975-07-19,47,USA,NC,Unlimited,M2-U,91.9,100,,,,,,172.5,182.5,190,,190,177.5,190,-207.5,,190,380,BD,Nebobarbell
 1,Shelley Yates,F,1975-07-19,47,USA,NC,Unlimited,O-U,91.9,100,,,,,,172.5,182.5,190,,190,177.5,190,-207.5,,190,380,BD,Nebobarbell
 1,Linsey Eudy,F,1986-06-27,36,USA,NC,Raw,O-U,88.6,90,,,,,,87.5,97.5,-100,,97.5,,,,,,97.5,B,
 1,Linsey Eudy,F,1986-06-27,36,USA,NC,Raw,S-U,88.6,90,,,,,,87.5,97.5,-100,,97.5,,,,,,97.5,B,
-1,Anika Harper,F,1980-04-03,42,USA,NC,Single-ply,M1-U,95.8,100,,,,,,110,115,117.5,,117.5,,,,,,117.5,B,Nebobarbell
-1,Anika Harper,F,1980-04-03,42,USA,NC,Single-ply,O-U,95.8,100,,,,,,110,115,117.5,,117.5,,,,,,117.5,B,Nebobarbell
+1,Anika Harper,F,1980-04-03,42,USA,NC,Single-ply,M1-T,95.8,100,,,,,,110,115,117.5,,117.5,,,,,,117.5,B,Nebobarbell
+1,Anika Harper,F,1980-04-03,42,USA,NC,Single-ply,O-T,95.8,100,,,,,,110,115,117.5,,117.5,,,,,,117.5,B,Nebobarbell
 1,Melissa Smith #1,F,1974-08-28,48,USA,NC,Unlimited,M2-U,64.3,67.5,,,,,,102.5,127.5,137.5,,137.5,,,,,,137.5,B,Nebobarbell
 1,Melissa Smith #1,F,1974-08-28,48,USA,NC,Unlimited,O-U,64.3,67.5,,,,,,102.5,127.5,137.5,,137.5,,,,,,137.5,B,Nebobarbell
-1,Anika Harper,F,1980-04-03,42,USA,NC,Single-ply,M1-U,95.8,100,,,,,,,,,,,137.5,155,167.5,,167.5,167.5,D,Nebobarbell
-1,Anika Harper,F,1980-04-03,42,USA,NC,Single-ply,O-U,95.8,100,,,,,,,,,,,137.5,155,167.5,,167.5,167.5,D,Nebobarbell
+1,Anika Harper,F,1980-04-03,42,USA,NC,Single-ply,M1-T,95.8,100,,,,,,,,,,,137.5,155,167.5,,167.5,167.5,D,Nebobarbell
+1,Anika Harper,F,1980-04-03,42,USA,NC,Single-ply,O-T,95.8,100,,,,,,,,,,,137.5,155,167.5,,167.5,167.5,D,Nebobarbell
 1,Garrett Ratliff,M,2002-11-25,20,USA,NC,Raw,J-T,85.9,90,150,165,170,,170,95,-100,100,,100,192.5,212.5,227.5,,227.5,497.5,SBD,ESP
 1,Antonio Lopez,M,2000-09-07,22,USA,NC,Raw,J-T,123.6,125,220,235,245,,245,160,170,-175,,170,247.5,260,-267.5,,260,675,SBD,1776 Fitness Group
 1,Mark Robbins,M,2001-03-20,21,USA,NC,Raw,J-T,126.2,140,225,235,247.5,,247.5,170,180,-182.5,,180,230,242.5,250,,250,677.5,SBD,ESP
@@ -32,7 +32,7 @@ Place,Name,Sex,BirthDate,Age,Country,State,Equipment,Division,BodyweightKg,Weigh
 1,Christopher Jones #11,M,1983-05-24,39,USA,NC,Raw,S-T,108,110,215,227.5,235,,235,160,167.5,172.5,,172.5,260,272.5,277.5,282.5,277.5,685,SBD,Train365
 1,Tate Manning,M,2008-01-24,15,USA,NC,Raw,T1-X,65,67.5,132.5,142.5,150,,150,102.5,110,,,110,147.5,157.5,162.5,,162.5,422.5,SBD,Olympus 365
 1,Dustin Spencer,M,2008-01-28,15,USA,NC,Raw,T1-X,78.2,82.5,102.5,107.5,110,,110,62.5,65,72.5,,72.5,145,152.5,160,,160,342.5,SBD,
-1,Francisco Martinez,M,2004-09-10,18,USA,NC,Raw,T3-X,88.7,90,185,197.5,207.5,,207.5,107.5,115,122.5,,122.5,192.5,207.5,225,235,225,555,SBD,Bullhead Barbell
+1,Francisco Hernandez Martinez,M,2004-09-10,18,USA,NC,Raw,T3-X,88.7,90,185,197.5,207.5,,207.5,107.5,115,122.5,,122.5,192.5,207.5,225,235,225,555,SBD,Bullhead Barbell
 1,Zechariah Smith,M,1999-12-11,23,USA,NC,Wraps,J-U,89.1,90,272.5,-282.5,-282.5,,272.5,177.5,182.5,187.5,,187.5,235,242.5,247.5,,247.5,707.5,SBD,Nebobarbell
 1,Philip Love,M,1978-04-02,44,USA,NC,Wraps,M1-T,108,110,227.5,240,250,,250,195,210,-220,,210,227.5,260,272.5,282.5,272.5,732.5,SBD,Train365
 1,Joshua Jeffries,M,1982-03-14,40,USA,NC,Wraps,M1-U,108.7,110,185,205,-217.5,,205,110,120,130,,130,192.5,205,-215,,205,540,SBD,House of Power
@@ -63,8 +63,9 @@ DQ,Stephen Lane #1,M,1988-02-25,35,USA,SC,Multi-ply,S-U,124.2,125,,,,,,-420,-420
 1,Seth Tolbert,M,1996-09-25,26,USA,NC,Unlimited,O-U,92.75,100,,,,,,250,-275,-275,,250,,,,,,250,B,ESP
 1,Jonah Brooks,M,2002-08-22,20,USA,NC,Raw,J-T,118.5,125,,,,,,,,,,,250,275,-295,,275,275,D,Muzz's Gym
 1,James Meacham,M,1980-06-25,42,USA,NC,Raw,M1-U,87.9,90,,,,,,,,,,,257.5,-275,-275,,257.5,257.5,D,
-1,Oliver George,M,1967-02-03,56,USA,VA,Raw,M4-T,113.8,125,,,,,,,,,,,145,185,205,227.5,205,205,D,
-1,Oliver George,M,1967-02-03,56,USA,VA,Raw,MPF-T,113.8,125,,,,,,,,,,,145,185,205,227.5,205,205,D,
+1,Oliver C George,M,1967-02-03,56,USA,VA,Raw,M4-T,113.8,125,,,,,,,,,,,145,185,205,227.5,205,205,D,
+1,Oliver C George,M,1967-02-03,56,USA,VA,Raw,MPF-T,113.8,125,,,,,,,,,,,145,185,205,227.5,205,205,D,
+1,Oliver C George,M,1967-02-03,56,USA,VA,Raw,O-T,113.8,125,,,,,,,,,,,145,185,205,227.5,205,205,D,
 1,James Meacham,M,1980-06-25,42,USA,NC,Raw,O-U,87.9,90,,,,,,,,,,,257.5,-275,-275,,257.5,257.5,D,
 1,Landon Efird,M,1993-06-08,29,USA,NC,Raw,O-U,163.38,140+,,,,,,,,,,,352.5,367.5,,,367.5,367.5,D,Lifters Gym
 1,Mitchell Gelb,M,2001-04-18,21,USA,SC,Single-ply,J-U,87.2,90,,,,,,,,,,,165,182.5,195,,195,195,D,

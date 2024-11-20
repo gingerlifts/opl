@@ -2,7 +2,7 @@ WeightClassKg,Division,Equipment,Place,Name,BodyweightKg,Best3SquatKg,Best3Bench
 56,Amateur Teen 14-15,Multi-ply,1,Josh Parrish,,136.08,61.23,120.2,,,,317.51,M,SBD
 52,Amateur Teen 14-15,Multi-ply,1,Tom Hardardt,,124.74,49.9,124.74,,,,299.37,M,SBD
 67.5,Amateur Teen 14-15,Multi-ply,1,Ryan Brands,,129.27,65.77,129.27,,,,324.32,M,SBD
-67.5,Amateur Juniors 20-23,Wraps,1,Michael O'Brien,,139.48,104.33,165.56,142.88,,170.1,409.37,M,SBD
+67.5,Amateur Juniors 20-23,Wraps,1,Michael O'Brien #3,,139.48,104.33,165.56,142.88,,170.1,409.37,M,SBD
 90,Amateur Juniors 20-23,Multi-ply,DQ,Chris Romanow,,306.17,215.46,,,,,,M,SBD
 100,Amateur Juniors 20-23,Wraps,1,DJ Bognar,,170.1,136.08,204.12,,,,510.29,M,SBD
 90,Amateur Open,Multi-ply,1,Paul Tongiani,,224.53,170.1,231.33,,,,625.96,M,SBD
@@ -16,7 +16,7 @@ WeightClassKg,Division,Equipment,Place,Name,BodyweightKg,Best3SquatKg,Best3Bench
 82.5,Pro Masters 50-54,Multi-ply,1,Fred Piermattei,,319.78,222.26,249.48,,,,791.52,M,SBD
 125,Pro Masters 65-69,Multi-ply,1,Dan Reph,,226.8,95.25,208.65,,,,530.7,M,SBD
 67.5,Pro Masters 70-74,Multi-ply,1,Fred Glass,,158.76,58.97,172.37,,,,390.09,M,SBD
-67.5,Amateur Juniors 20-23,Multi-ply,1,Michael O'Brien,,,139.48,,,,,139.48,M,B
+67.5,Amateur Juniors 20-23,Multi-ply,1,Michael O'Brien #3,,,139.48,,,,,139.48,M,B
 75,Pro Juniors 20-23,Multi-ply,1,David Sands,,,226.8,,,,,226.8,M,B
 82.5,Amateur Open,Multi-ply,DQ,Josh Gianott,,,,,,,,,M,B
 82.5,Amateur Open,Multi-ply,DQ,Jonathan Caswell,,,,,,,,,M,B
@@ -25,7 +25,7 @@ WeightClassKg,Division,Equipment,Place,Name,BodyweightKg,Best3SquatKg,Best3Bench
 125,Pro Open,Raw,1,Ed Daubert,,,226.8,,,,,226.8,M,B
 90,Pro Masters 40-44,Raw,1,Steve Hartlaub,,,192.78,,,199.58,,192.78,M,B
 110,Amateur Masters 40-44,Raw,1,David Richardson,,,190.51,,,,,190.51,M,B
-100,Amateur Masters 45-49,Raw,1,Richard Scott,,,145.15,,,,,145.15,M,B
+100,Amateur Masters 45-49,Raw,1,Richard Scott #3,,,145.15,,,,,145.15,M,B
 100,Amateur Juniors 20-23,Multi-ply,1,Darren Hess,,,,226.8,,,,226.8,M,D
 82.5,Amateur Juniors 20-23,Multi-ply,1,Clinton Koser,,,,249.48,,,,249.48,M,D
 100,Amateur Open,Raw,1,James Murphy,,,,229.06,,,,229.06,M,D

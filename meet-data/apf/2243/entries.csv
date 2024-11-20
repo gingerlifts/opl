@@ -1,11 +1,11 @@
 Place,Name,Sex,BirthDate,Age,Equipment,Division,BodyweightKg,WeightClassKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Best3DeadliftKg,TotalKg,Event
-1,Monica Ruechel,F,,24,Raw,F_OR_APF,50.6,52,-60,60,-67.5,60,117.5,-130,-130,117.5,177.5,BD
+1,Monica Durmisevic,F,,24,Raw,F_OR_APF,50.6,52,-60,60,-67.5,60,117.5,-130,-130,117.5,177.5,BD
 1,Andi Carranco,F,,30,Raw,F_OR_APF,59,60,32.5,40,-42.5,40,72.5,82.5,92.5,92.5,132.5,BD
 1,Elissa Muscara,F,,19,Raw,F_TR_3_APF,63.4,67.5,50,55,-57.5,55,110,127.5,-137.5,127.5,182.5,BD
 1,Bailey Stephens,F,,24,Raw,F_OR_APF,63.1,67.5,65,-72.5,-72.5,65,155,-172.5,-172.5,155,220,BD
 2,Rachel Cochran,F,,20,Raw,F_OR_APF,62.5,67.5,-42.5,-42.5,42.5,42.5,87.5,90,95,95,137.5,BD
 1,Simone Francis,F,,33,Raw,F_OR_APF,97.9,100,82.5,87.5,100,100,140,150,167.5,167.5,267.5,BD
-1,Tyler Black,M,,18,Raw,M_OR_APF,58.4,60,62.5,67.5,75,75,130,145,155,155,230,BD
+1,Tyler Black #1,M,,18,Raw,M_OR_APF,58.4,60,62.5,67.5,75,75,130,145,155,155,230,BD
 2,Matt Daugherty,M,,20,Raw,M_OR_APF,57,60,67.5,72.5,82.5,82.5,92.5,110,-137.5,110,192.5,BD
 3,Leo von Winkle,M,,31,Raw,M_OR_APF,57.6,60,-47.5,47.5,-52.5,47.5,-90,97.5,105,105,152.5,BD
 1,Cole Durden,M,,22,Raw,M_OR_APF,67.5,67.5,92.5,-102.5,102.5,102.5,155,172.5,185,185,287.5,BD

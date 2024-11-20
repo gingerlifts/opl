@@ -237,9 +237,9 @@ Raw,2,90,Jonathan Valentin,M,France,22,M-JR,89.4,,,,,,150,157.5,160,,160,,,,,,16
 Raw,1,90,Thierry Chiarot,M,France,49,M-M2,87.1,,,,,,142.5,150,157.5,,157.5,,,,,,157.5,B
 Raw,4,90,Vladimir Gruia,M,Moldova,24,M-O,90,,,,,,155,165,,,165,,,,,,165,B
 Raw,6,90,Jérôme Prevot,M,France,39,M-O,86.8,,,,,,145,150,152.5,,152.5,,,,,,152.5,B
-Raw,2,90,Luca Zampieri,M,Italy,52,M-M3,89.5,,,,,,145,150,152.5,,152.5,,,,,,152.5,B
+Raw,1,90,Luca Zampieri,M,Italy,52,M-M3,89.5,,,,,,145,150,152.5,,152.5,,,,,,152.5,B
 Raw,5,90,Markus Peschel,M,Germany,27,M-O,86.6,,,,,,145,150,155,,155,,,,,,155,B
-Raw,1,90,Mykhaylo Hopshta,M,Ukraine,53,M-M3,90,,,,,,-150,150,155,,155,,,,,,155,B
+Raw,2,90,Mykhaylo Hopshta,M,Ukraine,53,M-M3,90,,,,,,-150,150,-155,,150,,,,,,150,B
 Raw,4,90,Dorian Beldjord,M,France,20,M-JR,87.2,,,,,,137.5,140,145,,145,,,,,,145,B
 Raw,3,90,Geoffrey Beldjord,M,France,20,M-JR,88.8,,,,,,140,145,147.5,,147.5,,,,,,147.5,B
 Raw,5,90,Dylan Murray,M,Ireland,21,M-JR,88.5,,,,,,130,137.5,142.5,,142.5,,,,,,142.5,B
@@ -254,7 +254,7 @@ Raw,1,100,Roland Gongarad,M,Switzerland,39,M-O,98.8,,,,,,200,-210,210,,210,,,,,,
 Raw,2,100,Iegor Pyrogov,M,Ukraine,26,M-O,94.5,,,,,,180,190,192.5,,192.5,,,,,,192.5,B
 Raw,3,100,Austin Hickey,M,Ireland,34,M-O,99.5,,,,,,180,187.5,192.5,,192.5,,,,,,192.5,B
 Raw,1,100,Nikolay Romasenko,M,Russia,40,M-M1,99.5,,,,,,180,187.5,192.5,,192.5,,,,,,192.5,B
-Raw,4,100,Bansal Harbans,M,UK,36,M-O,98.7,,,,,,175,182.5,187.5,,187.5,,,,,,187.5,B
+Raw,4,100,Harbans Bansal,M,UK,36,M-O,98.7,,,,,,175,182.5,187.5,,187.5,,,,,,187.5,B
 Raw,1,100,David Gercke,M,Germany,21,M-JR,99.5,,,,,,160,170,175,,175,,,,,,175,B
 Raw,2,100,Konstantin Berdinskikh,M,Russia,43,M-M1,99.2,,,,,,160,172.5,177.5,,177.5,,,,,,177.5,B
 Raw,5,100,Fabien Pollet,M,France,29,M-O,98.1,,,,,,160,170,175,,175,,,,,,175,B
@@ -296,7 +296,7 @@ Raw,2,125,Eoin O'Leary,M,Ireland,22,M-JR,121,,,,,,137.5,145,147.5,,147.5,,,,,,14
 Raw,2,125,Andre Du Plessis,M,Ireland,49,M-M2,123.4,,,,,,135,145,150,,150,,,,,,150,B
 Raw,1,125,Marc Goovaerts,M,Belgium,56,M-M4,111.7,,,,,,135,140,145,,145,,,,,,145,B
 Raw,6,125,Tomas Cuddihy,M,Ireland,43,M-M1,117.5,,,,,,100,,,,100,,,,,,100,B
-Raw,1,145,David Hernandez,M,France,32,M-O,126.6,,,,,,-205,205,215,,215,,,,,,215,B
+Raw,1,145,David Hernandez #1,M,France,32,M-O,126.6,,,,,,-205,205,215,,215,,,,,,215,B
 Raw,1,145,Anthony Germain,M,France,20,M-JR,128.8,,,,,,195,200,208,,208,,,,,,208,B
 Raw,1,145,Sergey Kirilov,M,Russia,59,M-M4,126.4,,,,,,145,155,160,,160,,,,,,160,B
 Single-ply,1,58.5,Line Demare,F,France,50,F-M3,58.1,,,,,,57.5,62.5,,,62.5,,,,,,62.5,B
@@ -487,7 +487,7 @@ Raw,2,100,Ramon Gysin,M,Switzerland,30,M-O,99.6,,,,,,,,,,,267.5,277.5,-290,,277.
 Raw,3,100,Austin Hickey,M,Ireland,34,M-O,98.7,,,,,,,,,,,245,272.5,,,272.5,272.5,D
 Raw,4,100,Fabien Pollet,M,France,29,M-O,98.2,,,,,,,,,,,265,-275,-275,,265,265,D
 Raw,1,100,Serge Bustreel,M,France,68,M-M6,95.4,,,,,,,,,,,227.5,240,246,,246,246,D
-Raw,5,100,Bansal Harbans,M,UK,36,M-O,97.9,,,,,,,,,,,220,230,245,,245,245,D
+Raw,5,100,Harbans Bansal,M,UK,36,M-O,97.9,,,,,,,,,,,220,230,245,,245,245,D
 Raw,6,100,John Brophy,M,Ireland,29,M-O,91.3,,,,,,,,,,,235,-240,-240,,235,235,D
 Raw,7,100,Matthew Paynter,M,UK,34,M-O,95.3,,,,,,,,,,,230,-250,,,230,230,D
 Raw,1,100,Darren Greville,M,UK,43,M-M1,99.7,,,,,,,,,,,205,230,-235,,230,230,D

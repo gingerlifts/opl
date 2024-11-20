@@ -66,6 +66,7 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     // Completeness.
     let complete = "Complete";
     statuses[_365Strong as usize].status = complete;
+    statuses[APLA as usize].status = complete;
     statuses[APU as usize].status = complete;
     statuses[BB as usize].status = complete;
     statuses[BPU as usize].status = complete;
@@ -73,7 +74,7 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[DSF as usize].status = complete;
     statuses[GPACRO as usize].status = complete;
     statuses[GPCAUS as usize].status = complete;
-    statuses[GPCWUAPCRO as usize].status = complete;
+    statuses[GPCCRO as usize].status = complete;
     statuses[HPLS as usize].status = complete;
     statuses[HPLSUA as usize].status = complete;
     statuses[HPO as usize].status = complete;
@@ -94,6 +95,7 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[USPA as usize].status = complete;
     statuses[USPC as usize].status = complete;
     statuses[WP as usize].status = complete;
+    statuses[WUAPCRO as usize].status = complete;
     statuses[XPS as usize].status = complete;
 
     // Probes.
@@ -180,6 +182,7 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[AEP as usize].format = html;
     statuses[APA as usize].format = openlifter;
     statuses[APF as usize].format = xls_unstructured;
+    statuses[APLA as usize].format = xls_structured;
     statuses[APU as usize].format = html;
     statuses[AusPL as usize].format = openlifter;
     statuses[BB as usize].format = xls_unstructured;
@@ -198,7 +201,7 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[EPA as usize].format = pdf_unstructured;
     statuses[EPF as usize].format = html;
     statuses[GPCAUS as usize].format = openlifter;
-    statuses[GPCWUAPCRO as usize].format = html;
+    statuses[GPCCRO as usize].format = xls_structured;
     statuses[HPLS as usize].format = xls_unstructured;
     statuses[HPLSUA as usize].format = jpg;
     statuses[HPO as usize].format = html;
@@ -227,7 +230,7 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[SwissPL as usize].format = pdf_structured;
     statuses[THSPA as usize].format = database;
     statuses[THSWPA as usize].format = database;
-    statuses[UAEPA as usize].format = xls_structured;
+    statuses[UAEPL as usize].format = xls_structured;
     statuses[UPA as usize].format = pdf_unstructured;
     statuses[UPCGermany as usize].format = pdf_unstructured;
     statuses[USAPL as usize].format = database;
@@ -238,7 +241,9 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[WPCItaly as usize].format = jpg;
     statuses[WPNZ as usize].format = jpg;
     statuses[WRPFAUS as usize].format = openlifter;
+    statuses[WRPFCRO as usize].format = database;
     statuses[WUAP as usize].format = pdf_structured;
+    statuses[WUAPCRO as usize].format = database;
 
     // Subjective ease of importation.
     let easy = "Easy";
@@ -250,7 +255,8 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[AEP as usize].ease = medium;
     statuses[APA as usize].ease = easy;
     statuses[APF as usize].ease = medium;
-    statuses[APU as usize].ease = easy;
+    statuses[APLA as usize].ease = easy;
+    statuses[APU as usize].ease = medium;
     statuses[AusPL as usize].ease = easy;
     statuses[BB as usize].ease = difficult;
     statuses[BDFPA as usize].ease = impossible;
@@ -268,7 +274,7 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[EPA as usize].ease = medium;
     statuses[EPF as usize].ease = easy;
     statuses[GPCAUS as usize].ease = easy;
-    statuses[GPCWUAPCRO as usize].ease = medium;
+    statuses[GPCCRO as usize].ease = easy;
     statuses[HPLS as usize].ease = medium;
     statuses[HPLSUA as usize].ease = difficult;
     statuses[HPO as usize].ease = medium;
@@ -297,7 +303,7 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[SwissPL as usize].ease = difficult;
     statuses[THSPA as usize].ease = medium;
     statuses[THSWPA as usize].ease = medium;
-    statuses[UAEPA as usize].ease = easy;
+    statuses[UAEPL as usize].ease = easy;
     statuses[UPA as usize].ease = difficult;
     statuses[UPCGermany as usize].ease = difficult;
     statuses[USAPL as usize].ease = easy;
@@ -307,7 +313,9 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[WPCItaly as usize].ease = difficult;
     statuses[WPNZ as usize].ease = difficult;
     statuses[WRPFAUS as usize].ease = easy;
+    statuses[WRPFCRO as usize].ease = easy;
     statuses[WUAP as usize].ease = difficult;
+    statuses[WUAPCRO as usize].ease = easy;
 
     // Maintainership variables.
     let email_alan = "<a href=\"mailto:alan.zgb@gmail.com\">alan@</a>";
@@ -319,7 +327,6 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     let email_jo = "<a href=\"mailto:jo@openpowerlifting.org\">jo@</a>";
     let email_laszlo = "<a href=\"mailto:laszlopota00@gmail.com\">laszlo@</a>";
     let email_laura = "<a href=\"mailto:rettigx+opl@gmail.com\">laura@</a>";
-    let email_matt = "<a href=\"mailto:matt@openpowerlifting.org\">matt@</a>";
     let email_mayed = "<a href=\"mailto:mayed.alredha@gmail.com\">Mayed Alredha</a>";
     let email_mbeelen = "<a href=\"mailto:mbeelen@openpowerlifting.org\">mbeelen@</a>";
     let email_milena = "<a href=\"mailto:milena@openpowerlifting.org\">milena@</a>";
@@ -334,11 +341,11 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[AEP as usize].maintainers = email_enno;
     statuses[APF as usize].maintainers = email_gem;
     statuses[APA as usize].maintainers = email_sean;
+    statuses[APLA as usize].maintainers = email_rosie;
     statuses[APU as usize].maintainers = email_rosie;
     statuses[AusPL as usize].maintainers = email_james;
     statuses[BAWLA as usize].maintainers = email_jo;
     statuses[BP as usize].maintainers = email_jo;
-    statuses[BPF as usize].maintainers = email_gem;
     statuses[BPU as usize].maintainers = email_gem;
     statuses[BVDG as usize].maintainers = email_romi;
     statuses[BVDK as usize].maintainers = email_romi;
@@ -350,18 +357,14 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[DBKV as usize].maintainers = email_romi;
     statuses[EPA as usize].maintainers = email_jo;
     statuses[EPF as usize].maintainers = email_jo;
-    statuses[GPACRO as usize].maintainers = email_alan;
     statuses[GPCAUS as usize].maintainers = email_james;
-    statuses[GPCGB as usize].maintainers = email_robby;
-    statuses[GPCNZ as usize].maintainers = email_matt;
-    statuses[GPCScotland as usize].maintainers = email_gem;
-    statuses[GPCWUAPCRO as usize].maintainers = email_alan;
+    statuses[GPCGB as usize].maintainers = email_gem;
+    statuses[GPCPortugal as usize].maintainers = email_gem;
+    statuses[GPCScotland as usize].maintainers = email_robby;
     statuses[HPLS as usize].maintainers = email_alan;
     statuses[HPLSUA as usize].maintainers = email_alan;
-    statuses[HPO as usize].maintainers = email_alan;
     statuses[Hunpower as usize].maintainers = email_laszlo;
     statuses[IPF as usize].maintainers = email_jo;
-    statuses[IPLNZ as usize].maintainers = email_matt;
     statuses[IrelandUA as usize].maintainers = email_jo;
     statuses[IrishPO as usize].maintainers = email_gem;
     statuses[KBGV as usize].maintainers = email_stefanie;
@@ -369,15 +372,13 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[KNKFSP as usize].maintainers = email_mbeelen;
     statuses[KPC as usize].maintainers = email_mayed;
     statuses[LFPH as usize].maintainers = email_stefanie;
-    statuses[LGBT as usize].maintainers = email_gem;
     statuses[MMAUS as usize].maintainers = email_james;
     statuses[NASA as usize].maintainers = email_boris;
     statuses[NIPF as usize].maintainers = email_jo;
     statuses[NPB as usize].maintainers = email_mbeelen;
     statuses[NZPF as usize].maintainers = email_artem;
-    statuses[OceaniaPF as usize].maintainers = email_matt;
     statuses[OEVK as usize].maintainers = email_milena;
-    statuses[ORPF as usize].maintainers = email_matt;
+    statuses[ORPF as usize].maintainers = email_rosie;
     statuses[PA as usize].maintainers = email_james;
     statuses[ProRaw as usize].maintainers = email_james;
     statuses[PS as usize].maintainers = email_mayed;
@@ -387,22 +388,23 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[SPF as usize].maintainers = email_sean;
     statuses[SSSC as usize].maintainers = email_mayed;
     statuses[SwissPL as usize].maintainers = email_laura;
-    statuses[UAEPA as usize].maintainers = email_mayed;
+    statuses[UAEPL as usize].maintainers = email_mayed;
     statuses[USAPL as usize].maintainers = email_sean;
     statuses[USPA as usize].maintainers = email_sean;
     statuses[USPC as usize].maintainers = email_sean;
     statuses[THSPA as usize].maintainers = email_sean;
     statuses[THSWPA as usize].maintainers = email_sean;
-    statuses[UPA as usize].maintainers = email_gem;
     statuses[VGPF as usize].maintainers = email_stefanie;
     statuses[WelshPA as usize].maintainers = email_jo;
     statuses[WPC as usize].maintainers = email_gem;
     statuses[WPCFinland as usize].maintainers = email_gem;
     statuses[WPCFrance as usize].maintainers = email_gem;
     statuses[WPCItaly as usize].maintainers = email_gem;
+    statuses[WPCPoland as usize].maintainers = email_gem;
     statuses[WPCPortugal as usize].maintainers = email_gem;
-    statuses[WPNZ as usize].maintainers = email_matt;
     statuses[WRPFAUS as usize].maintainers = email_james;
+    statuses[WRPFEIRE as usize].maintainers = email_gem;
+    statuses[WRPFUK as usize].maintainers = email_gem;
     statuses[XPS as usize].maintainers = email_sean;
 
     // Don't ask for maintainership applications for defunct, completed federations.
@@ -414,6 +416,7 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[AAP as usize].instagram = "alianzaargentinapowerlifting_";
     statuses[APA as usize].instagram = "apawpa_official";
     statuses[APF as usize].instagram = "apf_powerlifting";
+    statuses[APLA as usize].instagram = "australianpowerliftingalliance";
     statuses[APU as usize].instagram = "australianpowerliftingunion";
     statuses[ARPL as usize].instagram = "powerlifting.apl";
     statuses[AsianPF as usize].instagram = "asian.powerlifting.federation";
@@ -430,6 +433,7 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[GPCIRL as usize].instagram = "gpcireland";
     statuses[GPCNZ as usize].instagram = "gpcnewzealand";
     statuses[GPCScotland as usize].instagram = "gpc.scotland";
+    statuses[HPLS as usize].instagram = "hrvatskipowerliftingsavez";
     statuses[Hunpower as usize].instagram = "hunpowerlifting";
     statuses[IPF as usize].instagram = "theipf";
     statuses[IPL as usize].instagram = "iplpowerlifting";
@@ -453,7 +457,7 @@ fn set_hardcoded_strings(statuses: &mut [FederationStatus]) {
     statuses[SSSC as usize].instagram = "ksa_strength";
     statuses[SwissPL as usize].instagram = "swiss_powerlifting";
     statuses[ThaiPF as usize].instagram = "thaipowerlifting";
-    statuses[UAEPA as usize].instagram = "powerlifting_uae";
+    statuses[UAEPL as usize].instagram = "powerlifting_uae";
     statuses[UPA as usize].instagram = "upa_events_";
     statuses[UPC as usize].instagram = "powerliftingupc";
     statuses[USAPL as usize].instagram = "usapowerlifting";

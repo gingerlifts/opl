@@ -90,6 +90,8 @@ pub enum MetaFederation {
     AllGreece,
     #[strum(to_string = "all-guatemala")]
     AllGuatemala,
+    #[strum(to_string = "all-guyana")]
+    AllGuyana,
     #[strum(to_string = "all-hongkong")]
     AllHongKong,
     #[strum(to_string = "all-hungary")]
@@ -139,10 +141,14 @@ pub enum MetaFederation {
     AllMongolia,
     #[strum(to_string = "all-nauru")]
     AllNauru,
+    #[strum(to_string = "all-nepal")]
+    AllNepal,
     #[strum(to_string = "all-netherlands")]
     AllNetherlands,
     #[strum(to_string = "all-newzealand")]
     AllNewZealand,
+    #[strum(to_string = "all-nicaragua")]
+    AllNicaragua,
     #[strum(to_string = "all-niue")]
     AllNiue,
     #[strum(to_string = "all-norway")]
@@ -151,8 +157,12 @@ pub enum MetaFederation {
     AllPapuaNewGuinea,
     #[strum(to_string = "all-oman")]
     AllOman,
+    #[strum(to_string = "all-panama")]
+    AllPanama,
     #[strum(to_string = "all-paraguay")]
     AllParaguay,
+    #[strum(to_string = "all-peru")]
+    AllPeru,
     #[strum(to_string = "all-philippines")]
     AllPhilippines,
     #[strum(to_string = "all-poland")]
@@ -181,6 +191,8 @@ pub enum MetaFederation {
     AllSpain,
     #[strum(to_string = "all-southafrica")]
     AllSouthAfrica,
+    #[strum(to_string = "all-southkorea")]
+    AllSouthKorea,
     #[strum(to_string = "all-srilanka")]
     AllSriLanka,
     #[strum(to_string = "all-sweden")]
@@ -189,6 +201,8 @@ pub enum MetaFederation {
     AllSwitzerland,
     #[strum(to_string = "all-syria")]
     AllSyria,
+    #[strum(to_string = "all-taiwan")]
+    AllTaiwan,
     #[strum(to_string = "all-thailand")]
     AllThailand,
     #[strum(to_string = "all-turkey")]
@@ -224,10 +238,6 @@ pub enum MetaFederation {
     #[strum(to_string = "abpu")]
     ABPU,
 
-    /// ABS Series, a recurring Irish competition.
-    #[strum(to_string = "abs-series")]
-    ABSSeries,
-
     /// AEP, but with international results also.
     #[strum(to_string = "aep")]
     AEP,
@@ -247,6 +257,10 @@ pub enum MetaFederation {
     /// APF, buf with international results.
     #[strum(to_string = "apf")]
     APF,
+
+    /// APLA, but with international results also.
+    #[strum(to_string = "apla")]
+    APLA,
 
     /// APP, but with international results also.
     #[strum(to_string = "app")]
@@ -280,6 +294,10 @@ pub enum MetaFederation {
     /// BPU, but with international results also.
     #[strum(to_string = "bpu")]
     BPU,
+
+    /// BulgarianPF, but with international results also.
+    #[strum(to_string = "bulgarianpf")]
+    BulgarianPF,
 
     /// BVDK, but with international results also.
     #[strum(to_string = "bvdk")]
@@ -333,6 +351,10 @@ pub enum MetaFederation {
     #[strum(to_string = "fcp")]
     FCP,
 
+    /// FDNLP, but with international results also
+    #[strum(to_string = "fdnlp")]
+    FDNLP,
+
     /// FECAPOLIF, but with international results also.
     #[strum(to_string = "fecapolif")]
     FECAPOLIF,
@@ -353,6 +375,10 @@ pub enum MetaFederation {
     #[strum(to_string = "fipl")]
     FIPL,
 
+    /// FPP, but with international results also.
+    #[strum(to_string = "fpp")]
+    FPP,
+
     /// FPPR, but with international results also.
     #[strum(to_string = "fppr")]
     FPPR,
@@ -365,6 +391,14 @@ pub enum MetaFederation {
     #[strum(to_string = "frpl")]
     FRPL,
 
+    /// GAPLF, but with international results also.
+    #[strum(to_string = "gaplf")]
+    GAPLF,
+
+    /// GPC, but with affiliate results also.
+    #[strum(to_string = "gpcaff")]
+    GPCAff,
+
     /// GPC-AUS, but excluding non-Australian lifters.
     #[strum(to_string = "gpc-aus")]
     #[serde(rename = "GPC-AUS")]
@@ -375,10 +409,10 @@ pub enum MetaFederation {
     #[serde(rename = "GPC-GB")]
     GPCGB,
 
-    /// GPC-WUAP-CRO, but including HPO results and excluding non-Croatians.
-    #[strum(to_string = "gpc-wuap-cro")]
-    #[serde(rename = "GPC-WUAP-CRO")]
-    GPCWUAPCRO,
+    /// GPC-CRO, but including HPO results and excluding non-Croatians.
+    #[strum(to_string = "gpc-cro")]
+    #[serde(rename = "GPC-CRO")]
+    GPCCRO,
 
     /// HKWPA, but with international results also.
     #[strum(to_string = "hkwpa")]
@@ -407,6 +441,14 @@ pub enum MetaFederation {
     /// IPF-China, but with international results also.
     #[strum(to_string = "ipf-china")]
     IPFChina,
+
+    /// IPL-China, plus IPL results for Chinese lifters.
+    #[strum(to_string = "ipl-china")]
+    IPLChina,
+
+    /// IPL-China MetaFederation, but only for Tested entries.
+    #[strum(to_string = "iplchina-tested")]
+    IPLChinaTested,
 
     /// IranBBF, but with international results also.
     #[strum(to_string = "iranbbf")]
@@ -493,6 +535,10 @@ pub enum MetaFederation {
     #[strum(to_string = "nipf")]
     NIPF,
 
+    /// NPAJ, but with international results also.
+    #[strum(to_string = "npaj")]
+    NPAJ,
+
     /// NSF, but with international results also.
     #[strum(to_string = "nsf")]
     NSF,
@@ -537,6 +583,10 @@ pub enum MetaFederation {
     #[strum(to_string = "pngpf")]
     PNGPF,
 
+    /// POSK, but with international results also.
+    #[strum(to_string = "posk")]
+    POSK,
+
     /// PS, but with international results also.
     #[strum(to_string = "ps")]
     PS,
@@ -552,6 +602,10 @@ pub enum MetaFederation {
     /// QatarPL, but with international results also.
     #[strum(to_string = "qatarpl")]
     QatarPL,
+
+    /// SAFKST, but with international results also.
+    #[strum(to_string = "safkst")]
+    SAFKST,
 
     /// SAFP, but with international results also.
     #[strum(to_string = "safp")]
@@ -593,13 +647,17 @@ pub enum MetaFederation {
     #[strum(to_string = "tpssf")]
     TPSSF,
 
-    /// UAEPA, but with international results also.
-    #[strum(to_string = "uaepa")]
-    UAEPA,
+    /// UAEPL, but with international results also.
+    #[strum(to_string = "uaepl")]
+    UAEPL,
 
     /// UgandaPF, but with international results also.
     #[strum(to_string = "ugandapf")]
     UgandaPF,
+
+    /// UKPU Tested
+    #[strum(to_string = "ukpu-tested")]
+    UKPUTested,
 
     /// UkrainePF, but with international results also.
     #[strum(to_string = "ukrainepf")]
@@ -664,6 +722,11 @@ pub enum MetaFederation {
     #[strum(to_string = "wrpf-usa-tested")]
     #[serde(rename = "WRPF-USA-Tested")]
     WRPFUSATested,
+
+    /// WUAP-CRO, but including HPO results and excluding non-Croatians.
+    #[strum(to_string = "wuap-cro")]
+    #[serde(rename = "WUAP-CRO")]
+    WUAPCRO,
 }
 
 /// Helper function for MetaFederation::contains() for AllCountry meta-feds.
@@ -757,6 +820,7 @@ impl MetaFederation {
             MetaFederation::AllGermany => is_from(Country::Germany, entry, meet),
             MetaFederation::AllGreece => is_from(Country::Greece, entry, meet),
             MetaFederation::AllGuatemala => is_from(Country::Guatemala, entry, meet),
+            MetaFederation::AllGuyana => is_from(Country::Guyana, entry, meet),
             MetaFederation::AllHongKong => is_from(Country::HongKong, entry, meet),
             MetaFederation::AllHungary => is_from(Country::Hungary, entry, meet),
             MetaFederation::AllIceland => is_from(Country::Iceland, entry, meet),
@@ -789,13 +853,17 @@ impl MetaFederation {
             MetaFederation::AllMoldova => is_from(Country::Moldova, entry, meet),
             MetaFederation::AllMongolia => is_from(Country::Mongolia, entry, meet),
             MetaFederation::AllNauru => is_from(Country::Nauru, entry, meet),
+            MetaFederation::AllNepal => is_from(Country::Nepal, entry, meet),
             MetaFederation::AllNetherlands => is_from(Country::Netherlands, entry, meet),
             MetaFederation::AllNewZealand => is_from(Country::NewZealand, entry, meet),
+            MetaFederation::AllNicaragua => is_from(Country::Nicaragua, entry, meet),
             MetaFederation::AllNiue => is_from(Country::Niue, entry, meet),
             MetaFederation::AllNorway => is_from(Country::Norway, entry, meet),
             MetaFederation::AllOman => is_from(Country::Oman, entry, meet),
+            MetaFederation::AllPanama => is_from(Country::Panama, entry, meet),
             MetaFederation::AllPapuaNewGuinea => is_from(Country::PapuaNewGuinea, entry, meet),
             MetaFederation::AllParaguay => is_from(Country::Paraguay, entry, meet),
+            MetaFederation::AllPeru => is_from(Country::Peru, entry, meet),
             MetaFederation::AllPhilippines => is_from(Country::Philippines, entry, meet),
             MetaFederation::AllPoland => is_from(Country::Poland, entry, meet),
             MetaFederation::AllPortugal => is_from(Country::Portugal, entry, meet),
@@ -811,9 +879,11 @@ impl MetaFederation {
             MetaFederation::AllSpain => is_from(Country::Spain, entry, meet),
             MetaFederation::AllSriLanka => is_from(Country::SriLanka, entry, meet),
             MetaFederation::AllSouthAfrica => is_from(Country::SouthAfrica, entry, meet),
+            MetaFederation::AllSouthKorea => is_from(Country::SouthKorea, entry, meet),
             MetaFederation::AllSweden => is_from(Country::Sweden, entry, meet),
             MetaFederation::AllSyria => is_from(Country::Syria, entry, meet),
             MetaFederation::AllSwitzerland => is_from(Country::Switzerland, entry, meet),
+            MetaFederation::AllTaiwan => is_from(Country::Taiwan, entry, meet),
             MetaFederation::AllThailand => is_from(Country::Thailand, entry, meet),
             MetaFederation::AllTurkey => is_from(Country::Turkey, entry, meet),
             MetaFederation::AllUSVirginIslands => is_from(Country::USVirginIslands, entry, meet),
@@ -853,9 +923,6 @@ impl MetaFederation {
                             && entry.lifter_country.map_or(false, |c| c.is_in_uk())
                             && meet.date.year() >= 2013))
             }
-            MetaFederation::ABSSeries => {
-                meet.federation == Federation::IrelandUA && meet.name.starts_with("ABS")
-            }
             MetaFederation::AEP => affiliation!(meet, entry, AEP, IPF, EPF),
             MetaFederation::AIrishPO => {
                 entry.tested
@@ -868,14 +935,25 @@ impl MetaFederation {
                 affiliation!(meet, entry, AMP, IPF, NAPF) && meet.date.year() >= 2022
             }
             MetaFederation::APF => affiliation!(meet, entry, APF, WPC),
+
+            // APLA formed in 2024 and became IPF and ORPF/CommonwealthPF affiliate at this time, replacing APU.
+            MetaFederation::APLA => {
+                affiliation!(meet, entry, APLA, IPF, ORPF, CommonwealthPF)
+                    && meet.date.year() >= 2024
+            }
             MetaFederation::APP => affiliation!(meet, entry, APP, GPA),
 
-            //APU only formed 2018 and became IPF/ORPF affiliate at this time, without checking
-            //date we also get PA, AusPF, and AAPLF lifters in IPF/ORPF comps
+            // APU formed in 2018 and was IPF affiliate until end of 2023.
+            // APU was originally affiliated to ORPF but changed to AsianPF from 2021.
             MetaFederation::APU => {
-                affiliation!(meet, entry, APU, IPF, ORPF) && meet.date.year() >= 2018
+                ((2018..2021).contains(&meet.date.year())
+                    && affiliation!(meet, entry, APU, IPF, CommonwealthPF, ORPF))
+                    || ((2021..2024).contains(&meet.date.year())
+                        && affiliation!(meet, entry, APU, IPF, CommonwealthPF, AsianPF))
+                    || (meet.date.year() >= 2024 && affiliation!(meet, entry, APU, WDFPF))
             }
             MetaFederation::AusPLTested => meet.federation == Federation::AusPL && entry.tested,
+            MetaFederation::UKPUTested => meet.federation == Federation::UKPU && entry.tested,
             MetaFederation::AWPC => meet.federation == Federation::WPC && entry.tested,
             MetaFederation::BelPF => affiliation!(meet, entry, BelPF, IPF, EPF),
             MetaFederation::BP => {
@@ -910,6 +988,7 @@ impl MetaFederation {
                         && entry.lifter_country.map_or(false, |c| c.is_in_uk())
                         && meet.date.year() >= 2013)
             }
+            MetaFederation::BulgarianPF => affiliation!(meet, entry, BulgarianPF, IPF, EPF),
             MetaFederation::BVDK => match meet.federation {
                 // BVDG is the precursor to the BVDK.
                 Federation::BVDG | Federation::BVDK => {
@@ -930,6 +1009,7 @@ impl MetaFederation {
             MetaFederation::FALPO => affiliation!(meet, entry, FALPO, IPF, FESUPO),
             MetaFederation::FAPL => affiliation!(meet, entry, FAPL, IPF, AfricanPF),
             MetaFederation::FCP => affiliation!(meet, entry, FCP, IPF, EPF),
+            MetaFederation::FDNLP => affiliation!(meet, entry, FDNLP, IPF, FESUPO),
             MetaFederation::FECAPOLIF => affiliation!(meet, entry, FECAPOLIF, IPF, AfricanPF),
             MetaFederation::FECHIPO => affiliation!(meet, entry, FECHIPO, IPF, FESUPO),
             MetaFederation::FEMEPO => affiliation!(meet, entry, FEMEPO, IPF, NAPF),
@@ -950,9 +1030,14 @@ impl MetaFederation {
                     )
             }
             MetaFederation::FIPL => affiliation!(meet, entry, FIPL, IPF, EPF),
+            MetaFederation::FPP => affiliation!(meet, entry, FPP, IPF, NAPF),
             MetaFederation::FPPR => affiliation!(meet, entry, FPPR, IPF, NAPF),
             MetaFederation::FPR => affiliation!(meet, entry, FPR, IPF, EPF),
             MetaFederation::FRPL => affiliation!(meet, entry, FRPL, IPF, EPF),
+            MetaFederation::GAPLF => affiliation!(meet, entry, GAPLF, IPF, FESUPO, NAPF),
+            MetaFederation::GPCAff => {
+                meet.federation.sanctioning_body(meet.date) == Some(Federation::GPC)
+            }
             MetaFederation::GPCAUS => affiliation!(meet, entry, GPCAUS, GPC),
             MetaFederation::GPCGB => match meet.federation {
                 Federation::GPCGB => true,
@@ -966,8 +1051,8 @@ impl MetaFederation {
                     }
                 }
             },
-            MetaFederation::GPCWUAPCRO => {
-                (meet.federation == Federation::GPCWUAPCRO || meet.federation == Federation::HPO)
+            MetaFederation::GPCCRO => {
+                (meet.federation == Federation::GPCCRO || meet.federation == Federation::HPO)
                     && (entry.lifter_country.is_none()
                         || entry.lifter_country == Some(Country::Croatia))
             }
@@ -992,6 +1077,10 @@ impl MetaFederation {
                     | Federation::CommonwealthPF
             ),
             MetaFederation::IPFChina => affiliation!(meet, entry, IPFChina, IPF, AsianPF),
+            MetaFederation::IPLChina => affiliation!(meet, entry, IPLChina, IPL),
+            MetaFederation::IPLChinaTested => {
+                entry.tested && MetaFederation::IPLChina.contains(entry, meets)
+            }
             MetaFederation::IranBBF => affiliation!(meet, entry, IranBBF, IPF, AsianPF),
             MetaFederation::IraqPF => affiliation!(meet, entry, IraqPF, IPF, AsianPF),
             MetaFederation::IrishPF => affiliation!(meet, entry, IrishPF, IPF, EPF),
@@ -1007,7 +1096,7 @@ impl MetaFederation {
             MetaFederation::KDKS => {
                 affiliation!(meet, entry, KDKS, IPF, EPF) && meet.date.year() >= 2020
             }
-            MetaFederation::KPC => affiliation!(meet, entry, KPC, IPF, AsianPF, UAEPA), // Kuwait often use UAE meets for team selection
+            MetaFederation::KPC => affiliation!(meet, entry, KPC, IPF, AsianPF, UAEPL), // Kuwait often use UAE meets for team selection
             MetaFederation::KPF => affiliation!(meet, entry, KPF, IPF, AsianPF),
             MetaFederation::KRAFT => affiliation!(meet, entry, KRAFT, IPF, EPF, NordicPF),
             MetaFederation::ManxPL => affiliation!(meet, entry, ManxPL, IPF, EPF, BP, EPA),
@@ -1015,6 +1104,7 @@ impl MetaFederation {
             MetaFederation::MUPF => affiliation!(meet, entry, MUPF, IPF, AsianPF),
             MetaFederation::NauruPF => affiliation!(meet, entry, NauruPF, IPF, ORPF),
             MetaFederation::NIPF => affiliation!(meet, entry, NIPF, IPF, EPF, BP),
+            MetaFederation::NPAJ => affiliation!(meet, entry, NPAJ, IPF, NAPF),
             MetaFederation::NSF => affiliation!(meet, entry, NSF, IPF, EPF, NordicPF),
             MetaFederation::NZPF => {
                 meet.federation == Federation::NZPF
@@ -1035,10 +1125,12 @@ impl MetaFederation {
             MetaFederation::PLSS => affiliation!(meet, entry, PLSS, IPF, EPF),
             MetaFederation::PLZS => affiliation!(meet, entry, PLZS, IPF, EPF),
             MetaFederation::PNGPF => affiliation!(meet, entry, PNGPF, IPF, ORPF),
+            MetaFederation::POSK=> affiliation!(meet, entry, POSK, IPF, AsianPF),
             MetaFederation::PS => affiliation!(meet, entry, PS, IPF, AsianPF),
             MetaFederation::PWFL => affiliation!(meet, entry, PWFL, IPF, EPF),
             MetaFederation::PZKFiTS => affiliation!(meet, entry, PZKFiTS, IPF, EPF),
             MetaFederation::QatarPL => affiliation!(meet, entry, QatarPL, IPF, AsianPF),
+            MetaFederation::SAFKST => affiliation!(meet, entry, SAFKST, IPF, EPF),
             MetaFederation::SAFP => affiliation!(meet, entry, SAFP, IPF, AsianPF),
             MetaFederation::SAPF => affiliation!(meet, entry, SAPF, IPF, AfricanPF, CommonwealthPF),
             MetaFederation::ScottishPL => affiliation!(meet, entry, ScottishPL, IPF, EPF, BP),
@@ -1047,11 +1139,19 @@ impl MetaFederation {
             MetaFederation::SSSC => affiliation!(meet, entry, SSSC, IPF, AsianPF),
             MetaFederation::SVNL => affiliation!(meet, entry, SVNL, IPF, EPF, NordicPF),
             MetaFederation::SwissPL => {
-                affiliation!(meet, entry, SwissPL, IPF, EPF) && meet.date.year() < 2020
+                let country: Option<Country> = SwissPL.home_country();
+                match meet.federation {
+                    SwissPL => entry.lifter_country.is_none() || entry.lifter_country == country,
+                    IPF | EPF => {
+                        entry.lifter_country == country
+                            && SwissPL.sanctioning_body(meet.date) == Some(IPF)
+                    }
+                    _ => false,
+                }
             }
             MetaFederation::ThaiPF => affiliation!(meet, entry, ThaiPF, IPF, AsianPF),
             MetaFederation::TPSSF => affiliation!(meet, entry, TPSSF, IPF, EPF),
-            MetaFederation::UAEPA => affiliation!(meet, entry, UAEPA, IPF, AsianPF, OceaniaPF),
+            MetaFederation::UAEPL => affiliation!(meet, entry, UAEPL, IPF, AsianPF, OceaniaPF),
             MetaFederation::UgandaPF => affiliation!(meet, entry, UgandaPF, WP),
             MetaFederation::UkrainePF => affiliation!(meet, entry, UkrainePF, IPF, EPF),
 
@@ -1095,6 +1195,11 @@ impl MetaFederation {
             },
             MetaFederation::WRPFUSATested => {
                 entry.tested && MetaFederation::WRPFUSA.contains(entry, meets)
+            }
+            MetaFederation::WUAPCRO => {
+                (meet.federation == Federation::WUAPCRO || meet.federation == Federation::HPO)
+                    && (entry.lifter_country.is_none()
+                        || entry.lifter_country == Some(Country::Croatia))
             }
         }
     }

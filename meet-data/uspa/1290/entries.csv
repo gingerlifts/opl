@@ -20,7 +20,7 @@ Place,Name,Country,State,WeightClassKg,BodyweightKg,Age,Best3SquatKg,Best3BenchK
 3,Emma Schaffer,USA,AL,75,73.2,19,122.5,60,137.5,320,F,Juniors 15-19,Raw,SBD,,,,Yes
 1,Niara Valentine,USA,NY,75,71.7,22,167.5,100,200,467.5,F,Juniors 20-23,Raw,SBD,,,,Yes
 2,Taylor Porter,USA,UT,75,74.6,23,165,97.5,172.5,435,F,Juniors 20-23,Raw,SBD,,,,Yes
-3,Caitlyn Eddy,USA,FL,75,73.4,22,157.5,85,175,417.5,F,Juniors 20-23,Raw,SBD,,,,Yes
+3,Caitlyn Blair #1,USA,FL,75,73.4,22,157.5,85,175,417.5,F,Juniors 20-23,Raw,SBD,,,,Yes
 4,Ayzha Quidit,USA,CA,75,71.3,22,142.5,75,150,367.5,F,Juniors 20-23,Raw,SBD,,,,Yes
 5,Corrina McColl,Australia,,75,72.8,22,132.5,57.5,125,315,F,Juniors 20-23,Raw,SBD,,,,Yes
 1,Alejandra Rice,USA,WY,82.5,80.9,16,138,72.5,152.5,363,F,Juniors 15-19,Raw,SBD,,,,Yes
@@ -178,7 +178,7 @@ DQ,Gayle Lujan,USA,CO,75,74.5,52,122.5,,165,,F,Masters 50-54,Raw,SBD,,,,Yes
 1,Landon Jones,USA,TX,90,87.2,23,215,145,230,590,M,Juniors 20-23,Raw,SBD,,,,Yes
 2,Riley Sanchez,USA,WY,90,88.8,23,197.5,145,175,517.5,M,Juniors 20-23,Raw,SBD,,,,Yes
 1,Kristian Barit,USA,NV,100,98.6,19,275,162.5,285,722.5,M,Juniors 15-19,Raw,SBD,,,292.5,Yes
-1,Marc Sanchez,USA,CA,100,99.1,21,265,137.5,295,697.5,M,Juniors 20-23,Raw,SBD,,,,Yes
+1,Marc Sanchez #1,USA,CA,100,99.1,21,265,137.5,295,697.5,M,Juniors 20-23,Raw,SBD,,,,Yes
 1,Mackenzie Rowell,USA,NC,110,103.9,19,225,135,240,600,M,Juniors 15-19,Raw,SBD,,,,Yes
 1,Thor Haskin,USA,NC,110,105.9,21,285,170,300,755,M,Juniors 20-23,Raw,SBD,,,,Yes
 2,Randy Parker,USA,AL,110,104.7,22,242.5,177.5,250,670,M,Juniors 20-23,Raw,SBD,,,,Yes
@@ -336,7 +336,7 @@ DQ,Brooke Rodwell,Australia,,67.5,67,22,,,,,F,Juniors 20-23,Wraps,SBD,,,,Yes
 1,Kelly Rodriguez,USA,CA,75,71.9,21,165,67.5,185,417.5,F,Open,Wraps,SBD,,,,Yes
 2,Emily Adams,USA,IN,75,73.2,30,165,85,165,415,F,Open,Wraps,SBD,,,,Yes
 3,Latonia Sumuel,USA,TX,75,73.7,37,145,82.5,185,412.5,F,Open,Wraps,SBD,,,,Yes
-4,Charlie Cheryl Ritchie,USA,OR,75,74.2,47,132.5,95,165,392.5,F,Open,Wraps,SBD,,,170,Yes
+4,Charlie Ritchie,USA,OR,75,74.2,47,132.5,95,165,392.5,F,Open,Wraps,SBD,,,170,Yes
 DQ,Danielle Massigill,USA,CO,75,71.9,27,,100,200,,F,Open,Wraps,SBD,,,,Yes
 1,Kim Kidd,USA,IN,82.5,78.3,44,150,97.5,192.5,440,F,Open,Wraps,SBD,,,,Yes
 2,Rebecca Chermok,USA,KS,82.5,80.9,37,182.5,80,177.5,440,F,Open,Wraps,SBD,,,,Yes
@@ -354,7 +354,7 @@ DQ,Danielle Massigill,USA,CO,75,71.9,27,,100,200,,F,Open,Wraps,SBD,,,,Yes
 1,Brook Anderson,USA,CO,67.5,66,42,125,72.5,137.5,335,F,Masters 40-44,Wraps,SBD,,,,Yes
 1,Sicily Easley,USA,CA,67.5,65.9,45,145,97.5,170,412.5,F,Masters 45-49,Wraps,SBD,,,,Yes
 1,Paula Powell,USA,TX,67.5,66,54,107.5,65,132.5,305,F,Masters 50-54,Wraps,SBD,,,,Yes
-1,Charlie Cheryl Ritchie,USA,OR,75,74.2,47,132.5,95,165,392.5,F,Masters 45-49,Wraps,SBD,,,170,Yes
+1,Charlie Ritchie,USA,OR,75,74.2,47,132.5,95,165,392.5,F,Masters 45-49,Wraps,SBD,,,170,Yes
 1,Kim Kidd,USA,IN,82.5,78.3,44,150,97.5,192.5,440,F,Masters 40-44,Wraps,SBD,,,,Yes
 1,Juanita Lee,USA,CA,90+,128.2,40,157.5,87.5,137.5,382.5,F,Masters 40-44,Wraps,SBD,,,,Yes
 1,Judy Metcalf,USA,TX,90+,115.2,47,147.5,77.5,160,385,F,Masters 45-49,Wraps,SBD,,,,Yes
@@ -457,7 +457,7 @@ DQ,Stefan Green,USA,WA,100,91.4,24,,,,,M,Open,Single-ply,SBD,,,,Yes
 3,Shannon Paulson,USA,CA,67.5,65.1,48,,80,,80,F,Masters 45-49,Raw,B,,,,Yes
 1,Sally Goldman,USA,CA,67.5,66.3,55,,75,,75,F,Masters 55-59,Raw,B,,,,Yes
 1,Crystal McCullough,USA,NC,75,73.1,42,,85.5,,85.5,F,Masters 40-44,Raw,B,,,,Yes
-1,Charlie Cheryl Ritchie,USA,OR,75,74.2,47,,95,,95,F,Masters 45-49,Raw,B,,,,Yes
+1,Charlie Ritchie,USA,OR,75,74.2,47,,95,,95,F,Masters 45-49,Raw,B,,,,Yes
 1,Kris Kobza,USA,AZ,75,72.4,51,,92.5,,92.5,F,Masters 50-54,Raw,B,,,,Yes
 1,Suzanne Johnson,USA,NY,75,69.8,55,,55,,55,F,Masters 55-59,Raw,B,,,,Yes
 1,Julia Sweet,USA,IN,90,88.1,48,,85,,85,F,Masters 45-49,Raw,B,,,,Yes
@@ -469,7 +469,7 @@ DQ,Stefan Green,USA,WA,100,91.4,24,,,,,M,Open,Single-ply,SBD,,,,Yes
 1,Kenneth Zimmerman,USA,OH,110,103.8,23,,190,,190,M,Juniors 20-23,Raw,B,,,,Yes
 1,Clifford Fortune,USA,VA,125,123.6,23,,182.5,,182.5,M,Juniors 20-23,Raw,B,,,,Yes
 1,Melvin Caballero,USA,CA,67.5,67.5,25,,137.5,,137.5,M,Open,Raw,B,,,,Yes
-2,Michael Knapp,USA,GA,67.5,65.4,37,,100,,100,M,Open,Raw,B,,,,Yes
+2,Michael Knapp #1,USA,GA,67.5,65.4,37,,100,,100,M,Open,Raw,B,,,,Yes
 1,Brian Adams,USA,NC,75,73.3,22,,130,,130,M,Open,Raw,B,,,,Yes
 1,Nacim Ighalloune,Algeria,,82.5,82.5,25,,145,,145,M,Open,Raw,B,,,,Yes
 2,David Patterson #1,USA,LA,82.5,81.8,57,,132.5,,132.5,M,Open,Raw,B,,,,Yes
@@ -549,7 +549,7 @@ DQ,Imelda Fowler,USA,CA,44,39.9,58,,,,,F,Masters 55-59,Raw,D,,,,Yes
 1,Sally Goldman,USA,CA,67.5,66.3,55,,,150,150,F,Masters 55-59,Raw,D,,,,Yes
 1,Teresa DeLao,USA,CA,67.5,67.5,81,,,65,65,F,Masters 80+,Raw,D,,,,Yes
 1,Michelle Lawing,USA,CA,75,72,43,,,150,150,F,Masters 40-44,Raw,D,,,,Yes
-1,Charlie Cheryl Ritchie,USA,OR,75,74.2,47,,,165,165,F,Masters 45-49,Raw,D,,,170,Yes
+1,Charlie Ritchie,USA,OR,75,74.2,47,,,165,165,F,Masters 45-49,Raw,D,,,170,Yes
 2,Steevie Bereiter,USA,CA,75,69.7,48,,,157.5,157.5,F,Masters 45-49,Raw,D,,,,Yes
 1,Kris Kobza,USA,AZ,75,72.4,51,,,187.5,187.5,F,Masters 50-54,Raw,D,,,,Yes
 2,Gayle Lujan,USA,CO,75,74.5,52,,,165,165,F,Masters 50-54,Raw,D,,,,Yes
@@ -568,7 +568,7 @@ DQ,Imelda Fowler,USA,CA,44,39.9,58,,,,,F,Masters 55-59,Raw,D,,,,Yes
 1,Jackson Williams,USA,GA,90,88,17,,,205,205,M,Juniors 15-19,Raw,D,,,,Yes
 1,Alan Le,USA,IL,56,55.4,26,,,187.5,187.5,M,Open,Raw,D,,,,Yes
 1,Melvin Caballero,USA,CA,67.5,67.5,25,,,217.5,217.5,M,Open,Raw,D,,,,Yes
-2,Michael Knapp,USA,GA,67.5,65.4,37,,,165,165,M,Open,Raw,D,,,,Yes
+2,Michael Knapp #1,USA,GA,67.5,65.4,37,,,165,165,M,Open,Raw,D,,,,Yes
 1,Timothy Dumancas,USA,CA,75,74.8,27,,,245,245,M,Open,Raw,D,,,,Yes
 2,Brian Adams,USA,NC,75,73.3,22,,,242.5,242.5,M,Open,Raw,D,,,,Yes
 1,Abner Nazario,USA,NJ,82.5,81.6,25,,,297.5,297.5,M,Open,Raw,D,,,,Yes

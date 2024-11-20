@@ -73,7 +73,7 @@ DQ,Hiroki Ikegami,1991,Japan,59,-220,-220,-220,,135,147.5,-155,147.5,217.5,-232.
 7,Yasuhiro Sugiura,1994,Japan,65.1,230,242.5,252.5,252.5,130,-140,-140,130,210,225,-235,225,607.5,66,Juniors,SBD,M,Single-ply
 1,Roman Churbakov,1992,Russia,73.2,310,317.5,322.5,322.5,185,192.5,-200,192.5,255,260,270,270,785,74,Juniors,SBD,M,Single-ply
 2,Adrien Poinson,1991,France,72.7,255,265,-272.5,265,231,240,245,245,240,-255,255,255,765,74,Juniors,SBD,M,Single-ply
-3,Alexander Eriksson,1994,Sweden,73.6,282.5,292.5,297.5,297.5,185,-195,-195,185,255,-270,-285,255,737.5,74,Juniors,SBD,M,Single-ply
+3,Alexander Eriksson #1,1994,Sweden,73.6,282.5,292.5,297.5,297.5,185,-195,-195,185,255,-270,-285,255,737.5,74,Juniors,SBD,M,Single-ply
 4,Toni Väisänen,1991,Finland,73.4,260,270,-280,270,160,-165,-165,160,257.5,270,272.5,272.5,702.5,74,Juniors,SBD,M,Single-ply
 5,Paulius Pupinis,1994,Lithuania,72.9,240,252.5,257.5,257.5,-165,165,-172.5,165,240,255,267.5,267.5,690,74,Juniors,SBD,M,Single-ply
 6,Andrew Thomas,1994,New Zealand,73,210,225,-240,225,202.5,207.5,-215,207.5,230,-250,250,250,682.5,74,Juniors,SBD,M,Single-ply
@@ -138,7 +138,7 @@ DD,Alexander Vasev,1991,Russia,100.5,350,357.5,365,365,-230,235,240,240,305,325,
 11,Ádám Farkas,1992,Hungary,115.9,245,257.5,267.5,267.5,170,180,185,185,250,272.5,282.5,282.5,735,120,Juniors,SBD,M,Single-ply
 12,Zsolt Gavaldik,1992,Hungary,116.7,250,265,272.5,272.5,145,162.5,167.5,167.5,225,240,260,260,700,120,Juniors,SBD,M,Single-ply
 DQ,Dominik Pahl,1992,Germany,110.7,-340,-340,-340,,205,212.5,-220,212.5,,,,,,120,Juniors,SBD,M,Single-ply
-1,David Lupáč,1991,Czechia,145.3,420,440,450,450,300,-307.5,-307.5,300,320,340,-350,340,1090,120+,Juniors,SBD,M,Single-ply
+1,David Lupač,1991,Czechia,145.3,420,440,450,450,300,-307.5,-307.5,300,320,340,-350,340,1090,120+,Juniors,SBD,M,Single-ply
 2,Niklas Zellin,1991,Norway,141.1,390,-402.5,-402.5,390,-290,-295,295,295,290,300,-325,300,985,120+,Juniors,SBD,M,Single-ply
 3,Júlían J.K. Jóhannsson,1993,Iceland,150.3,350,365,375,375,267.5,-272.5,-272.5,267.5,310,325,337.5,337.5,980,120+,Juniors,SBD,M,Single-ply
 4,Stephen King #2,1992,USA,147.9,360,380,395,395,275,282.5,287.5,287.5,275,295,-305,295,977.5,120+,Juniors,SBD,M,Single-ply
@@ -232,7 +232,7 @@ DQ,Renata Barteczko,1991,Poland,60.3,140,150,-155,150,75,-77.5,-77.5,75,-140,-14
 1,Marie Tunroth,1992,Sweden,71.1,202.5,212.5,220,220,120,125,127.5,127.5,192.5,200,205,205,552.5,72,Juniors,SBD,F,Single-ply
 2,Elina Rönnqvist,1992,Sweden,71.4,210,-220,-220,210,115,-120,120,120,182.5,192.5,200,200,530,72,Juniors,SBD,F,Single-ply
 3,Beverly Crawford,1992,USA,69.4,192.5,205,210,210,100,105,107.5,107.5,-180,180,190,190,507.5,72,Juniors,SBD,F,Single-ply
-4,Alex Jackson #1,1991,USA,70.3,187.5,200,205,205,120,-125,-125,120,172.5,-187.5,-187.5,172.5,497.5,72,Juniors,SBD,F,Single-ply
+4,Alexus Jackson #1,1991,USA,70.3,187.5,200,205,205,120,-125,-125,120,172.5,-187.5,-187.5,172.5,497.5,72,Juniors,SBD,F,Single-ply
 5,Zita Cseh,1995,Hungary,70.7,165,182.5,-197.5,182.5,100,110,120,120,145,162.5,-172.5,162.5,465,72,Juniors,SBD,F,Single-ply
 6,Yuliya Orobets,1995,Ukraine,69.4,-175,175,-190,175,92.5,-97.5,97.5,97.5,155,165,-180,165,437.5,72,Juniors,SBD,F,Single-ply
 7,Amy Spencer,1993,UK,70.9,125,135,142.5,142.5,75,-80,-80,75,130,-140,140,140,357.5,72,Juniors,SBD,F,Single-ply
@@ -246,4 +246,4 @@ DQ,Arnhildur Anna Árnadóttir,1992,Iceland,71.2,190,-197.5,-197.5,190,-105,-105
 DQ,Kamila Kasperska,1992,Poland,78.4,-195,-195,-205,,-100,100,-102.5,100,175,-185,-185,175,,84,Juniors,SBD,F,Single-ply
 1,Elena Kucherenko,1992,Russia,101.2,230,245,255,255,140,147.5,-150,147.5,185,200,212.5,212.5,615,84+,Juniors,SBD,F,Single-ply
 2,Mónika Lovas,1994,Hungary,114,150,-165,180,180,120,-145,145,145,150,-165,165,165,490,84+,Juniors,SBD,F,Single-ply
-DQ,Maria Koteles,1992,Hungary,138.3,205,212.5,220,220,-175,-175,-175,,160,175,185,185,,84+,Juniors,SBD,F,Single-ply
+DQ,Mária Köteles,1992,Hungary,138.3,205,212.5,220,220,-175,-175,-175,,160,175,185,185,,84+,Juniors,SBD,F,Single-ply

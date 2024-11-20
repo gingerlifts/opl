@@ -64,8 +64,8 @@ F,70,Siobhan Fitzpatrick,D,24,Open,69.1,55,60,65,,65,,,,,,,,,,,65,S,9,Raw
 F,70,Gillian Butt-Davies,D,40,Masters 40-44,69.4,60,65,-70,,65,,,,,,,,,,,65,S,3,Raw
 F,70,Fionnuala Goggin,IRE,26,Open,66.8,-55,55,-60,,55,,,,,,,,,,,55,S,10,Raw
 F,80,Danielle Hayes,r Model Body,27,Open,79.4,140,145,-150.5,,145,,,,,,,,,,,145,S,1,Raw
-F,80,Louise Kenna,Abs Gym,32,Open,75,125,132.5,137.5,,137.5,,,,,,,,,,,137.5,S,2,Raw
-F,80,Sarah Doyle,volution Fitn,29,Open,79.1,120,127.5,132.5,,132.5,,,,,,,,,,,132.5,S,3,Raw
+F,80,Louise K Whelan,Abs Gym,32,Open,75,125,132.5,137.5,,137.5,,,,,,,,,,,137.5,S,2,Raw
+F,80,Sarah Doyle #2,volution Fitn,29,Open,79.1,120,127.5,132.5,,132.5,,,,,,,,,,,132.5,S,3,Raw
 F,80,Shannon Pollock,IRE,27,Open,75.8,120,130,-135,,130,,,,,,,,,,,130,S,4,Raw
 F,80,Grainne Considine,IRE,21,Juniors 20-24,79.5,110,120,125,,125,,,,,,,,,,,125,S,1,Raw
 F,80,Danielle O'Sullivan,IRE,33,Open,73.5,110,117.5,-122.5,,117.5,,,,,,,,,,,117.5,S,5,Raw
@@ -144,7 +144,7 @@ M,82.5,Jack O'Dwyer,IRE,19,Teen 18-19,81.4,160,170,180,,180,,,,,,,,,,,180,S,4,Ra
 M,82.5,Danny Howard,Ire,26,Open,82.5,170,180,-190,,180,,,,,,,,,,,180,S,4,Raw
 M,82.5,Simon Standbridge,IRE,21,Juniors 20-24,81,165,175,-180,,175,,,,,,,,,,,175,S,4,Raw
 M,82.5,Noel McLoughlin,IRE,19,Teen 18-19,81.5,150,165,175,,175,,,,,,,,,,,175,S,5,Raw
-M,82.5,Jack Ryan,IRE,21,Juniors 20-24,77.8,155,165,172.5,,172.5,,,,,,,,,,,172.5,S,5,Raw
+M,82.5,Jack Ryan #3,IRE,21,Juniors 20-24,77.8,155,165,172.5,,172.5,,,,,,,,,,,172.5,S,5,Raw
 M,82.5,Leonard Clarke,Rasic,36,Open,77.4,160,170,-180,,170,,,,,,,,,,,170,S,5,Raw
 M,82.5,Eoin Jeffries,Ire,22,Juniors 20-24,80.7,150,160,-170,,160,,,,,,,,,,,160,S,6,Raw
 M,82.5,Pierre Ponchon,IRE,21,Juniors 20-24,81.8,145,160,-165,,160,,,,,,,,,,,160,S,7,Raw
@@ -286,7 +286,7 @@ F,70,Fionnuala Goggin,IRE,26,Open,66.8,,,,,,45,-50,50,,50,,,,,,50,B,6,Raw
 F,70,Siobhan Fitzpatrick,D,24,Open,69.1,,,,,,-45,47.5,50,,50,,,,,,50,B,7,Raw
 F,70,Siobhan Stapleton,IRE,42,Masters 40-44,67.7,,,,,,35,-42.5,47.5,,47.5,,,,,,47.5,B,3,Raw
 F,70,Ana Keogh,IRE,28,Open,63.2,,,,,,-40,-40,-40,,,,,,,,,B,DQ,Raw
-F,80,Louise Kenna,Abs,32,Open,75,,,,,,62.5,70,72.5,,72.5,,,,,,72.5,B,1,Raw
+F,80,Louise K Whelan,Abs,32,Open,75,,,,,,62.5,70,72.5,,72.5,,,,,,72.5,B,1,Raw
 F,80,Danielle O'Sullivan,IRE,33,Open,73.5,,,,,,55,60,65,,65,,,,,,65,B,2,Raw
 F,80,Donna McDonough,Ire,45,Masters 45-49,78.7,,,,,,60,62.5,65,,65,,,,,,65,B,1,Raw
 F,80,Shannon Pollock,IRE,27,Open,75.8,,,,,,62.5,-65,-65,,62.5,,,,,,62.5,B,3,Raw
@@ -343,7 +343,7 @@ M,75,Steven Gaughan,Westport,23,Juniors 20-24,69.9,,,,,,95,105,-110,,105,,,,,,10
 M,75,Aidan Creamer,Ardee,25,Open,71.9,,,,,,95,-105,105,,105,,,,,,105,B,5,Raw
 M,75,David Cummins,IRE,23,Juniors 20-24,74.8,,,,,,95,102.5,-107.5,,102.5,,,,,,102.5,B,4,Raw
 M,75,Gary Collins,Angels,32,Open,70,,,,,,100,-105,-105,,100,,,,,,100,B,6,Raw
-M,75,Conor O'Shea,IRE,20,Juniors 20-24,71.4,,,,,,-80,-90,100,,100,,,,,,100,B,5,Raw
+M,75,Conor O'Shea #3,IRE,20,Juniors 20-24,71.4,,,,,,-80,-90,100,,100,,,,,,100,B,5,Raw
 M,75,Niall Beagan,IRE,20,Juniors 20-24,73.5,,,,,,-97.5,100,-107.5,,100,,,,,,100,B,6,Raw
 M,75,Gary McGivern,UPC,32,Open,74,,,,,,-100,100,-110,,100,,,,,,100,B,7,Raw
 M,75,Brian Ryan,IRE,20,Juniors 20-24,74.1,,,,,,95,100,-105,,100,,,,,,100,B,7,Raw
@@ -379,7 +379,7 @@ M,82.5,Barry Donoghue,Castleblayne,29,Open,82.3,,,,,,100,-105,105,,105,,,,,,105,
 M,82.5,Eugene Kaar,IRE,26,Open,80.6,,,,,,-100,100,-110,,100,,,,,,100,B,6,Raw
 M,82.5,Leonard Clarke,Rasic,36,Open,77.9,,,,,,92.5,-97.5,97.5,,97.5,,,,,,97.5,B,7,Raw
 M,82.5,Aaron Barker,UCC,23,Juniors 20-24,80.5,,,,,,90,95,97.5,,97.5,,,,,,97.5,B,6,Raw
-M,82.5,Jack Ryan,IRE,21,Juniors 20-24,79.3,,,,,,-85,85,90,,90,,,,,,90,B,7,Raw
+M,82.5,Jack Ryan #3,IRE,21,Juniors 20-24,79.3,,,,,,-85,85,90,,90,,,,,,90,B,7,Raw
 M,82.5,Sean Coughlan,N,23,Juniors 20-24,80.5,,,,,,90,-95,-95,,90,,,,,,90,B,8,Raw
 M,82.5,John Devlin,IRE,32,Open,81.6,,,,,,-85,-85,90,,90,,,,,,90,B,8,Raw
 M,82.5,Robert O'Conner,Worxs,17,Teen 16-17,77.4,,,,,,87.5,-90,-92.5,,87.5,,,,,,87.5,B,1,Raw
@@ -432,7 +432,7 @@ M,90,Conor Kilbane,IRE,18,Teen 18-19,88.4,,,,,,-110,-115,-115,,,,,,,,,B,DQ,Raw
 M,100,Austin Hickey,D,34,Open,99.9,,,,,,180,,,,180,,,,,,180,B,1,Raw
 M,100,Leonard O'Sullivan,IRE,19,Teen 18-19,97.8,,,,,,150,160.5,-170,,160.5,,,,,,160.5,B,1,Raw
 M,100,Philip Salter,IRE,25,Open,96.6,,,,,,135,142.5,147.5,,147.5,,,,,,147.5,B,2,Raw
-M,100,Gerard Murphy,Cork,37,Open,96,,,,,,140,-150,-150,,140,,,,,,140,B,3,Raw
+M,100,Gerard Murphy #2,Cork,37,Open,96,,,,,,140,-150,-150,,140,,,,,,140,B,3,Raw
 M,100,Derrie Sutton,IRE,23,Juniors 20-24,99.3,,,,,,130,140,-145,,140,,,,,,140,B,1,Raw
 M,100,David Day,Target,42,Masters 40-44,90.2,,,,,,125,132.5,137.5,,137.5,,,,,,137.5,B,1,Raw
 M,100,Sean Purcell,IRE,24,Open,98.4,,,,,,130,135,-140,,135,,,,,,135,B,4,Raw
@@ -559,7 +559,7 @@ F,80,Michelle Moran,Perform,32,Open,74.5,,,,,,,,,,,125,137.5,145,,145,145,D,4,Ra
 F,80,Donna McDonough,Ire,45,Masters 45-49,78.8,,,,,,,,,,,140,145,-150,,145,145,D,1,Raw
 F,80,Liz Flood,Carrickmaro,40,Masters 40-44,70.5,,,,,,,,,,,125,135,142.5,,142.5,142.5,D,1,Raw
 F,80,Sinead Doherty,D,23,Juniors 20-24,70.5,,,,,,,,,,,120,130,140,,140,140,D,1,Raw
-F,80,Sarah Doyle,Revolution,29,Open,80,,,,,,,,,,,130,137.5,140,,140,140,D,5,Raw
+F,80,Sarah Doyle #2,Revolution,29,Open,80,,,,,,,,,,,130,137.5,140,,140,140,D,5,Raw
 F,80,Linda Byrne,Pheonix,40,Masters 40-44,75.1,,,,,,,,,,,122.5,130,137.5,,137.5,137.5,D,2,Raw
 F,80,Liz Kilduff,Target,40,Masters 40-44,76.5,,,,,,,,,,,120,130,-137.5,,130,130,D,3,Raw
 F,80,Emma Kiely,BHAF,40,Masters 40-44,78.7,,,,,,,,,,,115,122.5,127.5,,127.5,127.5,D,4,Raw
@@ -603,7 +603,7 @@ M,75,Brian Ryan,IRE,20,Juniors 20-24,74.1,,,,,,,,,,,190,202.5,212.5,,212.5,212.5
 M,75,Craig Naughton,Ballina,16,Teen 16-17,74.2,,,,,,,,,,,190,202,207.5,211.5,207.5,207.5,D,1,Raw
 M,75,Darren Fehilly,Clommel Co,17,Teen 16-17,73.4,,,,,,,,,,,180,195,203,211,203,203,D,2,Raw
 M,75,John Donavan,CIT,23,Juniors 20-24,74.6,,,,,,,,,,,202.5,-210,-210,,202.5,202.5,D,3,Raw
-M,75,Conor O'Shea,IRE,20,Juniors 20-24,71.4,,,,,,,,,,,170,185,200,,200,200,D,4,Raw
+M,75,Conor O'Shea #3,IRE,20,Juniors 20-24,71.4,,,,,,,,,,,170,185,200,,200,200,D,4,Raw
 M,75,Garreth Lawrence,D,20,Juniors 20-24,71.8,,,,,,,,,,,175,190,200,,200,200,D,5,Raw
 M,75,Niall Beagan,IRE,20,Juniors 20-24,73.5,,,,,,,,,,,180,190,200,,200,200,D,6,Raw
 M,75,Michael Collins #8,Limerick,21,Juniors 20-24,73.8,,,,,,,,,,,185,192.5,200,,200,200,D,7,Raw
@@ -633,7 +633,7 @@ M,82.5,Gareth Small,IRE,18,Teen 18-19,80.7,,,,,,,,,,,215,220,225,,225,225,D,1,Ra
 M,82.5,Barry Mulcahy,Rasic,48,Masters 45-49,82.1,,,,,,,,,,,210,225,,,225,225,D,1,Raw
 M,82.5,Ashwin Amersi,Abs,26,Open,80.1,,,,,,,,,,,220,-230,-230,,220,220,D,4,Raw
 M,82.5,Pierre Ponchon,IRE,21,Juniors 20-24,81.6,,,,,,,,,,,195,210,220,,220,220,D,3,Raw
-M,82.5,Jack Ryan,IRE,21,Juniors 20-24,79.3,,,,,,,,,,,195,210,215,,215,215,D,4,Raw
+M,82.5,Jack Ryan #3,IRE,21,Juniors 20-24,79.3,,,,,,,,,,,195,210,215,,215,215,D,4,Raw
 M,82.5,Michael Grace,IRE,23,Juniors 20-24,82.2,,,,,,,,,,,215,-232.5,-232.5,,215,215,D,5,Raw
 M,82.5,Danny Howard,Ire,26,Open,82.4,,,,,,,,,,,200,-210,215,,215,215,D,5,Raw
 M,82.5,Adam McCarthy,IRE,19,Teen 18-19,76.8,,,,,,,,,,,180,200,210,,210,210,D,2,Raw
@@ -702,7 +702,7 @@ M,100,Sean Purcell,IRE,24,Open,98.4,,,,,,,,,,,200,220,235,,235,235,D,3,Raw
 M,100,Leonard O'Sullivan,IRE,19,Teen 18-19,97.8,,,,,,,,,,,215,230,231,,231,231,D,1,Raw
 M,100,James Higgins,Cork,28,Open,98.5,,,,,,,,,,,220,230,-240,,230,230,D,4,Raw
 M,100,Ethan Preston,Ire,18,Teen 18-19,90.9,,,,,,,,,,,210,220,227.5,231.5,227.5,227.5,D,2,Raw
-M,100,Gerard Murphy,Cork,37,Open,96,,,,,,,,,,,200,220,-230,,220,220,D,5,Raw
+M,100,Gerard Murphy #2,Cork,37,Open,96,,,,,,,,,,,200,220,-230,,220,220,D,5,Raw
 M,100,Anthony O'Halloran,IRE,49,Masters 45-49,97.6,,,,,,,,,,,-210,220,-225,,220,220,D,2,Raw
 M,100,Mike Kirby,IRE,19,Teen 18-19,99.7,,,,,,,,,,,190,205,215,,215,215,D,3,Raw
 M,100,Jamie Farrel,IRE,30,Open,100,,,,,,,,,,,197.5,207.5,215,,215,215,D,6,Raw

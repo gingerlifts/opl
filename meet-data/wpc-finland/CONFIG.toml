@@ -1,5 +1,8 @@
 # Configuration for the WPC-Finland.
 
+[options]
+    require_manual_disambiguation = true
+
 # APF specifies equipment in the division.
 [rulesets.default]
     ruleset = ["CombineRawAndWraps"]
@@ -67,6 +70,7 @@
     mycrwpc = {name ="M_YCR_WPC",min=0,max=12,equipment="Wraps",sex="M"} #Youth
     myeswpc = {name ="M_YES_WPC",min=0,max=12,equipment="Single-ply",sex="M"} #Youth
     myemwpc = {name ="M_YEM_WPC",min=0,max=12,equipment=["Multi-ply","Unlimited"],sex="M"} #Youth
+    mgemwpc = {name ="M_GEM_WPC",min=0,max=999,equipment=["Multi-ply","Unlimited"],sex="M"} #Guest
 
     forwpc = {name ="F_OR_WPC",min=0,max=999,equipment="Raw",sex="F"}
     focrwpc = {name ="F_OCR_WPC",min=0,max=999,equipment=["Raw","Wraps"],sex="F"}

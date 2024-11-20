@@ -1,5 +1,8 @@
 # Configuration for the WPC.
 
+[options]
+    require_manual_disambiguation = true
+
 # APF specifies equipment in the division.
 [rulesets.default]
     ruleset = ["CombineRawAndWraps"]
@@ -355,6 +358,8 @@
     0702 = ["ExemptWeightClassConsistency"] # Non-standard weightclasses.
     0703 = ["ExemptWeightClassConsistency"] # No weightclasses.
     0704 = ["ExemptWeightClassConsistency"] # Light/Middle/Heavyweight classes.
+    0901 = ["ExemptDivision"] # Allow single-ply in multi-ply division.
     1902 = ["ExemptDivision"] # Slingshots.
     1903 = ["ExemptWeightClassConsistency"] # Non-standard weightclasses.
     2201 = ["ExemptWeightClassConsistency"] # No weightclasses.
+    2305 = ["ExemptWeightClassConsistency","ExemptDivision"] # WPO, placed by Gloss

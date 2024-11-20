@@ -63,6 +63,8 @@
     y_x = {name="Y-X", min=5, max=12}
     k_x = {name="K-X", min=5, max=12} # Kids' Club
     p_x = {name="P-X", min=0, max=999}
+    pe_t = {name="PE-T", min=0, max=999, tested="Yes"}
+    pe_u = {name="PE-U", min=0, max=999}
 
     # Open divisions, men: $Sex-$Div$Event-$Equipment-Tested.
     # For Event: F = "SBD", P = "BD", B = "B".
@@ -394,7 +396,11 @@
 
 [exemptions]
     1802 = ["ExemptWeightClassConsistency"]
-	2109 = ["ExemptDivision"] # First meet with OpenLifter, new divisions.
+    2109 = ["ExemptDivision"] # First meet with OpenLifter, new divisions.
     2210 = ["ExemptDivision"] # New division? P-T
     2211 = ["ExemptDivision"] # Pan-Masters Divisions
     2213 = ["ExemptWeightClassConsistency"] # Old women's classes
+    2318 = ["ExemptDivision"]
+    2404 = ["ExemptDuplicates"] # Midwest and Kentucky State championship held in the same meet, with 2405.
+    2405 = ["ExemptDuplicates"]
+

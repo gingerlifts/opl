@@ -24,7 +24,7 @@ Place,Name,Division,Equipment,Event,BirthDate,BirthYear,Sex,BodyweightKg,WeightC
 2,Anthony Kerynck,Juniors,Raw,B,,1999,M,72.505,74,100,105,110,110,110
 3,Lucas Dufour,Juniors,Raw,B,,2002,M,70.165,74,95,-100,100,100,100
 1,Simon Morbu,Juniors,Raw,B,,2003,M,74.58,83,107.5,112.5,-120,112.5,112.5
-1,Loic Blanchard,Seniors,Raw,B,,1984,M,65,66,90,97.5,102.5,102.5,102.5
+1,Loïc Blanchard,Seniors,Raw,B,,1984,M,65,66,90,97.5,102.5,102.5,102.5
 2,Mickael Herlant,Seniors,Raw,B,,1984,M,60.945,66,75,80,85,85,85
 1,Benoit Crebouw,Seniors,Raw,B,,1995,M,82.56,83,157.5,162.5,167.5,167.5,167.5
 2,Rémi Denecker,Seniors,Raw,B,,1986,M,82.145,83,147.5,-150,-150,147.5,147.5
@@ -57,7 +57,7 @@ Place,Name,Division,Equipment,Event,BirthDate,BirthYear,Sex,BodyweightKg,WeightC
 1,Christophe Bertolino,Masters 2,Raw,B,,1969,M,81.9,83,135,140,-145,140,140
 2,David Lenne,Masters 2,Raw,B,,1970,M,80.6,83,125,132.5,135,135,135
 3,Frederic Gilles,Masters 2,Raw,B,,1968,M,82,83,107.5,115,-117.5,115,115
-4,Jean Yves Doyen,Masters 2,Raw,B,,1968,M,82.23,83,105,110,112.5,112.5,112.5
+4,Jean-Yves Doyen,Masters 2,Raw,B,,1968,M,82.23,83,105,110,112.5,112.5,112.5
 5,Patrick Lamour,Masters 2,Raw,B,,1963,M,82.6,83,100,105,-110,105,105
 1,Franck Begyn,Masters 2,Raw,B,,1963,M,92.65,93,140,145,-147.5,145,145
 1,Eric Desmoulins,Masters 2,Raw,B,,1969,M,103.1,105,142.5,-152.5,-152.5,142.5,142.5

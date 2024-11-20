@@ -4,7 +4,7 @@ Place,Name,BirthYear,Country,BodyweightKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatK
 3,Jenna Jaynes,1988,USA,42.5,-97.5,-97.5,97.5,97.5,55,60,-62.5,,60,102.5,112.5,117.5,117.5,275,44,Sub-Juniors,SBD,F,Single-ply
 1,Anastasiya Kolisnikova,1987,Kazakhstan,47.26,100,115,-125,115,-50,50,52.5,,52.5,120,130,137.5,137.5,305,48,Sub-Juniors,SBD,F,Single-ply
 2,Inessa Dik,1990,Russia,47.53,110,120,-125,120,60,-67.5,67.5,,67.5,110,117.5,-120,117.5,305,48,Sub-Juniors,SBD,F,Single-ply
-1,Caitlin Miller,1990,USA,51.96,132.5,147.5,155,155,67.5,72.5,-75,,72.5,155,170,-182.5,170,397.5,52,Sub-Juniors,SBD,F,Single-ply
+1,Caitlin Miller #2,1990,USA,51.96,132.5,147.5,155,155,67.5,72.5,-75,,72.5,155,170,-182.5,170,397.5,52,Sub-Juniors,SBD,F,Single-ply
 2,Yu Inoue,1988,Japan,49.76,-100,110,125,125,65,75,-80,,75,100,110,120,120,320,52,Sub-Juniors,SBD,F,Single-ply
 DQ,Irina Sergeeva,1987,Russia,51.99,-135,-135,-135,,65,-70,-70,,65,125,132.5,135,135,,52,Sub-Juniors,SBD,F,Single-ply
 1,Katie Van Dusen,1988,USA,54.9,137.5,-147.5,147.5,147.5,72.5,-77.5,77.5,,77.5,140,145,150,150,375,56,Sub-Juniors,SBD,F,Single-ply
@@ -134,7 +134,7 @@ DQ,Justin Tuinstra,1988,USA,81.05,-212.5,212.5,-227.5,212.5,145,-152.5,-152.5,,1
 3,Hisayuki Takase,1984,Japan,51.97,140,-150,-150,140,90,-97.5,97.5,,97.5,130,,,130,367.5,52,Juniors,SBD,M,Single-ply
 1,Jeremy Scruggs,,USA,55.6,190,205,210,210,115,125,130,,130,215,230,235,235,575,56,Juniors,SBD,M,Single-ply
 2,Tomasz Zambrzycki,1985,Poland,55.9,-180,180,205,205,97.5,102.5,107.5,,107.5,180,190,-200,190,502.5,56,Juniors,SBD,M,Single-ply
-3,Mike Haffenbrack,,USA,55.34,190,195,-200,195,105,112.5,115,,115,190,-195,-195,190,500,56,Juniors,SBD,M,Single-ply
+3,Michael Hafenbrack,,USA,55.34,190,195,-200,195,105,112.5,115,,115,190,-195,-195,190,500,56,Juniors,SBD,M,Single-ply
 1,Yoshihiro Sato,1982,Japan,59.47,210,-220,-220,210,-160,-160,160,,160,205,212.5,215,215,585,60,Juniors,SBD,M,Single-ply
 2,Michael Kuhns,,USA,58.68,-227.5,232.5,-245,232.5,160,-165,165,,165,160,170,180,180,577.5,60,Juniors,SBD,M,Single-ply
 3,Rémi Bhang,1984,France,59.81,195,210,220,220,95,105,115,,115,215,230,-245,230,565,60,Juniors,SBD,M,Single-ply

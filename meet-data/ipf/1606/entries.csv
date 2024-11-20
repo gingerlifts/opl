@@ -43,10 +43,10 @@ DQ,Eudson Lima,1985,Brazil,65.35,260,267.5,-272.5,267.5,-160,160,-172.5,160,-262
 5,Davranbek Turakhanov,1974,Kazakhstan,82.24,310,322.5,-330,322.5,205,215,222.5,222.5,300,312.5,-317.5,312.5,857.5,83,Open,SBD,M,Single-ply
 6,Vincent Curth,1991,Germany,82.8,-340,-350,350,350,215,225,230,230,260,270,-282.5,270,850,83,Open,SBD,M,Single-ply
 7,Kim-Raino Rølvåg,1986,Norway,80.19,-310,310,-317.5,310,250,-255,255,255,270,277.5,282.5,282.5,847.5,83,Open,SBD,M,Single-ply
-8,Marcelo del Lama,1984,Brazil,82.87,-300,305,-317.5,305,245,252.5,260,260,270,282.5,-297.5,282.5,847.5,83,Open,SBD,M,Single-ply
+8,Marcelo del Lama Silva,1984,Brazil,82.87,-300,305,-317.5,305,245,252.5,260,260,270,282.5,-297.5,282.5,847.5,83,Open,SBD,M,Single-ply
 9,Jacek Spychała,1978,Poland,82.7,305,317.5,-325,317.5,200,-207.5,207.5,207.5,300,-312.5,315,315,840,83,Open,SBD,M,Single-ply
 10,Max Lochschmidt,1983,Germany,82.64,305,-315,-315,305,-207.5,212.5,-220,212.5,282.5,290,300,300,817.5,83,Open,SBD,M,Single-ply
-11,Marcos Sanchéz,1974,Ecuador,83,-290,295,305,305,205,215,220,220,255,265,270,270,795,83,Open,SBD,M,Single-ply
+11,Marcos Sanchéz #1,1974,Ecuador,83,-290,295,305,305,205,215,220,220,255,265,270,270,795,83,Open,SBD,M,Single-ply
 12,You-Si Jhang,1994,Taiwan,82.45,255,265,275,275,170,175,177.5,177.5,295,327.5,-335,327.5,780,83,Open,SBD,M,Single-ply
 13,Simone Sanasi,1982,Italy,82.62,285,295,-305,295,-190,190,-195,190,260,270,,270,755,83,Open,SBD,M,Single-ply
 14,Wataru Kobayakawa,1975,Japan,82.32,-310,310,,310,210,217.5,-225,217.5,125,,,125,652.5,83,Open,SBD,M,Single-ply
@@ -84,7 +84,7 @@ DQ,Aaron Gonzalez,1989,Venezuela,93,-355,355,-367.5,355,-255,-255,-255,,,,,,,93,
 14,Batzul Shagdarsuren,1982,Mongolia,104.67,320,345,-362.5,345,225,-237.5,-240,225,275,-300,-300,275,845,105,Open,SBD,M,Single-ply
 15,Rudi Vieira,1983,Brazil,95.15,305,315,-325,315,245,255,-260,255,265,-285,-285,265,835,105,Open,SBD,M,Single-ply
 16,Jiří Prášek,1989,Czechia,102.03,290,305,,305,235,245,-252.5,245,245,-255,-255,245,795,105,Open,SBD,M,Single-ply
-DQ,Nelson Martínez,1986,Ecuador,100.88,-315,-320,-320,,240,250,-260,250,275,290,-300,290,,105,Open,SBD,M,Single-ply
+DQ,Nelson Martínez #1,1986,Ecuador,100.88,-315,-320,-320,,240,250,-260,250,275,290,-300,290,,105,Open,SBD,M,Single-ply
 DQ,Mike Schollbach,1981,Germany,103.03,-345,-357.5,-367.5,,,,,,,,,,,105,Open,SBD,M,Single-ply
 DQ,Stian Walgermo,1988,Norway,104.66,-387.5,387.5,-395,387.5,-285,-285,-285,,332.5,-345,345,345,,105,Open,SBD,M,Single-ply
 1,Oleksiy Bychkov,1985,Ukraine,118.25,400,415,422.5,422.5,310,322.5,327.5,327.5,347.5,360,375,375,1125,120,Open,SBD,M,Single-ply
@@ -99,7 +99,7 @@ DQ,Stian Walgermo,1988,Norway,104.66,-387.5,387.5,-395,387.5,-285,-285,-285,,332
 10,Ronald Tubiniez,1986,Venezuela,111.41,350,-362.5,-362.5,350,245,-255,-255,245,325,-335,-335,325,920,120,Open,SBD,M,Single-ply
 11,John MacDonald #1,1983,Canada,119.9,320,330,340,340,270,282.5,-287.5,282.5,265,280,290,290,912.5,120,Open,SBD,M,Single-ply
 12,Jose Ramirez #7,1990,Mexico,117.57,285,-290,290,290,-227.5,227.5,235,235,230,240,247.5,247.5,772.5,120,Open,SBD,M,Single-ply
-13,Ransilu Jayathilake,1986,Sri Lanka,115.02,265,280,292.5,292.5,135,150,157.5,157.5,310,-320,-322.5,310,760,120,Open,SBD,M,Single-ply
+13,Ransilu Jayathilaka,1986,Sri Lanka,115.02,265,280,292.5,292.5,135,150,157.5,157.5,310,-320,-322.5,310,760,120,Open,SBD,M,Single-ply
 14,Ishar Singh,1963,India,106.18,120,150,175,175,150,-160,160,160,120,140,150,150,485,120,Open,SBD,M,Single-ply
 DQ,Saifolla Tilyeubyerd,1987,Mongolia,110.8,-380,-380,-380,,240,-247.5,,240,310,-325,-325,310,,120,Open,SBD,M,Single-ply
 DQ,Chimedtseren Bataa,1981,Mongolia,118.41,-320,-320,-320,,315,322.5,-327.5,322.5,250,,,250,,120,Open,SBD,M,Single-ply
@@ -107,7 +107,7 @@ DQ,Carlos Manuel Campos Murillo,1979,Costa Rica,119.02,-355,-355,-355,,240,-275,
 DQ,Orhan Bilican,1978,Belgium,119.72,-430.5,-430.5,-430.5,,,,,,,,,,,120,Open,SBD,M,Single-ply
 1,Blaine Sumner,1987,USA,170.62,465,-485,-485,465,365,375,385,385,335,350,-377.5,350,1200,120+,Open,SBD,M,Single-ply
 2,Joseph Cappellino,1988,USA,167.44,435,-455,455,455,335,-345,-345,335,-335,335,345,345,1135,120+,Open,SBD,M,Single-ply
-3,David Lupáč,1991,Czechia,146.44,405,425,435,435,315,325,332.5,332.5,330,-352.5,-352.5,330,1097.5,120+,Open,SBD,M,Single-ply
+3,David Lupač,1991,Czechia,146.44,405,425,435,435,315,325,332.5,332.5,330,-352.5,-352.5,330,1097.5,120+,Open,SBD,M,Single-ply
 4,Viktor Testsov,1989,Ukraine,135.03,420,-430,-435,420,340,-350,-350,340,330,-357.5,-357.5,330,1090,120+,Open,SBD,M,Single-ply
 5,Júlían J.K. Jóhannsson,1993,Iceland,161.43,385,-405,-405,385,295,305,-315,305,340,380,-390,380,1070,120+,Open,SBD,M,Single-ply
 6,Róbert Valach,1992,Slovakia,132.64,380,395,402.5,402.5,265,275,-282.5,275,325,350,360,360,1037.5,120+,Open,SBD,M,Single-ply
@@ -131,7 +131,7 @@ DQ,Hans Magne Bårtvedt,1983,Norway,172.31,-415,-415,-415,,-335,335,-345,335,340
 4,Valentina Vermenyuk,1986,Russia,51.67,175,-185,185,185,105,110,112.5,112.5,-170,-170,170,170,467.5,52,Open,SBD,F,Single-ply
 5,Stef Kean,1986,Canada,51.33,167.5,177.5,-182.5,177.5,90,95,97.5,97.5,170,175,-180,175,450,52,Open,SBD,F,Single-ply
 6,Vanessa Martin,1976,France,51.59,155,165,175,175,90,95,100,100,150,160,165,165,440,52,Open,SBD,F,Single-ply
-7,Juanita Najera,1981,USA,51.36,152.5,157.5,-162.5,157.5,87.5,95,100,100,155,165,-172.5,165,422.5,52,Open,SBD,F,Single-ply
+7,Juanita Najera #1,1981,USA,51.36,152.5,157.5,-162.5,157.5,87.5,95,100,100,155,165,-172.5,165,422.5,52,Open,SBD,F,Single-ply
 8,Trine Øgaard Bagger,1986,Denmark,51.72,145,155,160,160,-95,-95,95,95,165,-172.5,-177.5,165,420,52,Open,SBD,F,Single-ply
 9,Olimpia Felińska,1992,Poland,50.71,167.5,175,-180,175,85,90,-92.5,90,147.5,-155,-155,147.5,412.5,52,Open,SBD,F,Single-ply
 10,Yoriko Sakamaki,1990,Japan,51.25,145,-155,155,155,95,102.5,-110,102.5,145,155,-162.5,155,412.5,52,Open,SBD,F,Single-ply

@@ -29,7 +29,7 @@ Everton Soares Garcia,35,SBD,O,Wraps,M,126.9,140,300,315,-325,,315,210,-225,-230
 Luciano Delorenzi,24,SBD,O,Wraps,M,129.5,140,325,-345,345,,345,190,202.5,210,,210,285,302.5,312.5,,312.5,867.5,1,
 Aida Agüero,53,B,O,Multi-ply,F,71.2,75,,,,,,135,145,-150,,145,,,,,,145,1,
 José Eduardo Lelis,39,B,O,Raw,M,84,90,,,,,,110,-120,120,125,120,,,,,,120,1,
-Luis Martinez,43,B,O,Raw,M,84.6,90,,,,,,90,102.5,105,-110,105,,,,,,105,2,
+Luis Martinez #11,43,B,O,Raw,M,84.6,90,,,,,,90,102.5,105,-110,105,,,,,,105,2,
 Teomar David Nascimento Pereira do Carmo,22,B,J,Raw,M,71.1,75,,,,,,-130,-130,130,135,130,,,,,,130,1,
 Makson Pereira dos Santos,23,B,J,Raw,M,76.9,82.5,,,,,,120,-140,-140,,120,,,,,,120,1,
 Lucas Augusto Ferro e Silva,23,B,J,Raw,M,85.3,90,,,,,,-185,190,200,,200,,,,,,200,1,
@@ -58,7 +58,7 @@ Antonio Pereira Filho,37,B,O,Raw,M,114.7,125,,,,,,-210,210,-225,,210,,,,,,210,1,
 Ricardo Xavier de Souza,38,B,O,Raw,M,119.8,125,,,,,,180,-200,-200,,180,,,,,,180,2,
 Gelson de Olivera,34,B,O,Raw,M,141.6,140+,,,,,,-160,160,-180,,160,,,,,,160,1,
 Aida Agüero,53,B,M3,Raw,F,71.2,75,,,,,,125,135,140,,140,,,,,,140,1,
-Carina Chávez,22,B,J,Raw,F,59,60,,,,,,55,60,65,,65,,,,,,65,1,
+Carina Chávez #1,22,B,J,Raw,F,59,60,,,,,,55,60,65,,65,,,,,,65,1,
 Marina Araújo Ferreira,30,B,O,Raw,F,61,67.5,,,,,,60,75,-80,,75,,,,,,75,1,
 Silvia Helena Pereira,37,B,O,Raw,F,66.8,67.5,,,,,,45,47.5,50,,50,,,,,,50,2,
 Alcione Oliveira Silva,30,B,O,Raw,F,75,75,,,,,,-90,-95,100,,100,,,,,,100,1,
@@ -73,7 +73,7 @@ Marcos Antônio dos Santos,53,B,M3,Raw,M,94.2,100,,,,,,120,125,-130,,125,,,,,,12
 Gustavo Ramirez,45,B,M2,Raw,M,71.8,75,,,,,,135,142.5,145,,145,,,,,,145,1,Argentina
 Rafael Leonardo Silva,45,B,M2,Raw,M,87.6,90,,,,,,130,147.5,150,157.5,150,,,,,,150,1,Argentina
 Daniel Gomes,45,B,M2,Raw,M,85.9,90,,,,,,130,145,147.5,,147.5,,,,,,147.5,2,Brazil
-Rodrigo Sanchez,45,B,M2,Raw,M,93,100,,,,,,150,160,167.5,-172.5,167.5,,,,,,167.5,1,Argentina
+Rodrigo Sanchez,46,B,M2,Raw,M,93,100,,,,,,150,160,167.5,-172.5,167.5,,,,,,167.5,1,Argentina
 José Caetano Lourenço,46,B,M2,Raw,M,106.9,110,,,,,,180,,,,180,,,,,,180,1,Brazil
 Irlei Felipe,46,B,M2,Raw,M,103,110,,,,,,170,-180,-180,,170,,,,,,170,2,Brazil
 Marco Aurelio Gomes de Lima,45,B,M2,Raw,M,105.8,110,,,,,,140,150,155,,155,,,,,,155,3,Brazil
@@ -88,7 +88,7 @@ Marcio Rogério Lima,44,B,M1,Raw,M,114.9,125,,,,,,170,-185,-185,,170,,,,,,170,1,
 Daniela Silva,47,D,M2,Raw,F,52,52,,,,,,,,,,,100,110,120,,120,120,1,Argentina
 Leticia Bertotto,45,D,M2,Raw,F,82.1,82.5,,,,,,,,,,,-200,200,210,,210,210,1,Argentina
 Micaela Lopez,23,D,J,Raw,F,45,48,,,,,,,,,,,107.5,120,-125,,120,120,1,Argentina
-Carina Chávez,23,D,J,Raw,F,59.3,60,,,,,,,,,,,140,150,157.5,,157.5,157.5,1,Argentina
+Carina Chávez #1,23,D,J,Raw,F,59.3,60,,,,,,,,,,,140,150,157.5,,157.5,157.5,1,Argentina
 Florencia Mardones,19,D,T3,Raw,F,78,82.5,,,,,,,,,,,110,120,-130,,120,120,1,Argentina
 Emily Norce,15,D,T1,Raw,F,84.3,90,,,,,,,,,,,80,95,105,,105,105,1,Brazil
 Analia Figueroa,31,D,O,Raw,F,50,52,,,,,,,,,,,130,140,-145,,140,140,1,Argentina

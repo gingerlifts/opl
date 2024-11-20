@@ -1,5 +1,5 @@
 Name,Age,Sex,Division,Event,BodyweightKg,WeightClassKg,Equipment,Best3SquatKg,Best3BenchKg,Best3DeadliftKg,TotalKg,Place
-Tiffany Bellamy,37,F,Open,SBD,50.47,52,Wraps,92.5,45,112.5,250,1
+Tiffany Stone,37,F,Open,SBD,50.47,52,Wraps,92.5,45,112.5,250,1
 Taylor Nugent,25,F,Open,SBD,57.7,60,Wraps,120,52.5,142.5,315,1
 Kayce Hoover,24,F,Open,SBD,59.96,60,Wraps,125,62.5,125,312.5,2
 Dawn Bogart,43,F,Open,SBD,59.83,60,Single-ply,150,102.5,182.5,435,1
@@ -42,7 +42,7 @@ Bryan Glynn,25,M,Open,SBD,73.94,75,Wraps,167.5,142.5,215,525,1
 Ryan Reeves,28,M,Open,BD,70.4,75,Raw,,132.5,200,332.5,1
 Kevin Scarborough,24,M,Open,S,74.84,75,Raw,157.5,,,157.5,1
 Kevin Scarborough,24,M,Open,B,74.84,75,Raw,,137.5,,137.5,1
-Jason Hamilton,35,M,Novice,SBD,79.56,82.5,Raw,132.5,112.5,150,395,1
+Jason Hamilton #1,35,M,Novice,SBD,79.56,82.5,Raw,132.5,112.5,150,395,1
 Ramon Cloud,29,M,Open,SBD,79.51,82.5,Raw,220,165,287.5,672.5,1
 Randy Rabon,29,M,Open,SBD,81.87,82.5,Wraps,285,152.5,262.5,700,2
 Matt Borquez,29,M,Open,SBD,82.19,82.5,Wraps,260,175,247.5,682.5,3

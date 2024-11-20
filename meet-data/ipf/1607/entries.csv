@@ -21,7 +21,7 @@ DQ,Aziz Farooqi,Single-ply,SBD,M,1998,Japan,57.9,190,200,-210,200,115,-125,-125,
 4,Shota Murakami,Single-ply,SBD,M,1998,Japan,73.2,200,210,-220,210,-160,160,167.5,167.5,200,215,225,225,602.5,74,Sub-Juniors
 5,Rakan El Mourad,Single-ply,SBD,M,1998,Lebanon,72.3,202.5,-212.5,-212.5,202.5,145,152.5,155,155,220,-232.5,-232.5,220,577.5,74,Sub-Juniors
 6,Hubert Kończak,Single-ply,SBD,M,1998,Poland,72.8,215,-227.5,227.5,227.5,117.5,127.5,132.5,132.5,-210,210,-232.5,210,570,74,Sub-Juniors
-7,Adam Paczuk,Single-ply,SBD,M,1998,Hungary,71.9,-210,210,-220,210,150,-152.5,-152.5,150,195,205,-210,205,565,74,Sub-Juniors
+7,Ádám Paczuk,Single-ply,SBD,M,1998,Hungary,71.9,-210,210,-220,210,150,-152.5,-152.5,150,195,205,-210,205,565,74,Sub-Juniors
 8,Ignas Karaliūnas,Single-ply,SBD,M,1999,Lithuania,73.3,190,197.5,205,205,117.5,125,130,130,-190,-190,190,190,525,74,Sub-Juniors
 9,Gai Mitsuhashi,Single-ply,SBD,M,2000,Japan,70.8,170,180,-190,180,115,125,-132.5,125,200,210,-232.5,210,515,74,Sub-Juniors
 1,Ilya Kotenyov,Single-ply,SBD,M,1998,Kazakhstan,82.5,252.5,262.5,267.5,267.5,175,-180,-180,175,270,280,-285,280,722.5,83,Sub-Juniors
@@ -51,7 +51,7 @@ DQ,Aziz Farooqi,Single-ply,SBD,M,1998,Japan,57.9,190,200,-210,200,115,-125,-125,
 7,Filip Porteš,Single-ply,SBD,M,2000,Czechia,101,215,225,232.5,232.5,-115,120,-127.5,120,205,215,-225,215,567.5,105,Sub-Juniors
 8,Tomáš Novák #2,Single-ply,SBD,M,1999,Czechia,99.7,230,-250,250,250,135,-150,-150,135,160,180,-190,180,565,105,Sub-Juniors
 1,Dylon Cook,Single-ply,SBD,M,1998,USA,118.4,330,350,365.5,365.5,192.5,202.5,210,210,275,-285,285,285,860.5,120,Sub-Juniors
-2,Jack Johnson,Single-ply,SBD,M,1998,UK,118.1,275,290,300,300,225,235,245,245,275,300,-317.5,300,845,120,Sub-Juniors
+2,Jack Johnson #1,Single-ply,SBD,M,1998,UK,118.1,275,290,300,300,225,235,245,245,275,300,-317.5,300,845,120,Sub-Juniors
 3,Viktor Golinei,Single-ply,SBD,M,2000,Ukraine,119.2,260,280,300,300,-180,180,205,205,230,250,255,255,760,120,Sub-Juniors
 4,Tomasz Luliński,Single-ply,SBD,M,1998,Poland,116.2,190,205,212.5,212.5,150,160,-165,160,220,240,250,250,622.5,120,Sub-Juniors
 5,Mihkel Ruut,Single-ply,SBD,M,1999,Estonia,106.9,225,235,245,245,145,-177.5,-182.5,145,-220,220,-250,220,610,120,Sub-Juniors
@@ -86,7 +86,7 @@ DQ,Aziz Farooqi,Single-ply,SBD,M,1998,Japan,57.9,190,200,-210,200,115,-125,-125,
 9,Tomoki Maegawa,Single-ply,SBD,M,1994,Japan,73.1,225,235,237.5,237.5,175,182.5,-190,182.5,190,210,-225,210,630,74,Juniors
 DQ,Nikolas Gliebe,Single-ply,SBD,M,1997,Austria,73.1,-255,-260,-260,,150,162.5,-172.5,162.5,205,220,232.5,232.5,,74,Juniors
 DQ,Laurentiu Avram,Single-ply,SBD,M,1995,Romania,73.2,-232.5,-232.5,-232.5,,172.5,-177.5,-177.5,172.5,210,-230,-230,210,,74,Juniors
-DQ,Alexander Eriksson,Single-ply,SBD,M,1994,Sweden,73.3,287.5,300,307.5,307.5,-205,-205,-205,,235,275,-282.5,275,,74,Juniors
+DQ,Alexander Eriksson #1,Single-ply,SBD,M,1994,Sweden,73.3,287.5,300,307.5,307.5,-205,-205,-205,,235,275,-282.5,275,,74,Juniors
 1,Oleksandr Lebediev,Single-ply,SBD,M,1994,Ukraine,82.4,320,330,340,340,230,240,250,250,280,290,297.5,297.5,887.5,83,Juniors
 2,Kostiantyn Musiienko,Single-ply,SBD,M,1997,Ukraine,82.5,-302.5,302.5,-312.5,302.5,237.5,250,-260.5,250,-262.5,-262.5,262.5,262.5,815,83,Juniors
 3,Raynard Taylor,Single-ply,SBD,M,1997,USA,81,292.5,305,-315,305,185,-190,-190,185,275,292.5,-295,292.5,782.5,83,Juniors
@@ -191,7 +191,7 @@ DQ,Katerina Pinionzh,Single-ply,SBD,F,1998,Ukraine,74.6,130,142.5,152.5,152.5,-8
 2,Ayasa Minami,Single-ply,SBD,F,1993,Japan,50.7,132.5,140,-150,140,87.5,95,-100,95,110,117.5,-125,117.5,352.5,52,Juniors
 3,Sakiko Ito,Single-ply,SBD,F,1996,Japan,51.2,105,115,-125,115,50,55,62.5,62.5,115,125,127.5,127.5,305,52,Juniors
 DQ,Mia Engrenius,Single-ply,SBD,F,1997,Sweden,51,140,-145,-145,140,-100,-100,-100,,140,-150,-150,140,,52,Juniors
-1,Kimberly Johnson,Single-ply,SBD,F,1994,USA,55.8,170,177.5,185,185,110,117.5,120,120,165,172.5,177.5,177.5,482.5,57,Juniors
+1,Kimberly Johnson #1,Single-ply,SBD,F,1994,USA,55.8,170,177.5,185,185,110,117.5,120,120,165,172.5,177.5,177.5,482.5,57,Juniors
 2,Lauren Lent,Single-ply,SBD,F,1997,USA,55.9,192.5,-202.5,-202.5,192.5,90,95,97.5,97.5,170,-180,180,180,470,57,Juniors
 3,Ganna Gonchar,Single-ply,SBD,F,1993,Ukraine,56.9,160,170,180,180,120,130.5,132.5,132.5,140,145,150,150,462.5,57,Juniors
 4,Elena Borisova,Single-ply,SBD,F,1994,Russia,56.5,177.5,185,-190,185,97.5,102.5,-107.5,102.5,172.5,-182.5,-182.5,172.5,460,57,Juniors

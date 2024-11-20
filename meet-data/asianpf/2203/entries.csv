@@ -1,5 +1,5 @@
 Place,Name,BirthDate,Team,BodyweightKg,WeightClassKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Best3DeadliftKg,TotalKg,Division,Sex,Country,Equipment,Event
-1,Suresh P,1981-05-27,IND,58.9,59,260,-270,-270,260,165,175,-182.5,175,205,220,225,225,660,Open,M,India,Single-ply,SBD
+1,Puthiyandi Suresh Purayil Suresh,1981-05-27,IND,58.9,59,260,-270,-270,260,165,175,-182.5,175,205,220,225,225,660,Open,M,India,Single-ply,SBD
 2,Yadav Dharmendra Kumar Ramnayan,1993-10-01,IND,58.8,59,-245,245,-260,245,155,-162.5,167.5,167.5,220,230,-247.5,230,642.5,Open,M,India,Single-ply,SBD
 1,S.krupa Rao,1998-04-29,IND,65.5,66,247.5,-257.5,-257.5,247.5,-117.5,117.5,122.5,122.5,257.5,270,-277.5,270,640,Open,M,India,Single-ply,SBD
 2,Kadam Tushar,2001-02-14,IND,65.7,66,220,240,-250,240,140,155,-160,155,200,220,230,230,625,Open,M,India,Single-ply,SBD
@@ -38,7 +38,7 @@ DQ,Md. Shakruddin,2004-02-15,IND,58.5,59,-205,-205,-205,-205,115,122.5,-132.5,12
 1,Vadim Svechnikov,2004-08-14,KAZ,80.05,83,200,-210,210,210,-130,130,140,140,200,215,-225,215,565,Sub-Juniors,M,Kazakhstan,Single-ply,SBD
 1,Aibar Sapakov,2006-11-21,KAZ,93.65,105,180,200,-215,200,120,130,-135,130,180,190,200,200,530,Sub-Juniors,M,Kazakhstan,Single-ply,SBD
 1,N Balamurugan,2004-05-31,IND,134.5,120+,250,265,280,280,120,125,130,130,220,232.5,245,245,655,Sub-Juniors,M,India,Single-ply,SBD
-1,Krisha D Murali,2001-01-01,IND,52.25,53,175,190,197.5,197.5,90,100,,100,200,212.5,217.5,217.5,515,Juniors,M,India,Single-ply,SBD
+1,Krishna Done Murali,2001-01-01,IND,52.25,53,175,190,197.5,197.5,90,100,,100,200,212.5,217.5,217.5,515,Juniors,M,India,Single-ply,SBD
 2,Igilik Yerlan,2001-01-05,KAZ,52.7,53,120,130,140,140,92.5,100,-105,100,120,135,140,140,380,Juniors,M,Kazakhstan,Single-ply,SBD
 1,Azhar Bani Oraba Al,1999-09-01,OMN,53.75,59,140,-157.5,-170,140,100,110,-120,110,165,180,195,195,445,Juniors,M,India,Single-ply,SBD
 2,Elyas Kolabi,2000-06-06,IRI,57.35,59,120,155,-170,155,65,80,85,85,160,180,195,195,435,Juniors,M,Iran,Single-ply,SBD

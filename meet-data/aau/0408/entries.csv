@@ -8,7 +8,7 @@ WeightClassKg,Name,State,Age,BodyweightKg,Division,Best3BenchKg,Bench4Kg,TotalKg
 125,Chris Felix,MD,39,123.83,Open,200,,200,B,Single-ply,M,1
 125,Chris Felix,MD,39,123.83,Sub,200,,200,B,Single-ply,M,1
 60,Evan White,SC,20,58.06,R JR,55,,55,B,Raw,M,1
-67.5,William Turner,VA,61,67.13,RLM 60-64,110,,110,B,Raw,M,1
+67.5,William Turner #1,VA,61,67.13,RLM 60-64,110,,110,B,Raw,M,1
 67.5,David Wilson #13,VA,46,65.77,R Life,147.5,,147.5,B,Raw,M,1
 67.5,David Wilson #13,VA,46,65.77,RM 45-49,147.5,,147.5,B,Raw,M,1
 67.5,David Wilson #13,VA,46,65.77,R Open,147.5,,147.5,B,Raw,M,1
@@ -22,7 +22,7 @@ WeightClassKg,Name,State,Age,BodyweightKg,Division,Best3BenchKg,Bench4Kg,TotalKg
 100,Nate Jamison,MD,34,99.79,R Life,137.5,,137.5,B,Raw,M,1
 100,Andre McCullough,MD,27,92.53,R Life,135,,135,B,Raw,M,2
 100,William Thacker,VA,31,92.53,R Law/Mil,155,,155,B,Raw,M,1
-100,Anthony Jones,VA,37,92.08,R Law/Mil Sub,172.5,,172.5,B,Raw,M,1
+100,Anthony Jones #4,VA,37,92.08,R Law/Mil Sub,172.5,,172.5,B,Raw,M,1
 100,Teddy Russell,VA,37,96.16,R Sub,190,,190,B,Raw,M,1
 110,Matthew McQuade,VA,45,109.77,RLM 45-49,175,,175,B,Raw,M,1
 110,Harold Davis,NC,50,104.78,RLM 50-54,110,,110,B,Raw,M,1

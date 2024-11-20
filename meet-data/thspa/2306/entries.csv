@@ -10,7 +10,7 @@ Boys,51.71,8,Zach Alvarez,Fort Stockton,51.71,115.67,68.04,129.27,312.98,Single-
 Boys,51.71,9,Randy Jones,Seminole,50.62,122.47,52.16,124.74,299.37,Single-ply,SBD,M
 Boys,51.71,10,Rafael Corralez,Fort Stockton,51.62,117.93,63.5,117.93,299.37,Single-ply,SBD,M
 Boys,55.79,1,Tyler Nairn,Big Spring,54.52,206.38,99.79,170.1,476.27,Single-ply,SBD,M
-Boys,59.87,2,Daniel Sánchez,Midland Greenwood,56.02,149.69,86.18,156.49,392.36,Single-ply,SBD,M
+Boys,59.87,2,Daniel Sánchez #7,Midland Greenwood,56.02,149.69,86.18,156.49,392.36,Single-ply,SBD,M
 Boys,55.79,3,Noel Ybarra,Pecos,54.98,140.61,77.11,149.69,367.41,Single-ply,SBD,M
 Boys,55.79,4,Efren Miranda,Levelland,55.43,136.08,68.04,147.42,351.53,Single-ply,SBD,M
 Boys,55.79,5,Xzavier Estrada,Andrews,54.61,136.08,72.57,136.08,344.73,Single-ply,SBD,M
@@ -20,7 +20,7 @@ Boys,55.79,8,Kordell Lawerence,Dalhart,54.79,124.74,65.77,142.88,333.39,Single-p
 Boys,55.79,9,Christopher Gonzalez,Andrews,54.88,113.4,65.77,142.88,322.05,Single-ply,SBD,M
 Boys,55.79,10,Brysan Garrard,Vernon,55.34,129.27,63.5,117.93,310.71,Single-ply,SBD,M
 Boys,59.87,1,Zachary Salazar,Lamesa,58.51,158.76,95.25,167.83,421.84,Single-ply,SBD,M
-Boys,59.87,2,Daniel Hernandez,Pecos,59.6,151.95,90.72,167.83,410.5,Single-ply,SBD,M
+Boys,59.87,2,Daniel Hernandez #21,Pecos,59.6,151.95,90.72,167.83,410.5,Single-ply,SBD,M
 Boys,59.87,3,Isiah Petralba,Fort Stockton,59.33,158.76,92.99,156.49,408.23,Single-ply,SBD,M
 Boys,59.87,4,Emilio Miranda,Levelland,58.24,149.69,70.31,161.03,381.02,Single-ply,SBD,M
 Boys,67.13,5,Alex Lugo,Perryton,60.1,131.54,86.18,161.03,378.75,Single-ply,SBD,M
@@ -38,7 +38,7 @@ Boys,67.13,4,John Leija,Vernon,66.32,161.03,113.4,181.44,455.86,Single-ply,SBD,M
 Boys,67.13,5,Jacob Jackson,Vernon,65.05,165.56,106.59,172.37,444.52,Single-ply,SBD,M
 Boys,67.13,6,Brendan Garza,Snyder,66.22,149.69,90.72,181.44,421.84,Single-ply,SBD,M
 Boys,67.13,7,Kaiden Summerville,Perryton,62.69,158.76,92.99,158.76,410.5,Single-ply,SBD,M
-Boys,67.13,8,Oscar Solis,Pecos,65.23,147.42,111.13,147.42,405.97,Single-ply,SBD,M
+Boys,67.13,8,Oscar Solís,Pecos,65.23,147.42,111.13,147.42,405.97,Single-ply,SBD,M
 Boys,67.13,9,Britin Garcia,Andrews,62.32,136.08,72.57,161.03,369.68,Single-ply,SBD,M
 Boys,67.13,DQ,Manuel Cordova,Pecos,65.95,,,,,Single-ply,SBD,M
 Boys,74.84,1,Elliot Hanna,Levelland,70.13,219.99,127.01,244.94,591.94,Single-ply,SBD,M
@@ -87,7 +87,7 @@ Boys,99.79,9,Alex Johnson #7,Big Spring,98.07,204.12,138.35,163.29,505.76,Single
 Boys,99.79,DQ,Abraham Dominguez,Fort Stockton,98.7,192.78,117.93,188.24,,Single-ply,SBD,M
 Boys,99.79,DQ,Duston Vargas,Andrews,91.63,,,,,Single-ply,SBD,M
 Boys,99.79,DQ,Paul Mata,Snyder,97.43,197.31,115.67,,,Single-ply,SBD,M
-Boys,109.77,1,Esteban Lopez,Andrews,106.78,235.87,140.61,238.14,614.62,Single-ply,SBD,M
+Boys,109.77,1,Esteban López,Andrews,106.78,235.87,140.61,238.14,614.62,Single-ply,SBD,M
 Boys,109.77,2,Alex King,Levelland,106.96,208.65,145.15,244.94,598.74,Single-ply,SBD,M
 Boys,109.77,3,Jacob Harris,Dalhart,100.7,238.14,111.13,233.6,582.87,Single-ply,SBD,M
 Boys,109.77,4,Ben Madrid,Pecos,103.87,210.92,136.08,235.87,582.87,Single-ply,SBD,M
@@ -111,7 +111,7 @@ Boys,124.74,DQ,Zane Sorrells,Snyder,112.58,215.46,106.59,,,Single-ply,SBD,M
 Boys,124.74,DQ,Chris Simmons,Levelland,121.56,,,,,Single-ply,SBD,M
 Boys,124.74,DQ,Casey Stewart,Dalhart,117.66,229.06,120.2,,,Single-ply,SBD,M
 Boys,124.74+,1,Spencer Holsey,Borger,129.91,288.03,154.22,285.76,728.02,Single-ply,SBD,M
-Boys,124.74+,2,Jesus Rodriguez,Midland Greenwood,125.74,265.35,151.95,235.87,653.17,Single-ply,SBD,M
+Boys,124.74+,2,Jesús Rodríguez,Midland Greenwood,125.74,265.35,151.95,235.87,653.17,Single-ply,SBD,M
 Boys,124.74+,3,Nick Conner,Big Spring,132.27,260.82,151.95,204.12,616.89,Single-ply,SBD,M
 Boys,124.74+,4,Brandon Rowand,Levelland,155.58,244.94,142.88,226.8,614.62,Single-ply,SBD,M
 Boys,124.74+,5,Dominick Puente,Levelland,151.77,263.08,129.27,213.19,605.55,Single-ply,SBD,M
@@ -120,5 +120,5 @@ Boys,124.74+,7,Seth Jaramillo,Andrews,127.82,222.26,122.47,206.38,551.11,Single-
 Boys,124.74+,8,Alex Holguin,Monahans,128.37,226.8,117.93,197.31,542.04,Single-ply,SBD,M
 Boys,124.74+,9,Francisco Esparza,Snyder,137.71,199.58,115.67,210.92,526.17,Single-ply,SBD,M
 Boys,124.74+,DQ,Derek Gusman,Big Spring,151.95,233.6,117.93,210.92,,Single-ply,SBD,M
-Boys,124.74+,DQ,Manuel Martinez,Levelland,127.91,215.46,113.4,206.38,,Single-ply,SBD,M
+Boys,124.74+,DQ,Manuel Martinez #2,Levelland,127.91,215.46,113.4,206.38,,Single-ply,SBD,M
 Boys,124.74+,DQ,Trent Cottrell,Snyder,135.17,213.19,129.27,,,Single-ply,SBD,M

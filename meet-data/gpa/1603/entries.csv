@@ -7,7 +7,7 @@ Place,Name,Country,Equipment,Event,Sex,Tested,Division,Age,WeightClassKg,Bodywei
 1,Dario Dašić,Croatia,Wraps,SBD,M,No,Juniors 20-23,20,82.5,82.2,210,220,-235,,220,130,135,140,,140,220,235,-240,,235,595
 1,Darko Božak,,Wraps,SBD,M,No,Juniors 20-23,23,90,90,225,237.5,245,,245,140,147.5,152.5,,152.5,240,260,-270,,260,657.5
 2,Aleš Špiler,,Wraps,SBD,M,No,Juniors 20-23,23,90,89.9,200,210,220,,220,150,-160,160,,160,210,220,230,,230,610
-1,Marko Mari,,Wraps,SBD,M,No,Juniors 20-23,21,100,97.1,-240,240,255,,255,150,160,165,,165,250,270,-280,,270,690
+1,Markó Mari,,Wraps,SBD,M,No,Juniors 20-23,21,100,97.1,-240,240,255,,255,150,160,165,,165,250,270,-280,,270,690
 2,Dino Antić,,Wraps,SBD,M,No,Juniors 20-23,21,100,95.8,220,-230,-240,,220,145,-155,-160,,145,250,270,-280,,270,635
 DQ,Hrvoje Sirovec,Croatia,Wraps,SBD,M,No,Juniors 20-23,23,100,99.5,-340,-340,-350,,,-200,-200,,,,-280,,,,,
 1,Aleks Legiša,,Wraps,SBD,M,No,Juniors 20-23,22,125,115.9,235,245,255,,255,145,-160,-160,,145,275,290,300,,300,700
@@ -59,7 +59,7 @@ DQ,Mirza Muratović,,Wraps,SBD,M,No,Open,34,140,139,-270,-301,,,,200,220,-227.5,
 1,Marko Huzjak,Croatia,Raw,B,M,No,Open,28,82.5,82.3,,,,,,180,-190,190,,190,,,,,,190
 2,Dániel Égei,,Raw,B,M,No,Open,24,82.5,82.1,,,,,,160,170,-175,,170,,,,,,170
 1,Artur Miksa,,Raw,B,M,No,Open,32,90,84.9,,,,,,200,210,-217.5,,210,,,,,,210
-1,Oláh Ákos,,Raw,B,M,No,Open,27,100,98.9,,,,,,210,220,230,240.5,230,,,,,,230
+1,Ákos Oláh,,Raw,B,M,No,Open,27,100,98.9,,,,,,210,220,230,240.5,230,,,,,,230
 2,Hovhannes Yazichyan,,Raw,B,M,No,Open,45,100,93.9,,,,,,200,205,210,,210,,,,,,210
 3,Marijo Rukavina,Croatia,Raw,B,M,No,Open,32,100,97.7,,,,,,197.5,202.5,205,207.5,205,,,,,,205
 4,Goran Šišmanovič,,Raw,B,M,No,Open,34,100,98.5,,,,,,185,192.5,-195,,192.5,,,,,,192.5

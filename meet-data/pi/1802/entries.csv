@@ -18,7 +18,7 @@ Place,Name,BirthDate,BirthYear,Team,BodyweightKg,WeightClassKg,Best3SquatKg,Best
 1,Sandeep Kaur,1991-04-17,,PUN,57,57,125,60,165,350,F,Open,SBD,Raw
 2,Rajani Upadhyay,1979-08-11,,RAJ,55.3,57,130,67.5,132.5,330,F,Open,SBD,Raw
 3,Sudha Kumari,1979-01-06,,BIH,55.2,57,132.5,77.5,117.5,327.5,F,Open,SBD,Raw
-4,Karishma Guram Reddy,1989-01-19,,TEL,56.2,57,110,67.5,145,322.5,F,Open,SBD,Raw
+4,Karishma Reddy,1989-01-19,,TEL,56.2,57,110,67.5,145,322.5,F,Open,SBD,Raw
 5,Jyothi Lakshmi,1997-02-05,,KER,54.5,57,102.5,52.5,127.5,282.5,F,Open,SBD,Raw
 6,Shradha Rathod,1987-11-09,,MAH,56,57,100,55,127.5,282.5,F,Open,SBD,Raw
 7,Harsha Yadav,1994-12-20,,MP,56.7,57,87.5,35,100,222.5,F,Open,SBD,Raw
@@ -228,7 +228,7 @@ DQ,Susmita Das,1997-08-21,,WB,103,84+,,,,,F,Juniors,SBD,Raw
 2,Madhavi Nandwani,1968-12-17,,DEL,88.7,84+,65,42.5,105,212.5,F,Masters 2,SBD,Raw
 3,H. Ibempishak Devi,1965-03-01,,MNP,84.5,84+,35,25,70,130,F,Masters 2,SBD,Raw
 1,Anuja Tendolkar,1958-01-10,,MAH,104,84+,92.5,60,112.5,265,F,Masters 3,SBD,Raw
-1,S. Panneerselvam,1991-09-13,,PUD,58.1,59,185,115,230,530,M,Open,SBD,Raw
+1,Panneerselvam S,1991-09-13,,PUD,58.1,59,185,115,230,530,M,Open,SBD,Raw
 2,Manish Kumar Gupta,1990-05-11,,UP,58,59,185,128,185,497.5,M,Open,SBD,Raw
 3,Manmohan Rana,1998-09-12,,DEL,58.8,59,160,90,200,450,M,Open,SBD,Raw
 4,Sonu Sahoo,1992-04-20,,ODI,59,59,152.5,95,195,442.5,M,Open,SBD,Raw
@@ -431,7 +431,7 @@ DQ,Mannu Chaudhary,2003-03-05,,DEL,74,74,140,,,,M,Sub-Juniors,SBD,Raw
 7,Salman.S,2000-06-26,,KER,80,83,165,67.5,187.5,420,M,Sub-Juniors,SBD,Raw
 8,Kartik Nayak,2001-08-15,,MAH,80.6,83,155,85,180,420,M,Sub-Juniors,SBD,Raw
 9,U. Lokesh Goud,2000-02-13,,TEL,79.1,83,165,70,170,405,M,Sub-Juniors,SBD,Raw
-10,Karan,2001-12-24,,UP,79.3,83,140,80,180,400,M,Sub-Juniors,SBD,Raw
+10,Karan #1,2001-12-24,,UP,79.3,83,140,80,180,400,M,Sub-Juniors,SBD,Raw
 11,Abhishek Kumar Dubey,2003-08-07,,UP,81.8,83,125,95,170,390,M,Sub-Juniors,SBD,Raw
 12,S. Akhileshwar,2001-01-06,,PUD,77.9,83,150,77.5,160,387.5,M,Sub-Juniors,SBD,Raw
 13,Chandru. R. S,2001-08-30,,TN,80.9,83,140,80,165,385,M,Sub-Juniors,SBD,Raw
@@ -451,7 +451,7 @@ DQ,Mannu Chaudhary,2003-03-05,,DEL,74,74,140,,,,M,Sub-Juniors,SBD,Raw
 7,Daksh Singh Chouhan,2004-04-19,,RAJ,83.1,93,137.5,95,170,402.5,M,Sub-Juniors,SBD,Raw
 9,L. Sharath Chandra Reddy,2001-05-26,,TEL,84.5,93,157.5,70,165,392.5,M,Sub-Juniors,SBD,Raw
 10,Abhishek Hooda,2002-04-05,,HAR,88.9,93,120,105,160,385,M,Sub-Juniors,SBD,Raw
-11,Rahul Kumar,2001-07-05,,BIH,92,93,122.5,80,145,347.5,M,Sub-Juniors,SBD,Raw
+11,Rahul Kumar #2,2001-07-05,,BIH,92,93,122.5,80,145,347.5,M,Sub-Juniors,SBD,Raw
 12,Nikhil Kumar,2001-03-12,,BIH,86.5,93,110,60,155,325,M,Sub-Juniors,SBD,Raw
 13,Shagun Uppadhiya,2001-09-20,,HP,90.7,93,95,57.5,150,302.5,M,Sub-Juniors,SBD,Raw
 14,Ankit,2001-04-01,,HAR,86.6,93,105,50,120,275,M,Sub-Juniors,SBD,Raw
@@ -524,7 +524,7 @@ DQ,Santanu Banerjee,1996-03-12,,WB,59,59,,,,,M,Juniors,SBD,Raw
 6,Dhurv Naik,1997-12-05,,MP,64.8,66,155,118,200,472.5,M,Juniors,SBD,Raw
 7,Sudama Singh,1997-05-11,,ODI,66,66,165,105,200,470,M,Juniors,SBD,Raw
 8,P. Sravan Kumar,1996-09-03,,TEL,66,66,160,115,185,460,M,Juniors,SBD,Raw
-9,Karan,1996-02-02,,PUN,64,66,152.5,92.5,200,445,M,Juniors,SBD,Raw
+9,Karan #2,1996-02-02,,PUN,64,66,152.5,92.5,200,445,M,Juniors,SBD,Raw
 10,Manish Kumar,1998-04-17,,BIH,65.5,66,157.5,115,170,442.5,M,Juniors,SBD,Raw
 11,Sanjay.N,1998-08-17,,KTK,63.8,66,152.5,85,190,427.5,M,Juniors,SBD,Raw
 12,Sandeep,1998-06-02,,DEL,66,66,130,103,190,422.5,M,Juniors,SBD,Raw
@@ -736,7 +736,7 @@ DQ,Suraj Ram Pawar,1968-10-04,,JHAR,82.6,83,,,,,M,Masters 2,SBD,Raw
 4,Jayachandran.G,1950-05-24,,KER,69.3,74,65,57.5,100,222.5,M,Masters 3,SBD,Raw
 5,K. Dharnasingh,1955-03-06,,MNP,66.2,74,40,30,70,140,M,Masters 3,SBD,Raw
 1,Subhash.B.Shelwale,1958-06-01,,MAH,79.2,83,130,77.5,145,352.5,M,Masters 3,SBD,Raw
-2,Harish Kumar,1952-11-15,,KTK,81.5,83,130,82.5,140,352.5,M,Masters 3,SBD,Raw
+2,Harish Kumar #1,1952-11-15,,KTK,81.5,83,130,82.5,140,352.5,M,Masters 3,SBD,Raw
 3,Louis Naronha,1957-12-30,,MP,81.6,83,132.5,77.5,140,350,M,Masters 3,SBD,Raw
 4,Bhaskar Chandra Behera,1957-08-05,,ODI,81,83,125,80,140,345,M,Masters 3,SBD,Raw
 5,R. Sadanand,1958-03-03,,TEL,82.4,83,100,60,140,300,M,Masters 3,SBD,Raw

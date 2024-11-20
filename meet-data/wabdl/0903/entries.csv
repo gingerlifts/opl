@@ -19,7 +19,7 @@ WeightClassKg,Event,Sex,Equipment,Division,Name,Best3BenchKg,Best3DeadliftKg,Tot
 82.5,B,M,Single-ply,Open,Ryan Harris,227.5,,227.5,OR,USA,,,3
 82.5,B,M,Single-ply,Open,Chris Rayner,190,,190,OK,USA,,,4
 82.5,B,M,Single-ply,Open,Don Linerud,,,,ID,USA,,,DQ
-82.5,B,M,Single-ply,Open,Jeff Sussman,,,,CO,USA,,,DQ
+82.5,B,M,Single-ply,Open,Jeff Sussman #1,,,,CO,USA,,,DQ
 90,B,M,Single-ply,Open,Trey Jewett,300.5,,300.5,TX,USA,,,1
 90,B,M,Single-ply,Open,Kim Päivöke,250,,250,,Finland,,,2
 90,B,M,Single-ply,Open,Jody Woods,250,,250,CA,USA,,,3
@@ -36,7 +36,7 @@ WeightClassKg,Event,Sex,Equipment,Division,Name,Best3BenchKg,Best3DeadliftKg,Tot
 100,B,M,Single-ply,Open,Matt Vinopal,245,,245,WI,USA,,,4
 100,B,M,Single-ply,Open,Matthew Ogurek,240,,240,MI,USA,,,5
 100,B,M,Single-ply,Open,Rob Golgano,240,,240,ME,USA,,,6
-100,B,M,Single-ply,Open,James Houston,240,,240,CA,USA,,,7
+100,B,M,Single-ply,Open,James Houston #1,240,,240,CA,USA,,,7
 100,B,M,Single-ply,Open,Tatu Avola,240,,240,,Finland,,,8
 100,B,M,Single-ply,Open,Will Beavers,237.5,,237.5,CA,USA,,,9
 100,B,M,Single-ply,Open,Juha Pukkila,220.5,,220.5,,Finland,,,12
@@ -157,7 +157,7 @@ WeightClassKg,Event,Sex,Equipment,Division,Name,Best3BenchKg,Best3DeadliftKg,Tot
 90,B,M,Single-ply,Juniors 20-25,Bill Sanders,,,,MA,USA,,,DQ
 100,B,M,Single-ply,Juniors 20-25,Waldo Villarreal,180,,180,TX,USA,,,1
 100,B,M,Single-ply,Juniors 20-25,Adam Contreras #1,160,,160,CA,USA,,,2
-110,B,M,Single-ply,Juniors 20-25,Jose Trejo,190,,190,TX,USA,,,1
+110,B,M,Single-ply,Juniors 20-25,Jose Trejo #1,190,,190,TX,USA,,,1
 110,B,M,Single-ply,Juniors 20-25,Garrett Muro,185,,185,NV,USA,,,2
 110,B,M,Single-ply,Juniors 20-25,Tyson Eugene Baker,155,,155,OR,USA,,,3
 117.5,B,M,Single-ply,Juniors 20-25,Daniel Reeves,102.5,,102.5,AZ,USA,,,1
@@ -175,7 +175,7 @@ WeightClassKg,Event,Sex,Equipment,Division,Name,Best3BenchKg,Best3DeadliftKg,Tot
 90,B,M,Single-ply,Submasters 33-39,Coby Washburn,,,,TX,USA,,,DQ
 100,B,M,Single-ply,Submasters 33-39,Matthew Ogurek,240,,240,MI,USA,,,1
 100,B,M,Single-ply,Submasters 33-39,Ryan Duble,187.5,,187.5,OR,USA,,,2
-100,B,M,Single-ply,Submasters 33-39,James Houston,,,,CA,USA,,,DQ
+100,B,M,Single-ply,Submasters 33-39,James Houston #1,,,,CA,USA,,,DQ
 110,B,M,Single-ply,Submasters 33-39,Joseph Gerald Pablo,165,,165,MT,USA,,,1
 110,B,M,Single-ply,Submasters 33-39,Ike Pablo,150,,150,MT,USA,,,2
 110,B,M,Single-ply,Submasters 33-39,Christian Draayer,145,,145,MN,USA,,,3
@@ -487,7 +487,7 @@ WeightClassKg,Event,Sex,Equipment,Division,Name,Best3BenchKg,Best3DeadliftKg,Tot
 67.5,D,M,Single-ply,Juniors 20-25,Nick Lenhart,,245,245,UT,USA,,,1
 67.5,D,M,Single-ply,Juniors 20-25,Waldo Cardenas,,212.5,212.5,TX,USA,,,2
 75,D,M,Single-ply,Juniors 20-25,Ray Segura,,195,195,WA,USA,,,1
-75,D,M,Single-ply,Juniors 20-25,Raul Hernandez,,172.5,172.5,,Mexico,,,2
+75,D,M,Single-ply,Juniors 20-25,Raul Hernandez #2,,172.5,172.5,,Mexico,,,2
 75,D,M,Single-ply,Juniors 20-25,Humberto Trejo,,160,160,TX,USA,,,3
 82.5,D,M,Single-ply,Juniors 20-25,A. J. Mangum,,320.5,320.5,TX,USA,,,1
 82.5,D,M,Single-ply,Juniors 20-25,Carlos Mata,,232.5,232.5,TX,USA,,,2
@@ -501,7 +501,7 @@ WeightClassKg,Event,Sex,Equipment,Division,Name,Best3BenchKg,Best3DeadliftKg,Tot
 100,D,M,Single-ply,Juniors 20-25,Andy Munsey,,260,260,OR,USA,,,2
 100,D,M,Single-ply,Juniors 20-25,Adam Contreras #1,,182.5,182.5,CA,USA,,,3
 110,D,M,Single-ply,Juniors 20-25,Garrett Muro,,317.5,317.5,NV,USA,,,1
-110,D,M,Single-ply,Juniors 20-25,Jose Trejo,,212.5,212.5,TX,USA,,,2
+110,D,M,Single-ply,Juniors 20-25,Jose Trejo #1,,212.5,212.5,TX,USA,,,2
 125,D,M,Single-ply,Juniors 20-25,Valente Inniss-Thompson,,272.5,272.5,TX,USA,,,1
 140+,D,M,Single-ply,Juniors 20-25,Frank Ginez III,,275,275,TX,USA,,,1
 75,D,M,Single-ply,Submasters 33-39,Marchand Fleming,,250,250,OK,USA,,,1

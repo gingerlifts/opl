@@ -14,7 +14,7 @@ Place,Name,State,WeightClassKg,BodyweightKg,Age,Best3SquatKg,Best3BenchKg,Best3D
 1,Juaquin Greaves,GA,52,37.9,13,52.5,35,65,152.5,M,Juniors 13-15,Raw,Yes,SBD
 1,Aaron Camp,GA,56,53.8,13,57.5,42.5,85,185,M,Juniors 13-15,Raw,Yes,SBD
 1,Erick Dejesus,GA,75,74,19,182.5,87.5,205,475,M,Juniors 18-19,Raw,Yes,SBD
-1,Michael Vargas,NC,75,69.2,20,205,125,230,560,M,Juniors 20-23,Raw,Yes,SBD
+1,Michael Vargas #3,NC,75,69.2,20,205,125,230,560,M,Juniors 20-23,Raw,Yes,SBD
 1,Salomon Aguilera,GA,82.5,79,19,185,125,245,555,M,Juniors 18-19,Raw,Yes,SBD
 2,Saul Pena,GA,82.5,81,19,170,125,195,490,M,Juniors 18-19,Raw,Yes,SBD
 3,Matt Mayer,GA,82.5,79.2,19,125,87.5,167.5,380,M,Juniors 18-19,Raw,Yes,SBD
@@ -24,7 +24,7 @@ Place,Name,State,WeightClassKg,BodyweightKg,Age,Best3SquatKg,Best3BenchKg,Best3D
 1,Juaquin Greaves,GA,52,37.9,13,52.5,35,65,152.5,M,Open,Raw,Yes,SBD
 1,Aaron Camp,GA,56,53.8,13,57.5,42.5,85,185,M,Open,Raw,Yes,SBD
 1,Brandon Maddox #1,AL,75,75,23,252.5,192.5,270,715,M,Open,Raw,Yes,SBD
-2,Michael Vargas,NC,75,69.2,20,205,125,230,560,M,Open,Raw,Yes,SBD
+2,Michael Vargas #3,NC,75,69.2,20,205,125,230,560,M,Open,Raw,Yes,SBD
 3,Erick Dejesus,GA,75,74,19,182.5,87.5,205,475,M,Open,Raw,Yes,SBD
 1,Steven Archer,NC,82.5,81.8,25,240,152.5,255,647.5,M,Open,Raw,Yes,SBD
 2,Christopher Wos,GA,82.5,81.4,24,202.5,137.5,237.5,577.5,M,Open,Raw,Yes,SBD
@@ -68,7 +68,7 @@ Place,Name,State,WeightClassKg,BodyweightKg,Age,Best3SquatKg,Best3BenchKg,Best3D
 1,Jamarius Whiteside,SC,110,106.9,25,237.5,152.5,292.5,682.5,M,Open,Wraps,Yes,SBD
 2,Ken Jones #2,MO,110,107.9,25,232.5,165,260,657.5,M,Open,Wraps,Yes,SBD
 1,Josh Payton,SC,140+,148.5,26,307.5,210,272.5,790,M,Open,Wraps,Yes,SBD
-1,Gary Johnson,AL,67.5,67.2,64,105,70,142.5,317.5,M,Masters 60-64,Wraps,Yes,SBD
+1,Gary Johnson #2,AL,67.5,67.2,64,105,70,142.5,317.5,M,Masters 60-64,Wraps,Yes,SBD
 1,Mitchell Byrd,GA,82.5,80,23,,135,,135,M,Juniors 20-23,Raw,Yes,B
 1,Frederick Evans,GA,82.5,78.2,49,,137.5,,137.5,M,Open,Raw,Yes,B
 2,Mitchell Byrd,GA,82.5,80,23,,135,,135,M,Open,Raw,Yes,B
