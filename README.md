@@ -88,6 +88,14 @@ sudo apt-get install cargo rust curl make npm python3-bs4 flake8 ansible paralle
     * Navigate to the repository directory. If you used GitHub Desktop, the command is `cd Documents\GitHub\opl-data`.
     * Run the checker: `cargo run --bin checker`.
 
+### macOS (Universal)
+
+Follow the instructions for Fedora, but install dependencies with [Homebrew](https://brew.sh/):
+
+```bash
+brew install rust make node jemalloc flake8 ansible parallel
+```
+
 ### Docker
 
 To run the server using Docker, simply build and run:
