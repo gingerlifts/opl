@@ -5,8 +5,7 @@ FROM rust:slim-buster AS builder
 RUN apt-get update -qq && apt-get install -y curl libjemalloc2 && \
     curl -sL https://deb.nodesource.com/setup_16.x | bash - && \
     apt-get install -y git nodejs python3-pip && \
-    pip3 install toml flake8 && \
-    npm install -g uglify-js commander
+    pip3 install toml flake8
 
 # Move to our project directory
 WORKDIR /opt/openpowerlifting
