@@ -3,9 +3,10 @@ FROM rust:slim-buster AS builder
 
 # Install our box dependencies in one, easily-cached layer image
 RUN apt-get update -qq && apt-get install -y curl libjemalloc2 && \
-    #curl -sL https://deb.nodesource.com/setup_14.x | bash - && \
-    apt-get install -y git npm python3-pip uglifyjs && \
-    pip3 install toml flake8
+    curl -sL https://deb.nodesource.com/setup_16.x | bash - && \
+    apt-get install -y git nodejs python3-pip && \
+    pip3 install toml flake8 && \
+    npm install -g uglify-js commander
 
 # Move to our project directory
 WORKDIR /opt/openpowerlifting
