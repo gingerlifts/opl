@@ -61,7 +61,7 @@ Build the project and run the server:
 
 ```bash
 make
-cargo run --release --bin server -- --set-cwd ./server
+cargo run --release --bin server
 ```
 
 ### Ubuntu 20.04 LTS (Focal)
