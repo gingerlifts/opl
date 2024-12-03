@@ -61,7 +61,7 @@ run-checker:
   before_script:
     - cd ${CI_PROJECT_DIR}
   script:
-    - checker --project-root ${CI_PROJECT_DIR} --timing
+    - checker --project-root ${CI_PROJECT_DIR} --timing --allow-crlf
     - tests/check-lifter-data
   rules:
     # Build on any branch off main. This explicitly allows for checks to run prior to MR creation.
@@ -71,6 +71,15 @@ run-checker:
           - "meet-data/**/*.csv" # Run the checker if CSV meet data changed (not just scripts).
           - "**/CONFIG.toml" # Run the checker if federation configurations changed.
           - "lifter-data/**/*" # Run the checker if any lifter data changed.
+
+# Checks that all files have UNIX line endings (\n) instead of Windows line endings (\r\n).
+line-endings:
+  stage: check
+  image: ${CI_REGISTRY}/openpowerlifting/opl-data/opl-checker:latest
+  before_script:
+    - cd ${CI_PROJECT_DIR}
+  script:
+    - tests/check-line-endings
 
 # Checks that Python scripts have an enforced style.
 python-style:
