@@ -1,2 +1,6 @@
 Federation,Date,MeetCountry,MeetState,MeetTown,MeetName
+<<<<<<< HEAD:meet-data/ssau/2401/meet.csv
 SSAU,2024-04-21,Australia,QLD,,Lifting the Phoenix I
+=======
+FEPOA,2024-11-16,Argentina,,La Plata,Metropolitano
+>>>>>>> f6e69fd726d9bcf5a5535732f510cacbb2d35ff7:meet-data/fepoa/2401/meet.csv

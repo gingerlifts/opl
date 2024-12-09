@@ -10,7 +10,7 @@
 #       opl-checker
 
 # Build checker binary
-FROM rust:1.82-slim AS builder
+FROM rust:slim AS builder
 
 RUN rustup target add x86_64-unknown-linux-musl
 
@@ -34,6 +34,9 @@ RUN cargo build --release --package checker \
 # Use a smaller base image for the final image.
 # TODO: Once check-lifter-data is folded into the checker proper, this can be stock alpine.
 FROM python:3.12.6-alpine
+
+# Ripgrep speeds up `tests/check-line-endings`.
+RUN apk --no-cache add ripgrep
 
 COPY --from=builder \
         target/x86_64-unknown-linux-musl/release/checker /usr/bin/
