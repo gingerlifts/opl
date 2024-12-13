@@ -1,6 +1,6 @@
 Place,Name,Sex,BirthYear,Age,Equipment,Division,BodyweightKg,WeightClassKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Best3DeadliftKg,TotalKg,Event,BirthDate
 1,Hazel Chin,F,2002,22,Sleeves,Junior,50.75,52,67.5,75,82.5,82.5,52.5,55,60,60,92.5,100,107.5,107.5,250,SBD,
-1,Jenna Alatas,F,2004,20,Sleeves,Junior,84.9,84,145,155,165.5,165.5,62.5,70,-75.5,70,155,167.5,175,175,410.5,SBD,
+1,Jenna Alatas,F,2004,20,Sleeves,Junior,84.9,84+,145,155,165.5,165.5,62.5,70,-75.5,70,155,167.5,175,175,410.5,SBD,
 1,Claudia Lin-Pei Khoo,F,1975,49,Sleeves,Master 1,50.25,52,67.5,72.5,75,75,35,37.5,-40,37.5,87.5,95,102.5,102.5,215,SBD,
 1,Jeanette Elliott,F,1977,47,Sleeves,Master 1,61.1,63,60,65,67.5,67.5,40,42.5,-45,42.5,85,90,95,95,205,SBD,
 1,Sharmala Pillay,F,1983,41,Sleeves,Master 1,81.25,84,-70,70,-95,70,-30,35,-42.5,35,80,110,120,120,225,SBD,
