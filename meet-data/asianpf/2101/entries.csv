@@ -142,7 +142,7 @@ DQ,Farid Salehi,Juniors,1998,Iran,82,83,-205,205,-227.5,205,170,180,-190,180,-24
 2,Iroda Abdyrova,Juniors,2001,Kazakhstan,79.4,84,,,,,90,-95,95,95,,,,,95,B,Raw,,F
 1,Tomiris Korniyenko,Juniors,1998,Kazakhstan,84.2,84+,,,,,60,72.5,77.5,77.5,,,,,77.5,B,Raw,,F
 2,J Puthran Deepthika,Juniors,2002,India,84.25,84+,,,,,65,70,77.5,77.5,,,,,77.5,B,Raw,,F
-1,Mehta Neeta,Masters 1,1977,India,49.95,52,,,,,50,52.5,55,55,,,,,55,B,Raw,,F
+1,Neeta Mehta,Masters 1,1977,India,49.95,52,,,,,50,52.5,55,55,,,,,55,B,Raw,,F
 1,Meena Sharma,Masters 1,1974,India,57.6,63,,,,,52.5,-55,60,60,,,,,60,B,Raw,,F
 1,Deepa K S,Masters 1,1978,India,71.4,76,,,,,45,50,52.5,52.5,,,,,52.5,B,Raw,,F
 1,Marina Altaibaeva,Masters 1,1973,Kazakhstan,114.6,84+,,,,,40,45,50,50,,,,,50,B,Raw,,F
@@ -186,8 +186,8 @@ DQ,Farid Salehi,Juniors,1998,Iran,82,83,-205,205,-227.5,205,170,180,-190,180,-24
 1,Oleg Butenko,Open,1983,Kazakhstan,81.25,83,,,,,-270,270,,270,,,,,270,B,Single-ply,,M
 2,Ashish Jaiman,Open,1988,India,81.2,83,,,,,175,-182.5,-182.5,175,,,,,175,B,Single-ply,,M
 1,Tsenddorj Tsogtmagnai,Open,1985,Mongolia,92.25,93,,,,,-200,205,212.5,212.5,,,,,212.5,B,Single-ply,,M
-2,Rahul Sharma,Open,1992,India,88.8,93,,,,,170,-180,-182.5,170,,,,,170,B,Single-ply,,M
-DQ,Parul Kumar,Open,1986,India,85.55,93,,,,,-180,-180,-180,-180,,,,,,B,Single-ply,,M
+2,Rahul Sharma #1,Open,1992,India,88.8,93,,,,,170,-180,-182.5,170,,,,,170,B,Single-ply,,M
+DQ,Parul Kumar #2,Open,1986,India,85.55,93,,,,,-180,-180,-180,-180,,,,,,B,Single-ply,,M
 DQ,Askar Shokhanov,Open,1983,Kazakhstan,92.05,93,,,,,-320,-320,-320,-320,,,,,,B,Single-ply,,M
 DQ,Issa Janayev,Open,1986,Kazakhstan,92.35,93,,,,,-235,-235,-235,-235,,,,,,B,Single-ply,,M
 1,Sergei Vaigant,Open,1989,Kazakhstan,104.45,105,,,,,-305,305,317.5,317.5,,,,,317.5,B,Single-ply,,M
@@ -251,7 +251,7 @@ DQ,Teskhuu Ichinnorov,Masters 2,1971,Mongolia,98.75,105,,,,,-215,-215,-217.5,-21
 2,Iroda Abdyrova,Juniors,2001,Kazakhstan,79.4,84,,,,,90,-95,95,95,,,,,95,B,Raw,,F
 1,Tomiris Korniyenko,Juniors,1998,Kazakhstan,84.2,84+,,,,,60,72.5,77.5,77.5,,,,,77.5,B,Raw,,F
 2,J Puthran Deepthika,Juniors,2002,India,84.25,84+,,,,,65,70,77.5,77.5,,,,,77.5,B,Raw,,F
-1,Mehta Neeta,Masters 1,1977,India,49.95,52,,,,,50,52.5,55,55,,,,,55,B,Raw,,F
+1,Neeta Mehta,Masters 1,1977,India,49.95,52,,,,,50,52.5,55,55,,,,,55,B,Raw,,F
 1,Meena Sharma,Masters 1,1974,India,57.6,63,,,,,52.5,-55,60,60,,,,,60,B,Raw,,F
 1,Deepa K S,Masters 1,1978,India,71.4,76,,,,,45,50,52.5,52.5,,,,,52.5,B,Raw,,F
 1,Marina Altaibaeva,Masters 1,1973,Kazakhstan,114.6,84+,,,,,40,45,50,50,,,,,50,B,Raw,,F
@@ -269,9 +269,9 @@ DQ,Teskhuu Ichinnorov,Masters 2,1971,Mongolia,98.75,105,,,,,-215,-215,-217.5,-21
 2,Askar Shokhanov,Open,1983,Kazakhstan,91.15,93,,,,,177.5,182.5,190,190,,,,,190,B,Raw,,M
 3,Hamid Valizadeh Joshaghan,Open,1987,Iran,92.35,93,,,,,185,-190,-190,185,,,,,185,B,Raw,,M
 4,Enkhnasan Purevjav,Open,1982,Mongolia,92.45,93,,,,,175,180,-185,180,,,,,180,B,Raw,,M
-5,Parul Kumar,Open,1986,India,86,93,,,,,165,-175,-180,165,,,,,165,B,Raw,,M
+5,Parul Kumar #2,Open,1986,India,86,93,,,,,165,-175,-180,165,,,,,165,B,Raw,,M
 6,Michel El Maalouf,Open,1987,Lebanon,92.5,93,,,,,150,157.5,-162.5,157.5,,,,,157.5,B,Raw,,M
-7,Rahul Sharma,Open,1992,India,89.3,93,,,,,130,145,,145,,,,,145,B,Raw,,M
+7,Rahul Sharma #1,Open,1992,India,89.3,93,,,,,130,145,,145,,,,,145,B,Raw,,M
 1,Denis Rybka,Open,1985,Kazakhstan,104.85,105,,,,,210,217.5,-222.5,217.5,,,,,217.5,B,Raw,,M
 2,Ebrahim Abdollahi,Open,1994,Iran,102.75,105,,,,,210,-220,-220,210,,,,,210,B,Raw,,M
 3,Kirill Vertmiller,Open,1984,Kazakhstan,102.6,105,,,,,205,-210,-210,205,,,,,205,B,Raw,,M

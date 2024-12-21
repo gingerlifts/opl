@@ -15,7 +15,7 @@ Place,Name,BirthDate,BirthYear,Team,BodyweightKg,WeightClassKg,Best3SquatKg,Best
 7,Radha Kumari,1986-02-05,,J&k,51.5,52,85,50,107.5,242.5,F,Open,SBD,Raw
 8,Anchal Mishra,1995-11-11,,UP,51,52,82.5,47.5,105,235,F,Open,SBD,Raw
 9,Sena Gadriya,1993-12-22,,MP,52,52,60,30,90,180,F,Open,SBD,Raw
-1,Sandeep Kaur,1991-04-17,,PUN,57,57,125,60,165,350,F,Open,SBD,Raw
+1,Sandeep Kaur #1,1991-04-17,,PUN,57,57,125,60,165,350,F,Open,SBD,Raw
 2,Rajani Upadhyay,1979-08-11,,RAJ,55.3,57,130,67.5,132.5,330,F,Open,SBD,Raw
 3,Sudha Kumari,1979-01-06,,BIH,55.2,57,132.5,77.5,117.5,327.5,F,Open,SBD,Raw
 4,Karishma Reddy,1989-01-19,,TEL,56.2,57,110,67.5,145,322.5,F,Open,SBD,Raw
@@ -32,7 +32,7 @@ DQ,Gurpreet Kaur,1993-10-04,,J&k,55.5,57,,,,,F,Open,SBD,Raw
 1,Priyanka Vaishya,1992-09-29,,MP,62.8,63,140,77.5,175,392.5,F,Open,SBD,Raw
 2,Vummalla Mallika Yadav,1994-10-14,,TEL,63,63,170,75,140,385,F,Open,SBD,Raw
 3,Gauri.A.Shinde,1991-05-07,,MAH,60.5,63,110,55,135,300,F,Open,SBD,Raw
-4,Anjali Sharma,1991-05-25,,RAJ,61.7,63,112.5,67.5,120,300,F,Open,SBD,Raw
+4,Anjali Sharma #3,1991-05-25,,RAJ,61.7,63,112.5,67.5,120,300,F,Open,SBD,Raw
 5,Asma Khan Alvi,1991-07-01,,UP,61.7,63,97.5,67.5,120,285,F,Open,SBD,Raw
 6,V. Agilandeswari,1985-05-19,,PUD,60.6,63,95,55,120,270,F,Open,SBD,Raw
 7,P. Kumari,1995-06-02,,AP,61.7,63,80,40,110,230,F,Open,SBD,Raw
@@ -172,10 +172,10 @@ DQ,Devi Singh,1999-02-08,,ODI,51.9,52,,,,,F,Juniors,SBD,Raw
 8,Saveri,1999-03-15,,DEL,52.5,57,50,30,67.5,147.5,F,Juniors,SBD,Raw
 1,Neenu Varghese,1995-06-18,,KER,62.8,63,130,62.5,167.5,360,F,Juniors,SBD,Raw
 2,Manju Rani,1999-12-27,,HAR,62.8,63,130,77.5,150,357.5,F,Juniors,SBD,Raw
-3,Anjali Sharma,1999-05-25,,RAJ,62.8,63,117.5,62.5,115,295,F,Juniors,SBD,Raw
+3,Anjali Sharma #1,1999-05-25,,RAJ,62.8,63,117.5,62.5,115,295,F,Juniors,SBD,Raw
 4,Sumpi Bora,1996-09-27,,ASM,63,63,90,45,125,260,F,Juniors,SBD,Raw
 5,Pooja.D,1995-10-30,,KTK,63,63,102.5,50,107.5,260,F,Juniors,SBD,Raw
-6,Shama Parveen,1997-05-10,,DEL,59.5,63,85,47.5,120,252.5,F,Juniors,SBD,Raw
+6,Shama Parveen #1,1997-05-10,,DEL,59.5,63,85,47.5,120,252.5,F,Juniors,SBD,Raw
 7,Aditi Parshetty,1997-08-20,,MAH,60.5,63,85,50,115,250,F,Juniors,SBD,Raw
 8,Babitha. M. Babu,1998-02-05,,KER,62,63,92.5,35,122.5,250,F,Juniors,SBD,Raw
 9,Bandita Tung,1998-04-09,,ODI,59,63,80,35,95,210,F,Juniors,SBD,Raw
@@ -235,14 +235,14 @@ DQ,Susmita Das,1997-08-21,,WB,103,84+,,,,,F,Juniors,SBD,Raw
 5,Bodh Raj,1984-02-22,,J & k,58.6,59,137.5,113,165,415,M,Open,SBD,Raw
 6,Prashant Padavi,1992-04-18,,MAH,56.4,59,117.5,65,160,342.5,M,Open,SBD,Raw
 7,Lucky,1998-03-05,,HP,55.8,59,110,55,135,300,M,Open,SBD,Raw
-8,Deepak,2000-09-13,,HAR,57.6,59,95,65,140,300,M,Open,SBD,Raw
-9,Deepak Kumar,1999-02-19,,HP,55.7,59,60,35,90,185,M,Open,SBD,Raw
+8,Deepak #3,2000-09-13,,HAR,57.6,59,95,65,140,300,M,Open,SBD,Raw
+9,Deepak Kumar #2,1999-02-19,,HP,55.7,59,60,35,90,185,M,Open,SBD,Raw
 DQ,Deepesh Tiwari,1992-06-27,,MP,59,59,,,,,M,Open,SBD,Raw
 DQ,Basanta Maleka,1995-07-01,,ODI,57.2,59,,,,,M,Open,SBD,Raw
 DQ,S. V. Shaji,,1974,OFB,59,59,,,,,M,Open,SBD,Raw
 1,P. Manjappa,1988-02-03,,KTK,65.8,66,210,123,250,582.5,M,Open,SBD,Raw
 2,Bichitra Nayak,1993-07-07,,ODI,65.2,66,190,143,230,562.5,M,Open,SBD,Raw
-3,Vijay Kumar,1982-12-10,,DEL,65.4,66,190,100,230,520,M,Open,SBD,Raw
+3,Vijay Kumar #1,1982-12-10,,DEL,65.4,66,190,100,230,520,M,Open,SBD,Raw
 4,S. Kamalapriyan,1995-06-27,,PUD,66,66,190,105,212.5,507.5,M,Open,SBD,Raw
 5,Ashish Dey,1996-01-01,,JHAR,63.3,66,190,100,212.5,502.5,M,Open,SBD,Raw
 6,P. Sravan Kumar,1996-09-03,,TEL,66,66,160,118,195,472.5,M,Open,SBD,Raw
@@ -256,29 +256,29 @@ DQ,S. V. Shaji,,1974,OFB,59,59,,,,,M,Open,SBD,Raw
 DQ,Virender Singh,1997-03-14,,HP,59.2,66,,,,,M,Open,SBD,Raw
 DQ,Hiteshwar Singh,1993-04-06,,HP,62.7,66,,,,,M,Open,SBD,Raw
 DQ,Manoj Mhalaskar,1994-01-20,,MAH,66,66,,,,,M,Open,SBD,Raw
-1,Pradeep Kumar,1988-05-04,,KTK,74,74,200,145,230,575,M,Open,SBD,Raw
+1,Pradeep Kumar #3,1988-05-04,,KTK,74,74,200,145,230,575,M,Open,SBD,Raw
 2,Vikas Damare,1991-07-26,,MAH,73.4,74,190,135,230,555,M,Open,SBD,Raw
 3,Kiran B. Thundil,1994-02-18,,KER,72,74,212.5,108,220,540,M,Open,SBD,Raw
-4,Davinder Singh,1990-01-30,,PUN,72.2,74,182.5,123,205,510,M,Open,SBD,Raw
+4,Davinder Singh #1,1990-01-30,,PUN,72.2,74,182.5,123,205,510,M,Open,SBD,Raw
 5,Samarjeet,1990-10-14,,J & k,74,74,177.5,113,215,505,M,Open,SBD,Raw
 6,Manoj Kumar Sahoo,1991-07-01,,ODI,72.6,74,160,120,215,495,M,Open,SBD,Raw
 7,P. Sai Ram,1993-05-09,,TEL,71.7,74,160,95,210,465,M,Open,SBD,Raw
 8,Abhishekh Gupta,1993-07-19,,WB,72,74,145,110,210,465,M,Open,SBD,Raw
-9,Deepak Kumar,,,UP,71.9,74,160,97.5,195,452.5,M,Open,SBD,Raw
+9,Deepak Kumar #3,,,UP,71.9,74,160,97.5,195,452.5,M,Open,SBD,Raw
 10,Chetan Sharma,1992-06-25,,CHD,69.2,74,130,100,170,400,M,Open,SBD,Raw
 11,Tourangham Satish Meetei,,,MNP,69.5,74,120,100,150,370,M,Open,SBD,Raw
 12,K. Krishnamurthy,1979-01-21,,PUD,72.3,74,130,85,150,365,M,Open,SBD,Raw
 13,Ghanshyam Singh,1988-05-13,,UTK,72.9,74,90,65,150,305,M,Open,SBD,Raw
 14,Ghanshyam,1995-09-20,,HP,66.8,74,95,65,140,300,M,Open,SBD,Raw
 15,Virendra Singh Gurjar,1988-09-25,,RAJ,69.8,74,90,40,80,210,M,Open,SBD,Raw
-DQ,Gaurav Kumar,1998-11-09,,CHT,68.7,74,112.5,,,,M,Open,SBD,Raw
+DQ,Gaurav Kumar #1,1998-11-09,,CHT,68.7,74,112.5,,,,M,Open,SBD,Raw
 DQ,Ishwar Singh,2000-05-20,,HP,73.3,74,90,,,,M,Open,SBD,Raw
 1,Vishwanatha B,1991-01-09,,KTK,82,83,225,130,290,645,M,Open,SBD,Raw
 2,D. Laxmi Narayana,1976-09-12,,AP,82.4,83,245,125,255,625,M,Open,SBD,Raw
 3,Mahendar Kumar Singh,1989-11-23,,JHAR,82.3,83,235,148,235,617.5,M,Open,SBD,Raw
 4,Prakash Sahu,1995-05-27,,MAH,81.5,83,205,138,265,607.5,M,Open,SBD,Raw
 5,Ashraf,1978-11-04,,J & k,81.9,83,220,105,275,600,M,Open,SBD,Raw
-6,Sunil,1987-06-16,,DEL,80.5,83,200,140,252.5,592.5,M,Open,SBD,Raw
+6,Sunil #2,1987-06-16,,DEL,80.5,83,200,140,252.5,592.5,M,Open,SBD,Raw
 7,G. Ramesh,1993-12-19,,TEL,78.6,83,200,115,240,555,M,Open,SBD,Raw
 8,Ranjeet Singh,1988-06-10,,PUN,79,83,190,135,230,555,M,Open,SBD,Raw
 9,Ansu Singh,1992-07-05,,WB,80.3,83,207.5,113,232.5,552.5,M,Open,SBD,Raw
@@ -302,8 +302,8 @@ DQ,Yaswant Singh,1986-02-12,,JHAR,82.2,83,220,140,,,M,Open,SBD,Raw
 4,Deepak Kumar Nayak,1996-06-09,,ODI,90.3,93,242.5,125,255,622.5,M,Open,SBD,Raw
 5,Meet Chaturvedi,1995-02-28,,UP,90.3,93,210,140,270,620,M,Open,SBD,Raw
 6,Amandeep Bassan,1996-09-23,,J & k,90.7,93,220,158,215,592.5,M,Open,SBD,Raw
-7,Davinder Singh,1992-05-14,,PUN,91.3,93,225,140,220,585,M,Open,SBD,Raw
-8,Nitish Kumar,1993-02-10,,BIH,92.2,93,222.5,128,225,575,M,Open,SBD,Raw
+7,Davinder Singh #2,1992-05-14,,PUN,91.3,93,225,140,220,585,M,Open,SBD,Raw
+8,Nitish Kumar #1,1993-02-10,,BIH,92.2,93,222.5,128,225,575,M,Open,SBD,Raw
 9,Vaibhav Naik,1994-09-30,,MP,89.9,93,210,130,215,555,M,Open,SBD,Raw
 10,Praveen Kumar Yadav,1990-07-27,,RAJ,91.1,93,170,135,240,545,M,Open,SBD,Raw
 11,Himanshu Singh,1996-07-24,,UP,90.6,93,167.5,138,220,525,M,Open,SBD,Raw
@@ -311,18 +311,18 @@ DQ,Yaswant Singh,1986-02-12,,JHAR,82.2,83,220,140,,,M,Open,SBD,Raw
 13,Kamal Singh,1989-11-01,,MP,85.4,93,175,130,180,485,M,Open,SBD,Raw
 14,Sushant Kumar,1986-03-17,,GUJ,88.2,93,155,100,177.5,432.5,M,Open,SBD,Raw
 15,Thounaojam Roshan Singh,1991-03-09,,MNP,91.5,93,110,70,130,310,M,Open,SBD,Raw
-16,Sandeep Kumar,1986-06-19,,HAR,84.2,93,80,85,130,295,M,Open,SBD,Raw
+16,Sandeep Kumar #6,1986-06-19,,HAR,84.2,93,80,85,130,295,M,Open,SBD,Raw
 DQ,S. K. Mishra,1977-11-12,,OFB,91.1,93,,,,,M,Open,SBD,Raw
 1,Y. Raghavendra Goud,1992-05-17,,TEL,103.7,105,290,180,270,740,M,Open,SBD,Raw
 2,Suraj Kumar Singh,1993-06-15,,KTK,100,105,255,140,280,675,M,Open,SBD,Raw
 3,P. Mayakrishnan,1979-10-19,,TN,102.9,105,270,155,245,670,M,Open,SBD,Raw
 4,Soumya Ranjan Sahoo,,,ODI,96.8,105,255,168,245,667.5,M,Open,SBD,Raw
-5,Manoj Kumar,1991-04-10,,RAJ,104,105,210,163,290,662.5,M,Open,SBD,Raw
+5,Manoj Kumar #1,1991-04-10,,RAJ,104,105,210,163,290,662.5,M,Open,SBD,Raw
 6,Ankit Chouhan,1992-11-19,,MP,104.5,105,267.5,155,230,652.5,M,Open,SBD,Raw
 7,Roshan Lal Sharma,1987-04-06,,J & k,102.9,105,245,150,255,650,M,Open,SBD,Raw
 8,Amandeep Arora,1989-09-09,,UTK,103.2,105,210,150,240,600,M,Open,SBD,Raw
 9,A. Srinivas Rao,1985-06-08,,TEL,93.2,105,215,130,250,595,M,Open,SBD,Raw
-10,Vijay Singh,1984-08-07,,RAJ,95.7,105,200,138,240,577.5,M,Open,SBD,Raw
+10,Vijay Singh #3,1984-08-07,,RAJ,95.7,105,200,138,240,577.5,M,Open,SBD,Raw
 11,Shiva Rana,1992-02-12,,CHD,102.7,105,190,140,230,560,M,Open,SBD,Raw
 12,Ajinkya Padavankar,1987-11-06,,MAH,96.9,105,167.5,130,235,532.5,M,Open,SBD,Raw
 13,Ashu Kumar Sharma,1987-07-15,,UP,99.5,105,170,140,220,530,M,Open,SBD,Raw
@@ -338,7 +338,7 @@ DQ,Abhishek Kumar,1997-09-14,,DEL,97.5,105,,,,,M,Open,SBD,Raw
 4,Amol Bhagwan Kadaskar,1985-07-01,,MAH,114.2,120,242.5,160,220,622.5,M,Open,SBD,Raw
 5,Gopi,1985-03-13,,PUN,117.5,120,205,170,240,615,M,Open,SBD,Raw
 6,T. Laxminarayan,1989-11-10,,KTK,112.7,120,225,158,230,612.5,M,Open,SBD,Raw
-7,Yogesh Kumar,1989-07-05,,MP,105.2,120,210,148,232.5,590,M,Open,SBD,Raw
+7,Yogesh Kumar #1,1989-07-05,,MP,105.2,120,210,148,232.5,590,M,Open,SBD,Raw
 8,Amit Kishan,1994-02-14,,BIH,107.8,120,207.5,125,230,562.5,M,Open,SBD,Raw
 9,Shine Abraham,1987-11-28,,RAJ,105.3,120,190,110,225,525,M,Open,SBD,Raw
 10,Amrit Ekka,1990-08-16,,CHT,112.7,120,190,130,195,515,M,Open,SBD,Raw
@@ -364,7 +364,7 @@ DQ,Aurangazeb Khurram,1974-11-16,,WB,109.4,120,240,150,,,M,Open,SBD,Raw
 12,Abhit Sharma,2002-02-27,,HP,50.1,53,72.5,45,125,242.5,M,Sub-Juniors,SBD,Raw
 13,Masoom Yadav,2004-01-18,,CHT,53,53,70,42.5,90,202.5,M,Sub-Juniors,SBD,Raw
 DQ,Sagar Chouhan,2002-04-10,,HP,53,53,,,,,M,Sub-Juniors,SBD,Raw
-DQ,Deepak,2001-02-27,,DEL,53,53,,,,,M,Sub-Juniors,SBD,Raw
+DQ,Deepak #4,2001-02-27,,DEL,53,53,,,,,M,Sub-Juniors,SBD,Raw
 DQ,Sagar Kumar,2000-07-09,,BIH,47.5,53,,,,,M,Sub-Juniors,SBD,Raw
 1,Ravisha R,2000-05-30,,PUD,58.8,59,145,90,190,425,M,Sub-Juniors,SBD,Raw
 2,Ranjish Kumar,2001-07-15,,UP,59,59,150,75,195,420,M,Sub-Juniors,SBD,Raw
@@ -396,7 +396,7 @@ DQ,Th. Sadananda,2002-02-01,,MNP,59,59,,,,,M,Sub-Juniors,SBD,Raw
 8,Airudh Sharma,2001-06-07,,HP,66,66,120,75,140,335,M,Sub-Juniors,SBD,Raw
 9,Tarun,2000-11-26,,DEL,63.9,66,100,70,160,330,M,Sub-Juniors,SBD,Raw
 10,Ayush Pathania,2001-08-26,,HP,64.9,66,110,70,150,330,M,Sub-Juniors,SBD,Raw
-11,Mukesh Kumar,2001-01-01,,UTK,64.7,66,105,65,155,325,M,Sub-Juniors,SBD,Raw
+11,Mukesh Kumar #3,2001-01-01,,UTK,64.7,66,105,65,155,325,M,Sub-Juniors,SBD,Raw
 12,Amit Sarkar,2001-08-23,,WB,65,66,110,75,140,325,M,Sub-Juniors,SBD,Raw
 13,Deepak.V,2000-08-17,,PUD,63.2,66,100,65,130,295,M,Sub-Juniors,SBD,Raw
 14,Kunal Sharma,2003-04-08,,HAR,65.2,66,85,50,130,265,M,Sub-Juniors,SBD,Raw
@@ -405,7 +405,7 @@ DQ,Th. Sadananda,2002-02-01,,MNP,59,59,,,,,M,Sub-Juniors,SBD,Raw
 17,Jatin.J,2002-12-28,,CHT,63.3,66,80,40,115,235,M,Sub-Juniors,SBD,Raw
 18,S. David Singh,2003-12-08,,MNP,59.7,66,62.5,50,100,212.5,M,Sub-Juniors,SBD,Raw
 DQ,Abhishek Mohanta,2002-10-23,,ODI,64.8,66,140,90,,,M,Sub-Juniors,SBD,Raw
-1,D. Praveen Yadav,2000-01-20,,TEL,73.5,74,195,115,240,550,M,Sub-Juniors,SBD,Raw
+1,D. Praveen Yadav #2,2000-01-20,,TEL,73.5,74,195,115,240,550,M,Sub-Juniors,SBD,Raw
 2,Risvi Rajan George,2000-10-23,,KER,69.9,74,150,103,190,442.5,M,Sub-Juniors,SBD,Raw
 3,B. Anil Kumar,2000-03-22,,AP,72.7,74,157.5,90,190,437.5,M,Sub-Juniors,SBD,Raw
 4,Md. Imran,2000-07-14,,UP,73.1,74,150,100,185,435,M,Sub-Juniors,SBD,Raw
@@ -452,7 +452,7 @@ DQ,Mannu Chaudhary,2003-03-05,,DEL,74,74,140,,,,M,Sub-Juniors,SBD,Raw
 9,L. Sharath Chandra Reddy,2001-05-26,,TEL,84.5,93,157.5,70,165,392.5,M,Sub-Juniors,SBD,Raw
 10,Abhishek Hooda,2002-04-05,,HAR,88.9,93,120,105,160,385,M,Sub-Juniors,SBD,Raw
 11,Rahul Kumar #2,2001-07-05,,BIH,92,93,122.5,80,145,347.5,M,Sub-Juniors,SBD,Raw
-12,Nikhil Kumar,2001-03-12,,BIH,86.5,93,110,60,155,325,M,Sub-Juniors,SBD,Raw
+12,Nikhil Kumar #1,2001-03-12,,BIH,86.5,93,110,60,155,325,M,Sub-Juniors,SBD,Raw
 13,Shagun Uppadhiya,2001-09-20,,HP,90.7,93,95,57.5,150,302.5,M,Sub-Juniors,SBD,Raw
 14,Ankit,2001-04-01,,HAR,86.6,93,105,50,120,275,M,Sub-Juniors,SBD,Raw
 15,Devesh Kumar Sahu,2004-07-09,,CHT,91.9,93,82.5,50,100,232.5,M,Sub-Juniors,SBD,Raw
@@ -498,11 +498,11 @@ DQ,S. Gopala Krishnan,1996-09-08,,PUD,52,53,102.5,72.5,,,M,Juniors,SBD,Raw
 1,Ujjal Burman,1998-03-04,,WB,59,59,155,85,217.5,457.5,M,Juniors,SBD,Raw
 2,Lakhyajit Changmai,1996-12-31,,ASM,57.6,59,150,82.5,217.5,450,M,Juniors,SBD,Raw
 3,Manmohan Rana,1998-09-12,,DEL,58.7,59,165,87.5,197.5,450,M,Juniors,SBD,Raw
-4,Asif Ali,1997-08-28,,MP,57.5,59,165,105,175,445,M,Juniors,SBD,Raw
+4,Asif Ali #1,1997-08-28,,MP,57.5,59,165,105,175,445,M,Juniors,SBD,Raw
 5,Lal Thangmawia,1995-11-05,,MIZO,58.8,59,165,105,175,445,M,Juniors,SBD,Raw
 6,Mihir Soni,1999-12-28,,RAJ,58.2,59,160,80,190,430,M,Juniors,SBD,Raw
 7,Y Satish Kumar,1995-08-09,,AP,58.6,59,157.5,95,175,427.5,M,Juniors,SBD,Raw
-8,Monu Kumar,1996-02-02,,RAJ,58.1,59,160,80,185,425,M,Juniors,SBD,Raw
+8,Monu Kumar #2,1996-02-02,,RAJ,58.1,59,160,80,185,425,M,Juniors,SBD,Raw
 9,Vijay Jagtap,1998-05-03,,MAH,57.9,59,150,90,177.5,417.5,M,Juniors,SBD,Raw
 10,G. Durgasatyanarayana,1999-12-27,,AP,58.1,59,127.5,75,192.5,395,M,Juniors,SBD,Raw
 11,Varun Gupta,1996-09-05,,J&k,59,59,127.5,97.5,170,395,M,Juniors,SBD,Raw
@@ -525,9 +525,9 @@ DQ,Santanu Banerjee,1996-03-12,,WB,59,59,,,,,M,Juniors,SBD,Raw
 7,Sudama Singh,1997-05-11,,ODI,66,66,165,105,200,470,M,Juniors,SBD,Raw
 8,P. Sravan Kumar,1996-09-03,,TEL,66,66,160,115,185,460,M,Juniors,SBD,Raw
 9,Karan #2,1996-02-02,,PUN,64,66,152.5,92.5,200,445,M,Juniors,SBD,Raw
-10,Manish Kumar,1998-04-17,,BIH,65.5,66,157.5,115,170,442.5,M,Juniors,SBD,Raw
+10,Manish Kumar #2,1998-04-17,,BIH,65.5,66,157.5,115,170,442.5,M,Juniors,SBD,Raw
 11,Sanjay.N,1998-08-17,,KTK,63.8,66,152.5,85,190,427.5,M,Juniors,SBD,Raw
-12,Sandeep,1998-06-02,,DEL,66,66,130,103,190,422.5,M,Juniors,SBD,Raw
+12,Sandeep #1,1998-06-02,,DEL,66,66,130,103,190,422.5,M,Juniors,SBD,Raw
 13,K. Srisailam,1996-06-10,,TEL,64.1,66,142.5,85,180,407.5,M,Juniors,SBD,Raw
 14,R. Aadith,1996-11-11,,CHT,66,66,125,80,175,380,M,Juniors,SBD,Raw
 15,Peddurisi Satish,1996-09-30,,AP,62.1,66,142.5,75,160,377.5,M,Juniors,SBD,Raw
@@ -540,17 +540,17 @@ DQ,Vinay Vastrakar,1999-10-12,,CHT,64.6,66,,,,,M,Juniors,SBD,Raw
 DQ,Arjun Tomar,1996-02-03,,MP,66,66,170.5,110,,,M,Juniors,SBD,Raw
 DQ,Rhythm Sharma,1997-09-06,,RAJ,64.6,66,152.5,85,,,M,Juniors,SBD,Raw
 1,Dheeraj Singh,1995-04-06,,MP,74,74,215,128,260,602.5,M,Juniors,SBD,Raw
-2,Shivam,1996-11-08,,BIH,72.9,74,190,138,210,537.5,M,Juniors,SBD,Raw
+2,Shivam #1,1996-11-08,,BIH,72.9,74,190,138,210,537.5,M,Juniors,SBD,Raw
 3,Rahul Bhagat,1997-02-28,,JHAR,73.5,74,160,110,250,520,M,Juniors,SBD,Raw
 4,G.R.Mahesh,1998-05-06,,KTK,73.5,74,155,115,230,500,M,Juniors,SBD,Raw
 5,Arjun Singh Koli,1999-07-10,,UP,70.4,74,170,125,200,495,M,Juniors,SBD,Raw
-6,Rakesh Singh,1999-10-10,,UP,70.6,74,175,118,200,492.5,M,Juniors,SBD,Raw
+6,Rakesh Singh #1,1999-10-10,,UP,70.6,74,175,118,200,492.5,M,Juniors,SBD,Raw
 7,Sarat Nayak,1996-07-02,,ODI,73.3,74,160,110,215,485,M,Juniors,SBD,Raw
 8,Akshay Navale,1995-07-06,,MAH,71.3,74,177.5,100,195,472.5,M,Juniors,SBD,Raw
 9,Gaurav Byawat,1997-11-18,,RAJ,72.7,74,162.5,103,195,460,M,Juniors,SBD,Raw
 10,Somashekar.N,1996-12-05,,KTK,72.2,74,160,97.5,190,447.5,M,Juniors,SBD,Raw
 11,Abhijit Roy,1998-02-10,,WB,72.5,74,165,85,190,440,M,Juniors,SBD,Raw
-12,Udhay Veer Singh,1998-08-03,,J & k,73.5,74,125,133,180,437.5,M,Juniors,SBD,Raw
+12,Udhay Veer Singh #1,1998-08-03,,J & k,73.5,74,125,133,180,437.5,M,Juniors,SBD,Raw
 13,G. Pavith,1997-01-03,,TN,71.2,74,140,110,185,435,M,Juniors,SBD,Raw
 14,Varun Paliwal,1998-05-09,,DEL,74,74,125,97.5,207.5,430,M,Juniors,SBD,Raw
 15,Aatish Kumar Bej,1996-12-08,,ODI,68.5,74,150,90,180,420,M,Juniors,SBD,Raw
@@ -564,9 +564,9 @@ DQ,Jeveet Soibam,1999-03-01,,MNP,70.2,74,,,,,M,Juniors,SBD,Raw
 DQ,Manodeep Shil,1997-12-27,,WB,72.6,74,,,,,M,Juniors,SBD,Raw
 DQ,G. Sumanth Chowdary,1998-03-23,,TEL,73.4,74,,,,,M,Juniors,SBD,Raw
 1,Joseph Lalnunmawia,1995-07-12,,MIZO,83,83,210,140,237.5,587.5,M,Juniors,SBD,Raw
-2,Shivam Kumar Prajapath,1997-04-15,,TEL,82.9,83,205,123,255,582.5,M,Juniors,SBD,Raw
+2,Shivam Kumar Prajapathi,1997-04-15,,TEL,82.9,83,205,123,255,582.5,M,Juniors,SBD,Raw
 3,Karthik.S.Poojary,1995-11-11,,KTK,81.4,83,200,120,240,560,M,Juniors,SBD,Raw
-4,Omkar Kailas Khedkar,1998-10-04,,MAH,80.2,83,197.5,120,230,547.5,M,Juniors,SBD,Raw
+4,Omkar Kailas Khedkar #1,1998-10-04,,MAH,80.2,83,197.5,120,230,547.5,M,Juniors,SBD,Raw
 5,K. Trinadh,1995-10-13,,AP,82.1,83,185,120,240,545,M,Juniors,SBD,Raw
 6,Sushil Goswami,1996-10-15,,DEL,82.9,83,195,130,210,535,M,Juniors,SBD,Raw
 7,Parmod,1996-07-08,,HAR,81.9,83,190,120,220,530,M,Juniors,SBD,Raw
@@ -578,7 +578,7 @@ DQ,G. Sumanth Chowdary,1998-03-23,,TEL,73.4,74,,,,,M,Juniors,SBD,Raw
 14,Adarsh.D.Shethy,1997-05-28,,KTK,82.6,83,155,100,225,480,M,Juniors,SBD,Raw
 13,Dinesh Chandra Sahu,1998-04-26,,ODI,79.6,83,175,95,210,480,M,Juniors,SBD,Raw
 15,Chandan Kumar Singh,1998-05-03,,BIH,76.2,83,155,100,210,465,M,Juniors,SBD,Raw
-16,Ankit Kumar,1996-06-05,,J&k,74.2,83,160,113,180,452.5,M,Juniors,SBD,Raw
+16,Ankit Kumar #1,1996-06-05,,J&k,74.2,83,160,113,180,452.5,M,Juniors,SBD,Raw
 17,R. Ramanan,1999-08-17,,PUD,82.4,83,165,80,195,440,M,Juniors,SBD,Raw
 18,Piyush Pankaj,1996-03-06,,BIH,82.5,83,140,108,182.5,430,M,Juniors,SBD,Raw
 19,G. Ezhumalai,1999-03-24,,PUD,81.3,83,150,62.5,185,397.5,M,Juniors,SBD,Raw
@@ -605,7 +605,7 @@ DQ,Sandeep Sony,1997-09-10,,RAJ,78.2,83,155,100,,,M,Juniors,SBD,Raw
 10,Bikash Dutta,1999-07-06,,ASM,85.3,93,180,115,190,485,M,Juniors,SBD,Raw
 12,Raghav Bhardwaj,1999-09-21,,RAJ,86.1,93,150,110,205,465,M,Juniors,SBD,Raw
 13,Md. Amir,1995-12-03,,BIH,83.9,93,145,100,160,405,M,Juniors,SBD,Raw
-DQ,Omkar Kailas Khedkar,1998-01-11,,BIH,85.8,93,,,,,M,Juniors,SBD,Raw
+DQ,Omkar Kailas Khedkar #2,1998-01-11,,BIH,85.8,93,,,,,M,Juniors,SBD,Raw
 1,Ljonathan Lalbiakhlua,1995-12-17,,MIZO,102.3,105,222.5,165,235,622.5,M,Juniors,SBD,Raw
 2,Shivam Sharma,1995-10-15,,DEL,101.7,105,195,148,250,592.5,M,Juniors,SBD,Raw
 3,Ranajit Paul,1997-08-03,,WB,95.7,105,200,155,220,575,M,Juniors,SBD,Raw
@@ -666,11 +666,11 @@ DQ,Arvind Shukla,1974-05-22,,MP,63.3,66,120,,,,M,Masters 1,SBD,Raw
 6,Prafulla Amanatiya,1975-04-25,,ODI,81.3,83,145,97.5,160,402.5,M,Masters 1,SBD,Raw
 7,Balbir Singh,1973-12-08,,RAJ,79.2,83,100,100,130,330,M,Masters 1,SBD,Raw
 1,Anup Verma,1978-07-01,,MP,91.6,93,170,130,222.5,522.5,M,Masters 1,SBD,Raw
-2,Vikram Singh Chouhan,1976-06-08,,RAJ,92.8,93,180,130,212.5,522.5,M,Masters 1,SBD,Raw
+2,Vikram Singh Chouhan #1,1976-06-08,,RAJ,92.8,93,180,130,212.5,522.5,M,Masters 1,SBD,Raw
 3,Lohith Muniras,1977-03-06,,KTK,93,93,210,110,187.5,507.5,M,Masters 1,SBD,Raw
 4,Anil Bare,1976-02-11,,MAH,84.7,93,180,120,190,490,M,Masters 1,SBD,Raw
 5,S. K. Mishra,1977-11-12,,OFB,92.1,93,170,115,190,475,M,Masters 1,SBD,Raw
-6,Ajay Kumar,1977-11-28,,J&k,86,93,180,113,180,472.5,M,Masters 1,SBD,Raw
+6,Ajay Kumar #3,1977-11-28,,J&k,86,93,180,113,180,472.5,M,Masters 1,SBD,Raw
 7,Uynus Patel,1976-08-13,,MP,85.5,93,175,130,155,460,M,Masters 1,SBD,Raw
 8,Rakesh Kumar #3,1975-01-01,,UP,90.8,93,107.5,85,160,352.5,M,Masters 1,SBD,Raw
 1,Sujay Janardhan,1976-11-13,,KTK,95.9,105,252.5,95,270,617.5,M,Masters 1,SBD,Raw

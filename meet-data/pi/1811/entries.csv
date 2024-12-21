@@ -4,7 +4,7 @@ Place,Name,BirthDate,Team,BodyweightKg,WeightClassKg,Best3SquatKg,Best3BenchKg,B
 3,Rohini Modak,2002-11-03,MAH,41.2,43,57.5,27.5,90,175,F,Juniors,SBD,Single-ply
 4,Bagyalaxmi V,2000-04-23,TEL,41.2,43,55,30,87.5,172.5,F,Juniors,SBD,Single-ply
 1,K Kamali,1996-07-10,T N,46.8,47,160,77.5,157.5,395,F,Juniors,SBD,Single-ply
-2,Savita Kumari,1999-09-24,HAR,46.3,47,172.5,57.5,155,385,F,Juniors,SBD,Single-ply
+2,Savita Kumari #1,1999-09-24,HAR,46.3,47,172.5,57.5,155,385,F,Juniors,SBD,Single-ply
 3,Anitta Joseph,1997-07-13,KER,45.6,47,155,80,145,380,F,Juniors,SBD,Single-ply
 4,Laxmi Mani Singh,1997-05-01,ORI,45.8,47,115,70,135,320,F,Juniors,SBD,Single-ply
 5,Ashi Mol,1997-05-27,KER,46,47,120,67.5,125,312.5,F,Juniors,SBD,Single-ply
@@ -31,7 +31,7 @@ DQ,Chinki,1994-01-01,DEL,51.1,52,120,60,,,F,Juniors,SBD,Single-ply
 2,Monali Pawar,1996-10-06,MAH,54.5,57,167.5,77.5,150,395,F,Juniors,SBD,Single-ply
 3,Sonal Sawant,1998-10-01,MAH,55.7,57,167.5,90,137.5,395,F,Juniors,SBD,Single-ply
 4,Bijilee Bag,1995-08-13,CHAT,53.8,57,150,85,145,380,F,Juniors,SBD,Single-ply
-5,Sandeep Kaur,1994-01-01,PUN,54.75,57,150,65,160,375,F,Juniors,SBD,Single-ply
+5,Sandeep Kaur #2,1994-01-01,PUN,54.75,57,150,65,160,375,F,Juniors,SBD,Single-ply
 6,Neenu Varghese,1995-06-18,KER,56.2,57,157.5,57.5,152.5,367.5,F,Juniors,SBD,Single-ply
 7,Bharathi K,1997-07-23,T N,53.3,57,145,70,150,365,F,Juniors,SBD,Single-ply
 8,Preeti,1995-12-27,DEL,55,57,150,70,145,365,F,Juniors,SBD,Single-ply
@@ -96,7 +96,7 @@ DQ,Neha Singh,1996-03-02,RAJ,101.7,84+,,,,,F,Juniors,SBD,Single-ply
 3,Gultan Rabani,1994-01-01,JHK,52,53,170,92.5,182.5,445,M,Juniors,SBD,Single-ply
 4,Himadri Shekhar Chakroborty,1997-05-29,ASM,53,53,167.5,92.5,150,410,M,Juniors,SBD,Single-ply
 5,Rajkumar Yadav,1995-08-09,M P,52.4,53,145,87.5,150,382.5,M,Juniors,SBD,Single-ply
-6,Narendra K,1998-02-11,A P,53,53,135,87.5,160,382.5,M,Juniors,SBD,Single-ply
+6,Narendra K #1,1998-02-11,A P,53,53,135,87.5,160,382.5,M,Juniors,SBD,Single-ply
 7,Khushal Patel,2002-02-11,CHAT,52.7,53,125,55,140,320,M,Juniors,SBD,Single-ply
 8,Kamalnath V,1998-01-30,PUD,51.5,53,130,60,110,300,M,Juniors,SBD,Single-ply
 DQ,Irikhomba Elangbam,1994-01-01,MANI,42,53,,,,,M,Juniors,SBD,Single-ply
@@ -108,7 +108,7 @@ DQ,Devendra Vyas,2000-08-10,RAJ,53,53,,,,,M,Juniors,SBD,Single-ply
 3,J Bhagavath Rao,1995-07-14,CHAT,59,59,190,117.5,185,492.5,M,Juniors,SBD,Single-ply
 4,Yashwanth K,1998-06-30,A P,,59,185,105,182.5,472.5,M,Juniors,SBD,Single-ply
 5,U Praveen Kumar,1996-05-04,A P,58.5,59,175,82.5,210,467.5,M,Juniors,SBD,Single-ply
-6,Sandeep Kumar,1997-10-15,HAR,59,59,140,80,150,370,M,Juniors,SBD,Single-ply
+6,Sandeep Kumar #4,1997-10-15,HAR,59,59,140,80,150,370,M,Juniors,SBD,Single-ply
 7,Mohammed Faraque,1995-04-02,MANI,59,59,110,70,130,310,M,Juniors,SBD,Single-ply
 DQ,Santane Banerjee,1996-03-12,W B,56.6,59,,,,,M,Juniors,SBD,Single-ply
 DQ,Raghunandan,2000-07-11,H P,56.6,59,,,,,M,Juniors,SBD,Single-ply
@@ -131,7 +131,7 @@ DQ,Dharmendra Yadav #1,1993-10-01,MAH,58.1,59,230,152.5,207.5,,M,Juniors,SBD,Sin
 8,Tanish Chaturvedi,1996-10-03,U P,66,66,200,142.5,220,562.5,M,Juniors,SBD,Single-ply
 9,Vithesh Vithesh,1996-12-03,KTK,65.7,66,225,125,210,560,M,Juniors,SBD,Single-ply
 10,Apurba Kumar Das,1999-11-09,ASM,63.7,66,227.5,110,197.5,535,M,Juniors,SBD,Single-ply
-11,D. Praveen Yadav,1994-01-01,TEL,66,66,210,100,225,535,M,Juniors,SBD,Single-ply
+11,D. Praveen Yadav #1,1994-01-01,TEL,66,66,210,100,225,535,M,Juniors,SBD,Single-ply
 12,Saravan Kumar P,1996-09-03,TEL,65.9,66,205,127.5,200,532.5,M,Juniors,SBD,Single-ply
 13,Shubham Sharma,1996-02-20,J & K,62,66,130,92.5,155,377.5,M,Juniors,SBD,Single-ply
 14,D. Bhavika,2000-02-02,MANI,65.3,66,135,80,160,375,M,Juniors,SBD,Single-ply
@@ -140,7 +140,7 @@ DQ,Dharmendra Yadav #1,1993-10-01,MAH,58.1,59,230,152.5,207.5,,M,Juniors,SBD,Sin
 17,Sahil Dhiman,1996-12-04,H P,65,66,87.5,65,140,292.5,M,Juniors,SBD,Single-ply
 DQ,Sudipt Rana,1994-01-01,JHK,65.4,66,210,,,,M,Juniors,SBD,Single-ply
 DQ,Govindasamy B,1994-03-16,T N,65.5,66,265,137.5,,,M,Juniors,SBD,Single-ply
-DQ,Shivam,1996-11-08,BIH,65.8,66,,,,,M,Juniors,SBD,Single-ply
+DQ,Shivam #1,1996-11-08,BIH,65.8,66,,,,,M,Juniors,SBD,Single-ply
 DQ,Vijendra Kumar,1996-04-07,UTK,66,66,,,,,M,Juniors,SBD,Single-ply
 1,Vinoth Kumar,1996-11-24,T N,74,74,290,145,275,710,M,Juniors,SBD,Single-ply
 2,M Janaki Ram,1994-05-29,TEL,73.1,74,287.5,162.5,250,700,M,Juniors,SBD,Single-ply
@@ -170,8 +170,8 @@ DQ,Sonu,1996-07-10,UP,73.9,74,,,,,M,Juniors,SBD,Single-ply
 1,Thiyagarajan,1994-05-25,TN,81.1,83,302.5,170,290,762.5,M,Juniors,SBD,Single-ply
 2,Lakhveer Singh,1996-01-10,UTK,81.6,83,297.5,162.5,275,735,M,Juniors,SBD,Single-ply
 3,Dilshad Hussain,1996-04-10,UTK,83,83,260,160,310,730,M,Juniors,SBD,Single-ply
-4,Vijay Singh,1995-08-22,HAR,83,83,280,170,260,710,M,Juniors,SBD,Single-ply
-5,Jitender,1995-12-28,HAR,77.1,83,260,180,260,700,M,Juniors,SBD,Single-ply
+4,Vijay Singh #2,1995-08-22,HAR,83,83,280,170,260,710,M,Juniors,SBD,Single-ply
+5,Jitender #1,1995-12-28,HAR,77.1,83,260,180,260,700,M,Juniors,SBD,Single-ply
 6,Vikas Chouhan,1995-07-07,UP,82.8,83,280,155,255,690,M,Juniors,SBD,Single-ply
 7,Mandeep,1994-01-01,DEL,81.4,83,265,145,250,660,M,Juniors,SBD,Single-ply
 8,Ravi Kumar Yadav,1997-07-22,MP,81.7,83,245,160,240,645,M,Juniors,SBD,Single-ply
@@ -225,7 +225,7 @@ DD,Rakesh Kc,1995-07-25,TEL,91.5,93,282.5,190,240,,M,Juniors,SBD,Single-ply
 DQ,Utsav Singh Sisodiya,1994-04-06,M P,97.5,105,272.5,172.5,,,M,Juniors,SBD,Single-ply
 DQ,Biswajit Gogoi,1995-12-01,ASM,97.6,105,302.5,197.5,,,M,Juniors,SBD,Single-ply
 DQ,Ravindra Suthar,1997-01-15,RAJ,98.3,105,262.5,,212.5,,M,Juniors,SBD,Single-ply
-DQ,Deepak,1996-12-13,HAR,103.3,105,290,,,,M,Juniors,SBD,Single-ply
+DQ,Deepak #2,1996-12-13,HAR,103.3,105,290,,,,M,Juniors,SBD,Single-ply
 DQ,Navneet Singh,1997-02-15,PUN,104.3,105,,,,,M,Juniors,SBD,Single-ply
 DQ,Mudasar Khan,1995-12-01,UTK,105,105,315,,,,M,Juniors,SBD,Single-ply
 1,Mukesh Tripathi,1995-01-05,M P,116.1,120,337.5,195,260,792.5,M,Juniors,SBD,Single-ply
@@ -239,7 +239,7 @@ DQ,Mudasar Khan,1995-12-01,UTK,105,105,315,,,,M,Juniors,SBD,Single-ply
 DQ,Yogesh,1994-01-01,DEL,106.1,120,270,,,,M,Juniors,SBD,Single-ply
 1,Ashraf Ali Kittur,1997-07-05,KTK,134,120+,365,202.5,305,872.5,M,Juniors,SBD,Single-ply
 2,Gagan Kwatra,1997-09-14,PUN,120.1,120+,330,160,270,760,M,Juniors,SBD,Single-ply
-3,Ankit Khatri,1994-01-01,DEL,132.1,120+,270,195,220,685,M,Juniors,SBD,Single-ply
+3,Ankit Khatri #1,,DEL,132.1,120+,270,195,220,685,M,Juniors,SBD,Single-ply
 4,Nitish Raj E,1994-10-07,PUD,125.7,120+,255,120,210,585,M,Juniors,SBD,Single-ply
 5,Dibyansu Anand,2001-08-08,JHK,121.7,120+,190,97.5,175,462.5,M,Juniors,SBD,Single-ply
 DQ,Deepak Patil,1996-09-29,MAH,120.3,120+,,,,,M,Juniors,SBD,Single-ply

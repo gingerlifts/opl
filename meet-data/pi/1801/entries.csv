@@ -4,7 +4,7 @@ Place,Name,BirthDate,Team,BodyweightKg,WeightClassKg,Best3SquatKg,Best3BenchKg,B
 3,Neha Amar Bhosale,1992-12-07,WB,46.1,47,150,85,155,390,F,Open,SBD,Single-ply
 4,Bijilee Bag,1995-08-13,CHAT,46.4,47,130,75,120,325,F,Open,SBD,Single-ply
 5,Rajeswari M,1993-05-17,WB,47,47,120,65,137.5,322.5,F,Open,SBD,Single-ply
-6,Sushmita Deshmukh,1992-03-01,MAH,46,47,90,62.5,125,277.5,F,Open,SBD,Single-ply
+6,Sushmita Deshmukh #2,1992-03-01,MAH,46,47,90,62.5,125,277.5,F,Open,SBD,Single-ply
 7,Shivani Raut,1996-01-15,MP,46.2,47,80,47.5,100,227.5,F,Open,SBD,Single-ply
 8,M Srivani,2000-06-16,TEL,46.5,47,85,30,100,215,F,Open,SBD,Single-ply
 9,Bhagyalaxmi Vaishnav,2000-04-23,TEL,41.6,47,80,32.5,92.5,205,F,Open,SBD,Single-ply
@@ -28,7 +28,7 @@ DQ,R. Poorna,1998-12-10,AP,50.8,52,,,,,F,Open,SBD,Single-ply
 2,Sonal Sawant,1998-10-01,MAH,55.8,57,170,110,150,430,F,Open,SBD,Single-ply
 3,Suman Devi,1994-04-15,HAR,56.4,57,170,87.5,172.5,430,F,Open,SBD,Single-ply
 4,P Anathi,1993-06-30,TN,56.7,57,175,70,167.5,412.5,F,Open,SBD,Single-ply
-5,Sandeep Kaur,1991-04-17,PUN,55.5,57,155,77.5,172.5,405,F,Open,SBD,Single-ply
+5,Sandeep Kaur #1,1991-04-17,PUN,55.5,57,155,77.5,172.5,405,F,Open,SBD,Single-ply
 6,Sudha Kumari,1979-01-06,BIH,57,57,140,107.5,137.5,385,F,Open,SBD,Single-ply
 7,Mala Sukhwal,1984-02-03,RAJ,54.5,57,147.5,72.5,160,380,F,Open,SBD,Single-ply
 8,I. Akshaya,1998-06-05,PUD,54.7,57,145,60,140,345,F,Open,SBD,Single-ply
@@ -52,7 +52,7 @@ DQ,Shakunthala Devi,1987-12-17,HP,55.8,57,,,,,F,Open,SBD,Single-ply
 11,Anshu Rani,1998-06-23,PUN,62.55,63,137.5,72.5,132.5,342.5,F,Open,SBD,Single-ply
 12,Priya Kandal Gaokar,1984-12-16,MAH,59.8,63,132.5,75,130,337.5,F,Open,SBD,Single-ply
 DQ,Shalini,1983-07-27,HP,57.01,63,,,105,,F,Open,SBD,Single-ply
-DQ,Anjali Sharma,1997-12-16,HP,57.5,63,,,105,,F,Open,SBD,Single-ply
+DQ,Anjali Sharma #2,1997-12-16,HP,57.5,63,,,105,,F,Open,SBD,Single-ply
 1,Rashmi,1998-10-15,HAR,71,72,205,120,201,526,F,Open,SBD,Single-ply
 2,A. Kadheeja Begam,1991-08-14,TN,69.4,72,195,107.5,190,492.5,F,Open,SBD,Single-ply
 3,Ashwini Ashok Jadhav,1994-10-02,R.S.P.B,65.3,72,210,110,170,490,F,Open,SBD,Single-ply
@@ -124,19 +124,19 @@ DQ,Adithya Sharma,1996-03-23,J & K,59,59,,,,,M,Open,SBD,Single-ply
 16,Tekkal Umamaheshwara,1979-03-04,RAO OFSPB,65.67,66,140,112.5,160,412.5,M,Open,SBD,Single-ply
 17,Ayush Pathania,2001-08-26,H P,62.28,66,140,90,160,390,M,Open,SBD,Single-ply
 DQ,Narsingh,1998-08-02,H P,60.2,66,,,,,M,Open,SBD,Single-ply
-DQ,Manish Kumar,1998-04-17,BIH,62.15,66,,132.5,180,,M,Open,SBD,Single-ply
+DQ,Manish Kumar #2,1998-04-17,BIH,62.15,66,,132.5,180,,M,Open,SBD,Single-ply
 DQ,Nageshwar,1999-03-10,UTK,64.25,66,,,160,,M,Open,SBD,Single-ply
-DQ,Sagar,2000-08-04,CHND,64.56,66,140,,,,M,Open,SBD,Single-ply
+DQ,Sagar #1,2000-08-04,CHND,64.56,66,140,,,,M,Open,SBD,Single-ply
 DQ,Gajendra Singh,2000-09-14,RAJ,65.31,66,180,,,,M,Open,SBD,Single-ply
 1,R Magesh,1986-06-28,R.S.P.B,73.5,74,292.5,155,290,737.5,M,Open,SBD,Single-ply
 2,Prasanth M G,1986-09-10,KER,72.9,74,297.5,162.5,265,725,M,Open,SBD,Single-ply
 3,M Ranjith,1994-07-06,T N,73.3,74,275,165,270,710,M,Open,SBD,Single-ply
 4,Kiran Sanas,1985-12-22,MAH,73.5,74,270,162.5,270,702.5,M,Open,SBD,Single-ply
-5,Pradeep Kumar,1988-05-04,KTK,74,74,255,180,245,680,M,Open,SBD,Single-ply
-6,Shivam,1996-11-08,BIH,72,74,255,177.5,235,667.5,M,Open,SBD,Single-ply
+5,Pradeep Kumar #3,1988-05-04,KTK,74,74,255,180,245,680,M,Open,SBD,Single-ply
+6,Shivam #1,1996-11-08,BIH,72,74,255,177.5,235,667.5,M,Open,SBD,Single-ply
 7,Ashu Sharma,1994-09-23,DEL,74,74,240,177.5,200,617.5,M,Open,SBD,Single-ply
-8,Anil Kumar,1986-11-01,I P,70.1,74,235,147.5,230,612.5,M,Open,SBD,Single-ply
-9,Davinder Singh,,PUN,74,74,220,150,220,590,M,Open,SBD,Single-ply
+8,Anil Kumar #1,1986-11-01,I P,70.1,74,235,147.5,230,612.5,M,Open,SBD,Single-ply
+9,Davinder Singh #1,,PUN,74,74,220,150,220,590,M,Open,SBD,Single-ply
 10,K. Sai Charan,1997-09-14,A P,72.9,74,220,127.5,220,567.5,M,Open,SBD,Single-ply
 11,Ankush Sundan,1994-01-29,J & K,72.3,74,185,130,230,545,M,Open,SBD,Single-ply
 12,Chandan Das,1997-01-14,CHAT,73.2,74,200,130,200,530,M,Open,SBD,Single-ply
@@ -156,7 +156,7 @@ DQ,Vipan Rajput,1993-08-17,H P,74,74,,,,,M,Open,SBD,Single-ply
 8,Harcharan Singh,1997-07-03,RAJ,82.63,83,290,160,277.5,727.5,M,Open,SBD,Single-ply
 9,Dilshad Hussain,1996-04-10,UTK,79.36,83,245,160,305,710,M,Open,SBD,Single-ply
 10,Kuldeep Gurjar,1994-06-11,UP,82.89,83,300,140,252.5,692.5,M,Open,SBD,Single-ply
-11,Sandeep Kumar,1984-05-08,HAR,82.21,83,250,170,230,650,M,Open,SBD,Single-ply
+11,Sandeep Kumar #5,1984-05-08,HAR,82.21,83,250,170,230,650,M,Open,SBD,Single-ply
 12,G Shivakumar,1990-06-06,AP,78.89,83,245,140,260,645,M,Open,SBD,Single-ply
 13,Sontu Sole,1980-08-20,WB,75.58,83,240,115,240,595,M,Open,SBD,Single-ply
 14,Mahesh Chilly,,OFSPB,81.02,83,245,142.5,200,587.5,M,Open,SBD,Single-ply
@@ -166,7 +166,7 @@ DQ,Vipan Rajput,1993-08-17,H P,74,74,,,,,M,Open,SBD,Single-ply
 DQ,Mohammed Nadeem,,UTK,74.4,83,,110,,,M,Open,SBD,Single-ply
 DQ,J. Chandra Shekar,,IP,78.31,83,,,,,M,Open,SBD,Single-ply
 DQ,G. Ramesh,1993-12-19,TEL,80.81,83,,,260,,M,Open,SBD,Single-ply
-DQ,Manish Kumar,1998-09-19,CHND,81.73,83,225,,,,M,Open,SBD,Single-ply
+DQ,Manish Kumar #3,1998-09-19,CHND,81.73,83,225,,,,M,Open,SBD,Single-ply
 DQ,Jaspreet Singh,,PUN,82.31,83,,,,,M,Open,SBD,Single-ply
 DQ,Ramesh Kumar,1991-02-15,HP,82.51,83,,,,,M,Open,SBD,Single-ply
 DQ,Subhash Pratap,1985-01-01,UP,82.61,83,290,180,,,M,Open,SBD,Single-ply
@@ -223,7 +223,7 @@ DQ,Ch Mahesh,1992-11-10,AP,119.1,120,,,,,M,Open,SBD,Single-ply
 5,Ajay Dhameja,1990-05-25,RAJ,145.6,120+,350,200,267.5,817.5,M,Open,SBD,Single-ply
 6,Pradeep Singh,1991-04-26,DEL,120.1,120+,297.5,197.5,307.5,802.5,M,Open,SBD,Single-ply
 7,B. Sumeeth,1987-11-06,TEL,138.5,120+,315,180,275,770,M,Open,SBD,Single-ply
-8,Ankit Khatri,1996-12-19,DEL,128.7,120+,300,207.5,230,737.5,M,Open,SBD,Single-ply
+8,Ankit Khatri #1,1996-12-19,DEL,128.7,120+,300,207.5,230,737.5,M,Open,SBD,Single-ply
 9,Abhishek B. Horkeri,1998-06-08,KTK,140.4,120+,280,185,250,715,M,Open,SBD,Single-ply
 10,Evvs Siva Kumar,1991-09-30,AP,128.7,120+,280,125,300,705,M,Open,SBD,Single-ply
 11,Mahesh Raskar,1996-11-20,MAH,135.6,120+,275,160,200,635,M,Open,SBD,Single-ply

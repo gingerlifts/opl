@@ -4,7 +4,7 @@ Place,Name,Team,Country,Sex,BirthYear,Age,Division,WeightClassKg,BodyweightKg,Sq
 2,Thomas Le #1,Universite de Paris,France,M,1997,25,Open,59,59,167.5,172.5,-175,172.5,-97.5,97.5,100,100,180,192.5,-197.5,192.5,465,Raw,,SBD
 2,Hamza Bham,University of Warwick,UK,M,1997,25,Open,83,82.85,232.5,247.5,257.5,257.5,165,170,172.5,172.5,267.5,287.5,302.5,302.5,732.5,Raw,,SBD
 1,Lorenz Muylkens,HAN university of applied sciences arnhem Nijmegen,Netherlands,M,1997,25,Open,120,113.2,262.5,277.5,-282.5,277.5,157.5,162.5,165,165,272.5,287.5,-300,287.5,730,Raw,,SBD
-1,Doğukan Sari,Acibadem University,Turkey,M,1998,24,Open,105,104.5,290,300,-307.5,300,190,-200,200,200,280,300,307.5,307.5,807.5,Raw,,SBD
+1,Doğukan Sarı,Acibadem University,Turkey,M,1998,24,Open,105,104.5,290,300,-307.5,300,190,-200,200,200,280,300,307.5,307.5,807.5,Raw,,SBD
 3,Quentin Dufour,Enseignement Superieure Prom Soc Seraing,Belgium,M,1998,24,Open,83,81.35,210,220,230,230,122.5,127.5,-130,127.5,235,250,262.5,262.5,620,Raw,,SBD
 7,Edgars Jurkans,Latvia University of Life Sciences and Technologies,Latvia,M,1998,24,Open,74,72.45,175,185,-192.5,185,127.5,132.5,135,135,207.5,217.5,-230,217.5,537.5,Raw,,SBD
 7,Thibault Bacq,Haute Ecole Louvain Hainaut,Belgium,M,1998,24,Open,105,102.9,240,252.5,260,260,150,157.5,160,160,260,275,285,285,705,Raw,,SBD
@@ -16,7 +16,7 @@ Place,Name,Team,Country,Sex,BirthYear,Age,Division,WeightClassKg,BodyweightKg,Sq
 3,Mehdi Baali,Universite de Paris,France,M,1999,23,Open,74,73.9,220,227.5,-232.5,227.5,162.5,-167.5,-167.5,162.5,-232.5,-232.5,232.5,232.5,622.5,Raw,,SBD
 2,Amir Noorhosseini,AZAD UNIVERSITY,Iran,M,1999,23,Open,74,73.2,230,240,242.5,242.5,135,142.5,150,150,255,262.5,-267.5,262.5,655,Raw,,SBD
 2,Cyrus Khine,University of Nottingham,UK,M,1999,23,Open,93,90.25,255,272.5,280,280,140,147.5,152.5,152.5,270,287.5,295,295,727.5,Raw,,SBD
-10,Furkan Senol,Gazi Universitesi,Turkey,M,1999,23,Open,93,91.35,-210,210,-222.5,210,150,157.5,162.5,162.5,230,240,245,245,617.5,Raw,,SBD
+10,Furkan Şenol,Gazi Universitesi,Turkey,M,1999,23,Open,93,91.35,-210,210,-222.5,210,150,157.5,162.5,162.5,230,240,245,245,617.5,Raw,,SBD
 2,Sasho Velinov,National Sports Academy,Bulgaria,M,1999,23,Open,120+,121.9,242.5,257.5,265,265,157.5,167.5,170,170,267.5,280,-287.5,280,715,Raw,,SBD
 5,Ryan Dengler,The Ohio State University,USA,M,1999,23,Open,105,103.2,242.5,257.5,265,265,155,162.5,170,170,260,275,285,285,720,Raw,,SBD
 5,Thanh Da Pham,IDRAC Business School,France,M,1999,23,Open,66,65.55,185,190,-192.5,190,115,-122.5,-122.5,115,215,225,232.5,232.5,537.5,Raw,,SBD
@@ -30,7 +30,7 @@ Place,Name,Team,Country,Sex,BirthYear,Age,Division,WeightClassKg,BodyweightKg,Sq
 8,Shoya Kaneko,Aoyama Gakuin University,Japan,M,2000,22,Open,93,92.45,230,240,247.5,247.5,140,150,-155,150,235,-252.5,262.5,262.5,660,Raw,,SBD
 4,Hiroki Okuda,Kyoto University of Advanced Science,Japan,M,2000,22,Open,66,65.2,-200,200,-205,200,120,-125,-125,120,215,225,230,230,550,Raw,,SBD
 4,Tairyumer Tairyumer Gunai,Medical University of Plovdiv,Bulgaria,M,2000,22,Open,120+,120.2,215,235,-237.5,235,-155,157.5,-162.5,157.5,215,237.5,-255,237.5,630,Raw,,SBD
-8,Dogukan Isik,Acibadem University,Turkey,M,2001,21,Open,74,72.6,170,-180,-182.5,170,120,-122.5,-122.5,120,200,210,-220,210,500,Raw,,SBD
+8,Doğukan Işık,Acibadem University,Turkey,M,2001,21,Open,74,72.6,170,-180,-182.5,170,120,-122.5,-122.5,120,200,210,-220,210,500,Raw,,SBD
 5,Abdeljbbar Skaik,Islamic University,Palestine,M,2001,21,Open,83,82.85,180,182.5,-215,182.5,135,145,155,155,235,250,-265,250,587.5,Raw,,SBD
 11,Vincentas Gintalas,Kaunas University of Technology,Lithuania,M,2001,21,Open,105,101.35,210,220,230,230,150,157.5,-162.5,157.5,210,225,-232.5,225,612.5,Raw,,SBD
 3,Pierig Servouze,Universite de Technologie de Belfort Montbeliard,France,M,2001,21,Open,66,65.75,185,192.5,-197.5,192.5,125,130,-132.5,130,215,222.5,230,230,552.5,Raw,,SBD
@@ -95,4 +95,4 @@ DQ,Laura Nathalia Varela Vallejos,institucion universitaria escuela nacional del
 5,Martina Sosič,University of Ljubljana,Slovenia,F,2003,19,Open,84+,99.7,-155,155,165,165,62.5,67.5,-72.5,67.5,150,160,167.5,167.5,400,Raw,,SBD
 3,Lucie Genest,Universite de Paris,France,F,2003,19,Open,52,51.55,110,-115,115,115,62.5,-67.5,67.5,67.5,112.5,120,125,125,307.5,Raw,,SBD
 DQ,Coline Giraud,Universite de Grenoble,France,F,2003,19,Open,52,51.75,-110,-110,-110,,60,-62.5,62.5,62.5,127.5,135,137.5,137.5,,Raw,,SBD
-2,M Minimathi,Pondicherry University,India,F,2004,18,Open,47,42,80,-85,85,85,45,-50,50,50,110,112.5,-115,112.5,247.5,Raw,,SBD
+2,Mini Mathi M,Pondicherry University,India,F,2004,18,Open,47,42,80,-85,85,85,45,-50,50,50,110,112.5,-115,112.5,247.5,Raw,,SBD

@@ -4,7 +4,7 @@ Place,Name,BirthDate,BirthYear,Team,WeightClassKg,BodyweightKg,Bench1Kg,Bench2Kg
 3,Raj Laxmi Singh,1988-05-15,,JHR,52,51,57.5,60,-62.5,60,60,F,Open,B,Single-ply
 4,Deeksha Sharma,1991-12-20,,UP,52,49.6,-40,50,-62.5,50,50,F,Open,B,Single-ply
 5,Jasmine Bains,1988-11-25,,DEL,52,50.6,-40,42.5,47.5,47.5,47.5,F,Open,B,Single-ply
-1,Anjali Sharma,1999-05-25,,RAJ,57,56,72.5,-77.5,80,80,80,F,Open,B,Single-ply
+1,Anjali Sharma #1,1999-05-25,,RAJ,57,56,72.5,-77.5,80,80,80,F,Open,B,Single-ply
 2,Radha Kumari,1987-02-05,,J&K,57,55.1,37.5,42.5,45,45,45,F,Open,B,Single-ply
 3,Ankita Singh,1990-08-03,,DEL,57,56.2,-40,40,45,45,45,F,Open,B,Single-ply
 1,Sudha Kumari,,,BIH,63,60.5,-80,80,-95,80,80,F,Open,B,Single-ply
@@ -66,9 +66,9 @@ DQ,Kamala Kannan,1985-04-10,,TN,66,65.8,-135,-150,-150,,,M,Open,B,Single-ply
 4,Prabir Chatterjee,1988-08-25,,JHR,74,73.58,130,135,140,140,140,M,Open,B,Single-ply
 5,Babulal,1983-01-01,,UP,74,67.86,115,120,-125,120,120,M,Open,B,Single-ply
 6,Sajan Sharma,1994-05-29,,J&K,74,68.4,-105,-105,105,105,105,M,Open,B,Single-ply
-1,Karan Kumar,1990-10-02,,BIH,83,76.65,215,222.5,-230,222.5,222.5,M,Open,B,Single-ply
+1,Karan Kumar #1,1990-10-02,,BIH,83,76.65,215,222.5,-230,222.5,222.5,M,Open,B,Single-ply
 2,Vincent Prakash Carlo,1972-01-26,,KTK,83,78.9,185,197.5,-202.5,197.5,197.5,M,Open,B,Single-ply
-3,Pradeep Kumar,1988-05-04,,KTK,83,80.6,192.5,197.5,-202.5,197.5,197.5,M,Open,B,Single-ply
+3,Pradeep Kumar #3,1988-05-04,,KTK,83,80.6,192.5,197.5,-202.5,197.5,197.5,M,Open,B,Single-ply
 4,Sanjay Thapa,1986-01-01,,DEL,83,81.06,-182.5,192.5,-202.5,192.5,192.5,M,Open,B,Single-ply
 5,Narender Pal Singh,1980-07-28,,J&K,83,81.01,182.5,190,-202.5,190,190,M,Open,B,Single-ply
 6,Mahender Singh,,1984,JHR,83,82.29,175,185,-192.5,185,185,M,Open,B,Single-ply
@@ -80,22 +80,22 @@ DQ,Syed Wasil Raza,1994-03-30,,UP,83,75.84,-100,-100,,,,M,Open,B,Single-ply
 1,Alok Raj,1989-01-16,,BIH,93,92.01,220,-232.5,-232.5,220,220,M,Open,B,Single-ply
 2,Arshad Ulla,1993-06-11,,KTK,93,93,185,-195,195,195,195,M,Open,B,Single-ply
 3,Adil Ashraf Khan,1988-03-04,,J&K,93,91.73,180,-187.5,187.5,187.5,187.5,M,Open,B,Single-ply
-4,Nishant Kumar,1982-02-03,,BIH,93,87.03,-165,165,-175,165,165,M,Open,B,Single-ply
+4,Nishant Kumar #2,1982-02-03,,BIH,93,87.03,-165,165,-175,165,165,M,Open,B,Single-ply
 5,Utsav Singh Sisodiya,1994-04-06,,MP,93,92.54,-157.5,157.5,-160,157.5,157.5,M,Open,B,Single-ply
 6,Ashish Jaiman,1988-11-11,,RAJ,93,83.1,-152.5,152.5,-157.5,152.5,152.5,M,Open,B,Single-ply
 7,Ravi Shukla,1990-08-12,,UP,93,86.44,80,90,-92.5,90,90,M,Open,B,Single-ply
 1,Vijaya Kanchan,1968-07-24,,KTK,105,105,220,-230,-230,220,220,M,Open,B,Single-ply
 2,Kalyan Karde,1989-03-21,,MAH,105,100.49,182.5,187.5,192.5,192.5,192.5,M,Open,B,Single-ply
-3,Vikash Kumar,1992-07-27,,BIH,105,103.09,-185,185,192.5,192.5,192.5,M,Open,B,Single-ply
+3,Vikash Kumar #1,1992-07-27,,BIH,105,103.09,-185,185,192.5,192.5,192.5,M,Open,B,Single-ply
 4,Vashudav Sarswat,1986-09-24,,RAJ,105,99.56,140,170,182.5,182.5,182.5,M,Open,B,Single-ply
 5,Gurdeep Bakshi,1982-09-07,,HAR,105,103.67,180,-190,-190,180,180,M,Open,B,Single-ply
-6,Nitish Kumar,1993-02-10,,BIH,105,95.54,145,150,-155,150,150,M,Open,B,Single-ply
+6,Nitish Kumar #1,1993-02-10,,BIH,105,95.54,145,150,-155,150,150,M,Open,B,Single-ply
 7,T. Khadar Basha,1992-07-16,,AP,105,95.85,110,-130,130,130,130,M,Open,B,Single-ply
 8,Bhupendra Kr Soni,1979-09-03,,OFB,105,93.89,100,,,100,100,M,Open,B,Single-ply
 1,Dr Aurangazeb Khurrum,1974-11-16,,WB,120,111.1,200,-210,210,210,210,M,Open,B,Single-ply
 2,Pratik Jadhav,1991-05-12,,MAH,120,112.21,192.5,197.5,202.5,202.5,202.5,M,Open,B,Single-ply
 3,Vijay Kumar Sharma,1979-01-12,,J&K,120,106.62,165,185,197.5,197.5,197.5,M,Open,B,Single-ply
-4,Deepak Kumar,1988-02-04,,MP,120,105.1,160,170,-180,170,170,M,Open,B,Single-ply
+4,Deepak Kumar #1,1988-02-04,,MP,120,105.1,160,170,-180,170,170,M,Open,B,Single-ply
 5,A. Jaya Karthik,1989-05-26,,OFB,120,106.32,110,,,110,110,M,Open,B,Single-ply
 1,Vinod Raj,1988-12-26,,KTK,120+,130.16,230,240,245,245,245,M,Open,B,Single-ply
 2,Ajay Gogna,1988-06-01,,PUN,120+,134.11,170,-200,207.5,207.5,207.5,M,Open,B,Single-ply
@@ -108,7 +108,7 @@ DQ,Syed Wasil Raza,1994-03-30,,UP,83,75.84,-100,-100,,,,M,Open,B,Single-ply
 1,Santhosh. M.K,2000-06-16,,KTK,66,64.5,65,72.5,82.5,82.5,82.5,M,Sub-Juniors,B,Single-ply
 2,Vance Fallon Carlo,2003-01-12,,KTK,66,60,60,70,80,80,80,M,Sub-Juniors,B,Single-ply
 1,Yagyesh Ojha,2000-01-20,,RAJ,74,68.74,107.5,112.5,-117.5,112.5,112.5,M,Sub-Juniors,B,Single-ply
-1,Vishal,2000-03-07,,DEL,83,80.42,100,115,135,135,135,M,Sub-Juniors,B,Single-ply
+1,Vishal #1,2000-03-07,,DEL,83,80.42,100,115,135,135,135,M,Sub-Juniors,B,Single-ply
 2,Pankaj #1,2002-03-14,,DEL,83,74.99,120,125,-140,125,125,M,Sub-Juniors,B,Single-ply
 3,Karam Singh,2000-07-18,,PUN,83,80.7,105,110,-115,110,110,M,Sub-Juniors,B,Single-ply
 DQ,Jogender Ram,2000-05-05,,JHR,83,82.3,-150,-150,-150,,,M,Sub-Juniors,B,Single-ply
@@ -148,7 +148,7 @@ DQ,Prahlad Singh,1995-06-21,,RAJ,66,64,-130,-130,-130,,,M,Juniors,B,Single-ply
 6,Abhishek Shankar,1999-09-02,,UP,74,73.07,117.5,-125,-125,117.5,117.5,M,Juniors,B,Single-ply
 DQ,Vikram Singh Shekhawat,1999-06-20,,RAJ,74,70.12,-120,,,,,M,Juniors,B,Single-ply
 1,Jyothis,1995-10-24,,KER,83,83,-137.5,150,155,155,155,M,Juniors,B,Single-ply
-2,Dhaneshwar Sahu,,1995,JHR,83,79.48,-140,145,152.5,152.5,152.5,M,Juniors,B,Single-ply
+2,Dhaneshwar Sahu,,,JHR,83,79.48,-140,145,152.5,152.5,152.5,M,Juniors,B,Single-ply
 3,B. Harish Kumar,1997-06-12,,AP,83,83,130,137.5,142.5,142.5,142.5,M,Juniors,B,Single-ply
 4,Vikram Deep,1995-04-23,,J&K,83,80.52,140,-150,-150,140,140,M,Juniors,B,Single-ply
 5,Shamon K. Shaji,1998-11-02,,KER,83,77.18,90,105,-117.5,105,105,M,Juniors,B,Single-ply
@@ -168,7 +168,7 @@ DQ,Prema Kumar Nayak,1996-10-18,,KTK,105,101.82,-160,-160,,,,M,Juniors,B,Single-
 1,Israr Pasha,1999-01-26,,KTK,120,112.6,125,-135,-135,125,125,M,Juniors,B,Single-ply
 2,Darshan Chandrakantmore,1995-11-03,,MAH,120,105.2,105,-115,-115,105,105,M,Juniors,B,Single-ply
 1,Mahesh Raskar,1996-11-20,,MAH,120+,137.41,-160,-160,160,160,160,M,Juniors,B,Single-ply
-2,Ankit Khatri,1996-12-19,,DEL,120+,135.27,120,125,132.5,132.5,132.5,M,Juniors,B,Single-ply
+2,Ankit Khatri #1,1996-12-19,,DEL,120+,135.27,120,125,132.5,132.5,132.5,M,Juniors,B,Single-ply
 3,Abhishek B. Horkeri,1998-06-08,,KTK,120+,132.21,110,120,-130,120,120,M,Juniors,B,Single-ply
 1,Eshwara N,1970-10-05,,KTK,59,58.7,75,85,90,90,90,M,Masters 1,B,Single-ply
 1,Sunil Nagori,1976-02-07,,RAJ,66,63.9,130,140,-150,140,140,M,Masters 1,B,Single-ply
@@ -181,11 +181,11 @@ DQ,Prema Kumar Nayak,1996-10-18,,KTK,105,101.82,-160,-160,,,,M,Juniors,B,Single-
 6,Ghanshyam Singh Goyal,1974-10-17,,RAJ,74,72.69,-110,110,112.5,112.5,112.5,M,Masters 1,B,Single-ply
 7,Balram Vastrakar,1970-11-11,,CHT,74,67.37,105,-110,-110,105,105,M,Masters 1,B,Single-ply
 1,Anand S. Mandia,1971-10-07,,DEL,83,82.59,140,150,155,155,155,M,Masters 1,B,Single-ply
-2,Dr. Balagovind Tiwari,1972-10-29,,AP,83,82.5,135,145,-155,145,145,M,Masters 1,B,Single-ply
+2,Balagovind Tiwari,1972-10-29,,AP,83,82.5,135,145,-155,145,145,M,Masters 1,B,Single-ply
 3,S. Manikandan,1976-07-13,,TN,83,77.72,130,-135,135,135,135,M,Masters 1,B,Single-ply
 4,Kamaym Singh,1976-05-02,,JHR,83,80.6,110,117.5,-135,117.5,117.5,M,Masters 1,B,Single-ply
 DQ,Balveer Singh,1973-12-08,,RAJ,83,80.76,-122.5,-125,-132.5,,,M,Masters 1,B,Single-ply
-1,Ravinder Singh,1975-12-27,,HAR,93,92.75,-170,170,180,180,180,M,Masters 1,B,Single-ply
+1,Ravinder Singh #1,1975-12-27,,HAR,93,92.75,-170,170,180,180,180,M,Masters 1,B,Single-ply
 2,Anup Verma,1978-07-01,,MP,93,92.21,150,157.5,162.5,162.5,162.5,M,Masters 1,B,Single-ply
 3,Rajesh Kumar Singh,1975-01-01,,JHR,93,86.2,150,155,-162.5,155,155,M,Masters 1,B,Single-ply
 4,Rajhans Mehandale,1972-03-26,,MAH,93,85.38,125,-132.5,142.5,142.5,142.5,M,Masters 1,B,Single-ply
@@ -211,7 +211,7 @@ DQ,Mahender Kumar Sharma,1976-04-24,,JHR,93,92.25,-145,-150,-150,,,M,Masters 1,B
 3,Hemachandra,1964-10-27,,KTK,74,73.31,115,120,-122.5,120,120,M,Masters 2,B,Single-ply
 4,Trilok Ram Choudhary,,,RAJ,74,72.39,-110,110,-115,110,110,M,Masters 2,B,Single-ply
 1,Suraj Ram Pawar,,,JHR,83,79.78,-145,145,-147.5,145,145,M,Masters 2,B,Single-ply
-2,Raj Kumar,1964-01-04,,DEL,83,76.52,-142.5,142.5,-145,142.5,142.5,M,Masters 2,B,Single-ply
+2,Raj Kumar #1,1964-01-04,,DEL,83,76.52,-142.5,142.5,-145,142.5,142.5,M,Masters 2,B,Single-ply
 3,Gilbert Dias,1964-02-25,,KTK,83,77.32,120,125,130,130,130,M,Masters 2,B,Single-ply
 DQ,Venu E. N,1966-03-05,,KER,83,82.95,-130,-140,-140,,,M,Masters 2,B,Single-ply
 1,Shashidar,1967-01-20,,KTK,93,87,-110,-110,110,110,110,M,Masters 2,B,Single-ply
@@ -246,7 +246,7 @@ DQ,E. Sanyasi Rao,1964-05-25,,AP,105,94.53,-110,-120,-125,,,M,Masters 2,B,Single
 5,Jasmine Bains,1988-11-25,,DEL,52,51,-42.5,42.5,45,45,45,F,Open,B,Raw
 6,Deeksha Sharma,1991-12-20,,UP,52,50.34,35,37.5,-45,37.5,37.5,F,Open,B,Raw
 1,Bhavana Bisht,1985-03-03,,UP,57,57,40,50,57.5,57.5,57.5,F,Open,B,Raw
-2,Anjali Sharma,1999-05-25,,RAJ,57,56.4,47.5,52.5,55,55,55,F,Open,B,Raw
+2,Anjali Sharma #1,1999-05-25,,RAJ,57,56.4,47.5,52.5,55,55,55,F,Open,B,Raw
 3,Anjana Devi,1989-12-01,,J&K,57,55.8,40,45,-47.5,45,45,F,Open,B,Raw
 4,Radha Kumari,1987-02-05,,J&K,57,54.72,37.5,42.5,-45,42.5,42.5,F,Open,B,Raw
 5,Tulika Chkraborty,1994-02-27,,CHT,57,56,27.5,32.5,-35,32.5,32.5,F,Open,B,Raw
@@ -273,7 +273,7 @@ DQ,M. Ibemcha Devi,1976-01-01,,MNP,57,55.8,-35,-35,-35,,,F,Open,B,Raw
 2,Tamnna Singh,2003-04-06,,MP,84+,87.64,30,-35,-35,30,30,F,Sub-Juniors,B,Raw
 3,Panchami,2004-02-25,,KTK,84+,95.3,-30,30,-35,30,30,F,Sub-Juniors,B,Raw
 1,K. Sree Lakshmi,1996-10-11,,AP,43,42.96,30,32.5,-35,32.5,32.5,F,Juniors,B,Raw
-1,Sushmita Deshmukh,1996-11-06,,MAH,47,46.9,52.5,55,-57.5,55,55,F,Juniors,B,Raw
+1,Sushmita Deshmukh #1,1996-11-06,,MAH,47,46.9,52.5,55,-57.5,55,55,F,Juniors,B,Raw
 2,Bharosa Ved,1996-07-20,,RAJ,47,46.5,42.5,47.5,-52.5,47.5,47.5,F,Juniors,B,Raw
 3,Karuna Sharma,1996-01-16,,KTK,47,46.12,37.5,40,42.5,42.5,42.5,F,Juniors,B,Raw
 4,Bincy Varghese,1999-02-24,,KER,47,46.4,35,-40,-40,35,35,F,Juniors,B,Raw
@@ -339,15 +339,15 @@ DQ,Mayavanshi Richa.H,1999-06-24,,GUJ,47,47,-22.5,-22.5,-22.5,,,F,Juniors,B,Raw
 8,Rudra Narayan Sahoo,1989-06-06,,ODI,74,73.9,130,-145,-145,130,130,M,Open,B,Raw
 9,Kamal Singh,,,RAJ,74,72.1,117.5,-125,-132.5,117.5,117.5,M,Open,B,Raw
 10,Shaik Allah Bakshi,1991-02-23,,AP,74,72.9,105,115,-135,115,115,M,Open,B,Raw
-11,Naresh Kumar,1990-10-15,,HAR,74,71.6,-110,110,-120,110,110,M,Open,B,Raw
+11,Naresh Kumar #2,1990-10-15,,HAR,74,71.6,-110,110,-120,110,110,M,Open,B,Raw
 12,Bharwad Lalit,1986-01-01,,GUJ,74,71.9,60,90,105,105,105,M,Open,B,Raw
 13,Ravi Singh,1986-01-01,,CHT,74,70.6,80,90,-95,90,90,M,Open,B,Raw
 14,Rachit Parashar,1985-06-24,,CHT,74,74,75,85,90,90,90,M,Open,B,Raw
-15,Aakash,1994-02-10,,UP,74,71.8,85,-90,-90,85,85,M,Open,B,Raw
-1,Karan Kumar,1990-10-02,,BIH,83,76.8,157.5,-165,165,165,165,M,Open,B,Raw
+15,Aakash #1,1994-02-10,,UP,74,71.8,85,-90,-90,85,85,M,Open,B,Raw
+1,Karan Kumar #1,1990-10-02,,BIH,83,76.8,157.5,-165,165,165,165,M,Open,B,Raw
 2,Narender Pal Singh,1980-07-28,,J&K,83,81.2,152.5,157.5,-165,157.5,157.5,M,Open,B,Raw
 3,Mahender Kumar Singh,,1989,JHR,83,81.6,142.5,152.5,155,155,155,M,Open,B,Raw
-4,Pradeep Kumar,1988-05-04,,KTK,83,80.5,145,152.5,-157.5,152.5,152.5,M,Open,B,Raw
+4,Pradeep Kumar #3,1988-05-04,,KTK,83,80.5,145,152.5,-157.5,152.5,152.5,M,Open,B,Raw
 5,Hemant Kumar Mohnot,1988-11-28,,RAJ,83,81.3,142.5,150,-155,150,150,M,Open,B,Raw
 6,Mihir Dey,1992-01-29,,WB,83,81.6,115,122.5,-125,122.5,122.5,M,Open,B,Raw
 7,Sk. Nazeer,1987-07-01,,AP,83,80.4,100,110,120,120,120,M,Open,B,Raw
@@ -355,7 +355,7 @@ DQ,Mayavanshi Richa.H,1999-06-24,,GUJ,47,47,-22.5,-22.5,-22.5,,,F,Juniors,B,Raw
 9,Anup Kumar Singh,1999-07-08,,UP,83,77.9,85,95,-102.5,95,95,M,Open,B,Raw
 10,Boldi Wilson,1991-01-24,,CHT,83,80.6,95,-105,-105,95,95,M,Open,B,Raw
 1,Alok Raj,1989-01-16,,BIH,93,92.69,177.5,182.5,185,185,185,M,Open,B,Raw
-2,Parul Kumar,1999-02-03,,UP,93,92.62,165,170,-185,170,170,M,Open,B,Raw
+2,Parul Kumar #1,1999-02-03,,UP,93,92.62,165,170,-185,170,170,M,Open,B,Raw
 3,Adil Ashraf Khan,1988-03-04,,J&K,93,93,155,160,-162.5,160,160,M,Open,B,Raw
 4,Ashraf Hussain,1986-07-05,,RAJ,93,91.3,150,157.5,-162.5,157.5,157.5,M,Open,B,Raw
 5,Golden,1989-09-25,,DEL,93,90.56,150,155,-160,155,155,M,Open,B,Raw
@@ -367,7 +367,7 @@ DQ,Mayavanshi Richa.H,1999-06-24,,GUJ,47,47,-22.5,-22.5,-22.5,,,F,Juniors,B,Raw
 11,Abhishek Kumar Shukla,1993-05-09,,UP,93,85.34,95,100,-102.5,100,100,M,Open,B,Raw
 12,S. Jimmy,1984-10-26,,MNP,93,92.56,80,90,95,95,95,M,Open,B,Raw
 DQ,Krushna Chandra Prusty,1991-01-20,,ODI,93,85.88,-145,-145,-145,,,M,Open,B,Raw
-DQ,Nishant Kumar,1982-02-03,,BIH,93,86.62,-152.5,-152.5,,,,M,Open,B,Raw
+DQ,Nishant Kumar #2,1982-02-03,,BIH,93,86.62,-152.5,-152.5,,,,M,Open,B,Raw
 1,Bhaskar Shah,,,DEL,105,100.7,182.5,190,,190,190,M,Open,B,Raw
 2,Rajinder Kumar,1988-04-18,,PUN,105,102.82,175,182.5,185,185,185,M,Open,B,Raw
 3,Ajab Singh,,,DEL,105,98.3,170,-180,180,180,180,M,Open,B,Raw
@@ -379,7 +379,7 @@ DQ,Nishant Kumar,1982-02-03,,BIH,93,86.62,-152.5,-152.5,,,,M,Open,B,Raw
 9,Vicky Thomas,1990-03-10,,CHT,105,98.76,120,-127.5,127.5,127.5,127.5,M,Open,B,Raw
 10,T. Khadar Basha,1992-07-16,,AP,105,95.46,110,120,-125,120,120,M,Open,B,Raw
 DQ,Devender Nath Bari,,1983,JHR,105,104.89,-150,-150,-150,,,M,Open,B,Raw
-1,Anoop Kumar,1985-09-05,,KTK,120,106.7,160,167.5,177.5,177.5,177.5,M,Open,B,Raw
+1,Anoop Kumar #1,1985-09-05,,KTK,120,106.7,160,167.5,177.5,177.5,177.5,M,Open,B,Raw
 2,M.D.Awved Arshed,1994-05-26,,ODI,120,113,165,177.5,-182.5,177.5,177.5,M,Open,B,Raw
 3,Pratik Jadhav,1992-05-12,,MAH,120,111.15,142.5,-152.5,152.5,152.5,152.5,M,Open,B,Raw
 4,Yogendra Hardiya,1983-08-17,,MP,120,120,130,142.5,147.5,147.5,147.5,M,Open,B,Raw
@@ -399,7 +399,7 @@ DQ,Aashis Kumar Solanjki,2001-08-11,,GUJ,53,50.3,-67.5,-72.5,-72.5,,,M,Sub-Junio
 1,Rakshith.D.Bolar,2000-06-03,,KTK,59,57.5,85,90,92.5,92.5,92.5,M,Sub-Juniors,B,Raw
 2,Avinash Sharma,2001-02-03,,PUN,59,58.9,67.5,-72.5,72.5,72.5,72.5,M,Sub-Juniors,B,Raw
 3,Gopal Kumar,2001-05-10,,JHR,59,58.4,60,65,-67.5,65,65,M,Sub-Juniors,B,Raw
-4,B. Naveen Kumar,2001-07-30,,AP,59,58.3,55,60,-65,60,60,M,Sub-Juniors,B,Raw
+4,B. Naveen Kumar #2,2001-07-30,,AP,59,58.3,55,60,-65,60,60,M,Sub-Juniors,B,Raw
 1,Lav Mali,2000-01-11,,MP,66,63.9,-80,-85,90,90,90,M,Sub-Juniors,B,Raw
 2,Amit Sarkar,2001-09-24,,WB,66,64.9,65,72.5,75,75,75,M,Sub-Juniors,B,Raw
 3,Vance Fallon Carlo,2003-01-12,,KTK,66,59.9,50,60,67.5,67.5,67.5,M,Sub-Juniors,B,Raw
@@ -449,8 +449,8 @@ DQ,Pankaj #1,,,DEL,83,75.1,-110,-110,-115,,,M,Sub-Juniors,B,Raw
 1,Mohammad Rameez,1995-07-27,,KTK,66,64.8,115,122.5,125,125,125,M,Juniors,B,Raw
 2,Dibakar Gochhayat,1996-06-15,,ODI,66,65.6,115,120,125,125,125,M,Juniors,B,Raw
 3,Ashish Dey,1996-01-01,,JHR,66,65.5,120,-127.5,-127.5,120,120,M,Juniors,B,Raw
-4,Manish Kumar,1999-04-17,,BIH,66,64.3,112.5,117.5,-120,117.5,117.5,M,Juniors,B,Raw
-5,Gurpreet Singh,1995-07-13,,PUN,66,59.9,100,110,112.5,112.5,112.5,M,Juniors,B,Raw
+4,Manish Kumar #2,1998-04-17,,BIH,66,64.3,112.5,117.5,-120,117.5,117.5,M,Juniors,B,Raw
+5,Gurpreet Singh #4,1995-07-13,,PUN,66,59.9,100,110,112.5,112.5,112.5,M,Juniors,B,Raw
 6,Bhaskar Bora,1995-11-02,,ASM,66,62.84,100,105,112.5,112.5,112.5,M,Juniors,B,Raw
 7,Kannan,1996-04-10,,TN,66,61,95,-105,-107.5,95,95,M,Juniors,B,Raw
 8,K.C.N.S. Narayana,1996-03-21,,AP,66,62.52,95,-105,-107.5,95,95,M,Juniors,B,Raw
@@ -463,10 +463,10 @@ DQ,Pankaj #1,,,DEL,83,75.1,-110,-110,-115,,,M,Sub-Juniors,B,Raw
 2,Dusmanta Sahoo,1995-06-26,,ODI,74,73.2,115,122.5,-127.5,122.5,122.5,M,Juniors,B,Raw
 3,Vikram Singh Shekhawat,1999-06-20,,RAJ,74,70.2,110,115,-122.5,115,115,M,Juniors,B,Raw
 4,Chandan Das,1997-01-14,,CHT,74,73.1,105,110,112.5,112.5,112.5,M,Juniors,B,Raw
-5,Rahul,1997-07-15,,HAR,74,68.1,-110,-110,110,110,110,M,Juniors,B,Raw
+5,Rahul #1,1997-07-15,,HAR,74,68.1,-110,-110,110,110,110,M,Juniors,B,Raw
 6,Sadasiba Tripathy,1996-05-06,,ODI,74,72.9,90,97.5,105,105,105,M,Juniors,B,Raw
 7,Abhishek Pal,1999-11-08,,UP,74,67.7,80,-90,90,90,90,M,Juniors,B,Raw
-8,Gaurav Kumar,1998-11-09,,CHT,74,69.9,-80,80,87.5,87.5,87.5,M,Juniors,B,Raw
+8,Gaurav Kumar #1,1998-11-09,,CHT,74,69.9,-80,80,87.5,87.5,87.5,M,Juniors,B,Raw
 1,Vikramjit Singh,1998-05-20,,PUN,83,79.6,125,132.5,135,135,135,M,Juniors,B,Raw
 2,Sohan Pal,1995-07-31,,PUN,83,78.3,127.5,132.5,-137.5,132.5,132.5,M,Juniors,B,Raw
 3,Vikram Deep,1995-04-23,,J&K,83,80.64,120,127.5,132.5,132.5,132.5,M,Juniors,B,Raw
@@ -491,21 +491,21 @@ DQ,Chandan Kumar,,,JHR,93,86.65,-115,-115,-115,,,M,Juniors,B,Raw
 3,Sudarshan Tiwari,1995-08-18,,MP,105,103.64,130,-135,135,135,135,M,Juniors,B,Raw
 4,Mohammed Faijan.M.Shaikh,1998-12-30,,GUJ,105,94.72,90,-110,-110,90,90,M,Juniors,B,Raw
 5,Gaurav Sharma,2000-09-11,,J&K,105,95.31,80,87.5,-92.5,87.5,87.5,M,Juniors,B,Raw
-1,Abhishek,1996-05-04,,DEL,120,117.2,140,150,155,155,155,M,Juniors,B,Raw
+1,Abhishek #1,1996-05-04,,DEL,120,117.2,140,150,155,155,155,M,Juniors,B,Raw
 2,Prashant,1995-08-25,,UP,120,109.69,135,140,142.5,142.5,142.5,M,Juniors,B,Raw
 3,Abhishek Vishal,1996-07-07,,BIH,120,111.57,127.5,132.5,135,135,135,M,Juniors,B,Raw
 4,Raman Kumar,1997-03-15,,J&K,120,111.5,120,127.5,-135,127.5,127.5,M,Juniors,B,Raw
 5,Rohan Laishram,1998-07-30,,MNP,120,120,110,115,,115,115,M,Juniors,B,Raw
 6,Israr Pasha,1999-01-26,,KTK,120,112.69,90,97.5,-100,97.5,97.5,M,Juniors,B,Raw
-7,Mukesh Kumar,1999-11-02,,TN,120,108.2,-80,80,,80,80,M,Juniors,B,Raw
-1,Ankit Khatri,,,DEL,120+,135.7,150,160,170,170,170,M,Juniors,B,Raw
+7,Mukesh Kumar #2,1999-11-02,,TN,120,108.2,-80,80,,80,80,M,Juniors,B,Raw
+1,Ankit Khatri #1,,,DEL,120+,135.7,150,160,170,170,170,M,Juniors,B,Raw
 2,Abhishek B. Horkeri,1998-06-08,,KTK,120+,131.7,110,120,125,125,125,M,Juniors,B,Raw
 1,Binod Patra,1969-11-23,,JHR,59,59,110,120,130,130,130,M,Masters 1,B,Raw
 2,Sujit Kumar Giri,1972-04-15,,ODI,59,59,80,-92.5,-95,80,80,M,Masters 1,B,Raw
 3,Mahesh Kumar,1975-02-25,,PUN,59,57.4,70,-75,-75,70,70,M,Masters 1,B,Raw
 4,Prasanta Kumar Senapati,1969-07-01,,ODI,59,57.55,-55,65,-72.5,65,65,M,Masters 1,B,Raw
 1,Sunil Nagori,1976-02-07,,RAJ,66,64.11,100,112.5,120,120,120,M,Masters 1,B,Raw
-2,Manoj Kumar,,,JHR,66,64.16,105,110,-115,110,110,M,Masters 1,B,Raw
+2,Manoj Kumar #2,,,JHR,66,64.16,105,110,-115,110,110,M,Masters 1,B,Raw
 3,Arvind Shukla,1974-05-22,,MP,66,63.48,100,-110,-115,100,100,M,Masters 1,B,Raw
 4,Manjunath.K,1976-03-25,,KTK,66,63.15,90,95,-97.5,95,95,M,Masters 1,B,Raw
 5,Sanjay Kehar,1973-07-31,,PUN,66,61.2,80,85,87.5,87.5,87.5,M,Masters 1,B,Raw
@@ -537,7 +537,7 @@ DQ,Chandan Kumar,,,JHR,93,86.65,-115,-115,-115,,,M,Juniors,B,Raw
 12,Vikram Singh,1977-06-01,,RAJ,83,80.7,75,82.5,-90,82.5,82.5,M,Masters 1,B,Raw
 13,Yogendra Kumar N. Rajpal,1974-08-24,,GUJ,83,78.7,50,60,75,75,75,M,Masters 1,B,Raw
 DQ,Mukesh Girap,,,GOA,83,81.3,-120,-130,-135,,,M,Masters 1,B,Raw
-1,Ravinder Singh,1975-12-27,,HAR,93,93,140,150,-160,150,150,M,Masters 1,B,Raw
+1,Ravinder Singh #1,1975-12-27,,HAR,93,93,140,150,-160,150,150,M,Masters 1,B,Raw
 2,Anup Verma,1978-07-01,,MP,93,92.1,130,140,-145,140,140,M,Masters 1,B,Raw
 3,Robin Kingsly Durai,1972-02-22,,TN,93,89.55,125,130,132.5,132.5,132.5,M,Masters 1,B,Raw
 4,Ashir Agha,1975-05-06,,UP,93,87.5,-120,120,130,130,130,M,Masters 1,B,Raw
@@ -571,7 +571,7 @@ DQ,Mukesh Girap,,,GOA,83,81.3,-120,-130,-135,,,M,Masters 1,B,Raw
 8,Ramesh Sonkar,1962-10-12,,UP,74,68.5,72.5,77.5,-82.5,77.5,77.5,M,Masters 2,B,Raw
 1,Gilbert Dias,1964-02-25,,KTK,83,76.8,120,125,130,130,130,M,Masters 2,B,Raw
 2,M. Bhaskara Rao,1965-07-01,,AP,83,81.4,105,112.5,117.5,117.5,117.5,M,Masters 2,B,Raw
-3,Raj Kumar,,,DEL,83,76.3,110,-115,115,115,115,M,Masters 2,B,Raw
+3,Raj Kumar #1,,,DEL,83,76.3,110,-115,115,115,115,M,Masters 2,B,Raw
 4,Prithvi Raj Malhotra,1964-06-07,,JHR,83,81.86,107.5,-112.5,112.5,112.5,112.5,M,Masters 2,B,Raw
 5,Udaypratap Singh,1961-02-10,,MP,83,78.6,90,97.5,100,100,100,M,Masters 2,B,Raw
 6,Harmeet Singh,1964-11-06,,JHR,83,80.6,90,97.5,-102.5,97.5,97.5,M,Masters 2,B,Raw

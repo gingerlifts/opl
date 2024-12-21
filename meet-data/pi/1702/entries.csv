@@ -1,13 +1,13 @@
 Name,Team,WeightClassKg,BodyweightKg,Best3SquatKg,Best3BenchKg,Best3DeadliftKg,TotalKg,Place,Event,Equipment,Sex,Division
 Chinmay Dalvi,MAH,59,58.5,195,97.5,212.5,505,1,SBD,Raw,M,Open
-Rajesh Kumar,U.P,59,56.8,150,112.5,210,472.5,2,SBD,Raw,M,Open
+Rajesh Kumar #2,U.P,59,56.8,150,112.5,210,472.5,2,SBD,Raw,M,Open
 Samarendra Mahanta,ORI,59,58.4,170,100,200,470,3,SBD,Raw,M,Open
 Chiranjibi Kola,C.G,59,58,152.5,90,185,427.5,4,SBD,Raw,M,Open
 Vicky Kumar,BIHAR,59,59,142.5,112.5,170,425,5,SBD,Raw,M,Open
 Aditya Burman,M.P,59,58.2,172.5,90,160,422.5,6,SBD,Raw,M,Open
 S. Jayansankaran,PONDY,59,58,155,82.5,180,417.5,7,SBD,Raw,M,Open
 Mohamme Arif,GUJ,59,58.2,135,100,180,415,8,SBD,Raw,M,Open
-Manish Kumar,BIHAR,59,58.7,150,100,160,410,9,SBD,Raw,M,Open
+Manish Kumar #2,BIHAR,59,58.7,150,100,160,410,9,SBD,Raw,M,Open
 Sarbjit Singh,PUNJAB,59,58.5,135,90,175,400,10,SBD,Raw,M,Open
 Hariansha Shokeen,DELHI,59,58.8,130,95,165,390,11,SBD,Raw,M,Open
 Manish Kumar. A,UTTK,59,57.9,120,67.5,150,337.5,12,SBD,Raw,M,Open
@@ -20,7 +20,7 @@ Ghanshyam,H.P,59,59,95,50,100,245,18,SBD,Raw,M,Open
 Shailav Josh,H.P,59,46.6,67.5,45,120,232.5,19,SBD,Raw,M,Open
 Chain Lal,H.P,59,54.2,70,40,100,210,20,SBD,Raw,M,Open
 Raj S Solanki,GUJ,59,50.5,65,35,95,195,21,SBD,Raw,M,Open
-Deepak Kumar,H.P,59,53.2,50,37.5,50,137.5,22,SBD,Raw,M,Open
+Deepak Kumar #2,H.P,59,53.2,50,37.5,50,137.5,22,SBD,Raw,M,Open
 Bichitra Nayak,ORI,59,58.5,160,185,,,DQ,SBD,Raw,M,Open
 Shivm Thaper,J&K,59,59,100,60,,,DQ,SBD,Raw,M,Open
 K. Okenjit,MANI,59,49.5,,,,,DQ,SBD,Raw,M,Open
@@ -33,13 +33,13 @@ Jitendar Singh Rana,UTTK,66,63.9,185,112.5,205,502.5,6,SBD,Raw,M,Open
 S. Kamalapriyan,PONDY,66,64.5,195,100,200,495,7,SBD,Raw,M,Open
 K. Jagadeesha,KTK,66,66,157.5,125,190,472.5,8,SBD,Raw,M,Open
 Sujeet Kumar,BIHAR,66,65,165,105,200,470,9,SBD,Raw,M,Open
-Ajay Kumar,BIHAR,66,66,162.5,102.5,185,450,10,SBD,Raw,M,Open
+Ajay Kumar #1,BIHAR,66,66,162.5,102.5,185,450,10,SBD,Raw,M,Open
 Sharath Gopal,KERLA,66,65.8,135,92.5,210,437.5,11,SBD,Raw,M,Open
 Tarundev Singh,J&K,66,66,150,110,175,435,12,SBD,Raw,M,Open
 Swamy K,AP,66,64.9,170,70,180,420,13,SBD,Raw,M,Open
 Manoj Somkunwar,MP,66,65.6,165,85,170,420,14,SBD,Raw,M,Open
 A. Sathish,PONDY,66,61.8,120,65,140,325,15,SBD,Raw,M,Open
-Ajay Kumar,HP,66,59.1,97.5,75,130,302.5,16,SBD,Raw,M,Open
+Ajay Kumar #2,HP,66,59.1,97.5,75,130,302.5,16,SBD,Raw,M,Open
 M. Ronaldo,MANI,66,61,100,60,135,295,17,SBD,Raw,M,Open
 Tushar Bhoware,VID,66,60.1,100,55,130,285,18,SBD,Raw,M,Open
 Rupesh Shankar Paiil,VID,66,62.5,95,80,110,285,19,SBD,Raw,M,Open
@@ -49,14 +49,14 @@ Sureshramnath,PONDY,66,60.6,80,40,110,230,22,SBD,Raw,M,Open
 Shiv Charan Singh,J&K,66,64.4,140,210,,,DQ,SBD,Raw,M,Open
 Amit Kumar #2,UTTA,74,71.7,230,127.5,265,622.5,1,SBD,Raw,M,Open
 S. Vimal Raja,BSNL,74,73.3,232.5,142.5,235,610,2,SBD,Raw,M,Open
-Tamta Bal Bir Kumar,DEL,74,73.9,200,135,265,600,3,SBD,Raw,M,Open
+Balbir Tamta,DEL,74,73.9,200,135,265,600,3,SBD,Raw,M,Open
 Dheeraj Singh Rajput,MP,74,73.7,205,125,255,585,4,SBD,Raw,M,Open
 K. Stephan,TEL,74,71.9,215,117.5,230,562.5,5,SBD,Raw,M,Open
 Anawd N,KTK,74,72.1,230,120,210,560,6,SBD,Raw,M,Open
 Ganesh Mohanty,ORI,74,72.5,210,132.5,215,557.5,7,SBD,Raw,M,Open
 Lakhindra Boruah,ASSAM,74,69.6,210,100,230,540,8,SBD,Raw,M,Open
 Bala Krishna A,AP,74,72.6,205,137.5,190,532.5,9,SBD,Raw,M,Open
-Monu Kumar,UP,74,72.5,200,110,210,520,10,SBD,Raw,M,Open
+Monu Kumar #1,UP,74,72.5,200,110,210,520,10,SBD,Raw,M,Open
 Mohan Rao,MANI,74,73.8,175,105,240,520,11,SBD,Raw,M,Open
 P. Sai Ram,TEL,74,73.8,177.5,102.5,230,510,12,SBD,Raw,M,Open
 Mugesh R,KERALA,74,72.8,195,112.5,200,507.5,13,SBD,Raw,M,Open
@@ -81,7 +81,7 @@ Vijay Shelar,MAH,74,72.8,,,,,DQ,SBD,Raw,M,Open
 Vivek Kr Gupta,BIHAR,74,73.8,,,,,DQ,SBD,Raw,M,Open
 Vishwanatha B,KTK,83,83,230,127.5,290,647.5,1,SBD,Raw,M,Open
 Sangram Behera,ORI,83,81.1,240,145,257.5,642.5,2,SBD,Raw,M,Open
-Pradeep Kumar,KTK,83,80.2,210,145,245,600,3,SBD,Raw,M,Open
+Pradeep Kumar #3,KTK,83,80.2,210,145,245,600,3,SBD,Raw,M,Open
 Hatcharan Singh,RAJ,83,82.6,215,127.5,255,597.5,4,SBD,Raw,M,Open
 Naven Kumar B,TEL,83,82.3,220,135,230,585,5,SBD,Raw,M,Open
 Chomdan Singh Choudhary,M.P,83,82.3,212.5,140,230,582.5,6,SBD,Raw,M,Open
@@ -104,7 +104,7 @@ Pridpal Tandi,CHANDIKAR,74,73.7,90,170,,,DQ,SBD,Raw,M,Open
 Amandeep Bassan,J&K,83,81.6,175,195,,,DQ,SBD,Raw,M,Open
 Suraj Kumar Singh,KTK,93,83.9,247.5,152.5,275,675,1,SBD,Raw,M,Open
 Gaurav Ganesh Ghule,MAH,93,90.3,220,160,277.5,657.5,2,SBD,Raw,M,Open
-Kapil Kumar,UP,93,93,235,162.5,260,657.5,3,SBD,Raw,M,Open
+Kapil Kumar #1,UP,93,93,235,162.5,260,657.5,3,SBD,Raw,M,Open
 Shaida Hussain Kazmi,UTTA,93,86.4,230,177.5,242.5,650,4,SBD,Raw,M,Open
 Alok Raj,BIHAR,93,91.3,235,177.5,230,642.5,5,SBD,Raw,M,Open
 Anil Kumar Singh,DEL,93,92,230,165,240,635,6,SBD,Raw,M,Open
@@ -117,20 +117,20 @@ K Premjit Singh,MANI,93,88.8,195,115,200,510,12,SBD,Raw,M,Open
 Ravi Kiran Sharma,J&K,93,84.6,165,105,200,470,13,SBD,Raw,M,Open
 Karansinh H Jadeja,GUJ,93,88.5,160,80,190,430,14,SBD,Raw,M,Open
 Sunny P Christan,GUJ,93,92.5,140,100,190,430,15,SBD,Raw,M,Open
-Mukesh Kumar,HP,93,92.5,120,100,180,400,16,SBD,Raw,M,Open
+Mukesh Kumar #1,HP,93,92.5,120,100,180,400,16,SBD,Raw,M,Open
 Narinder Bakshi,J&K,93,86.4,110,80,140,330,17,SBD,Raw,M,Open
 Karanoir Singh,PUNE,93,83.3,185,,,,DQ,SBD,Raw,M,Open
 Utsav Singh,MP,93,91.7,,,,,DQ,SBD,Raw,M,Open
-Vijay Singh,RAJ,93,92.1,,,,,DQ,SBD,Raw,M,Open
+Vijay Singh #1,RAJ,93,92.1,,,,,DQ,SBD,Raw,M,Open
 Ravi #3,UP,105,104.2,235,195,267.5,697.5,1,SBD,Raw,M,Open
 P. Mayakrishnan,TN,105,99.3,275,160,260,695,2,SBD,Raw,M,Open
-Manoj Kumar,RAJ,105,100.5,212.5,160,285,657.5,3,SBD,Raw,M,Open
+Manoj Kumar #1,RAJ,105,100.5,212.5,160,285,657.5,3,SBD,Raw,M,Open
 Lalit Yadan,DEL,105,103.5,255,135,265,655,4,SBD,Raw,M,Open
 Soumya Ranjan Sahoo,ORI,105,102,250,165,220,635,5,SBD,Raw,M,Open
 Rakesh Patil,MAH,105,104.2,230,145,220,595,6,SBD,Raw,M,Open
 Aparajeet Gogoi,ASSAM,105,99.5,220,135,230,585,7,SBD,Raw,M,Open
 Bhagwant Singh,UTTA,105,100.7,225,140,220,585,8,SBD,Raw,M,Open
-Nitish Kumar,BIHAR,105,95.7,227.5,130,220,577.5,9,SBD,Raw,M,Open
+Nitish Kumar #1,BIHAR,105,95.7,227.5,130,220,577.5,9,SBD,Raw,M,Open
 Ankit Chouhan,MP,105,104.7,225,125,210,560,10,SBD,Raw,M,Open
 Girish Haridas,KER,105,101.7,225,115,215,555,11,SBD,Raw,M,Open
 Prignesh P,KER,105,97.9,185,105,240,530,12,SBD,Raw,M,Open
@@ -144,7 +144,7 @@ Siva Rana Kiran Raju,AP,105,93.08,165,75,170,410,19,SBD,Raw,M,Open
 Karandevsinhp Jadeja,GUJ,105,93.53,110,95,180,385,20,SBD,Raw,M,Open
 Anuj Dhiman,HP,105,99.5,125,75,145,345,21,SBD,Raw,M,Open
 Chintu Nandi,ASSAM,120,109.5,255,130,262.5,647.5,1,SBD,Raw,M,Open
-Md Jhwed Arshad,ORI,120,107.5,215,180,245,640,2,SBD,Raw,M,Open
+Md. Jawed Arshad,ORI,120,107.5,215,180,245,640,2,SBD,Raw,M,Open
 Said Shihabudeen,KER,120,110,235,102.5,275,612.5,3,SBD,Raw,M,Open
 Babuji R. K,KER,120,114.4,220,160,220,600,4,SBD,Raw,M,Open
 B. Jonathan,TEL,120,117.5,207.5,120,210,537.5,5,SBD,Raw,M,Open
@@ -259,7 +259,7 @@ Shymal Shingade,MAH,84,83.1,122.5,47.5,150,320,2,SBD,Raw,F,Open
 Neetu Kharra,RAJ,84,79.1,117.5,62.5,137.5,317.5,3,SBD,Raw,F,Open
 Chandrika B,AP,84,81.9,110,50,145,305,4,SBD,Raw,F,Open
 Usha S. R,KTK,84,78,120,55,125,300,5,SBD,Raw,F,Open
-Rajkumari,RAJ,84,77.8,110,62.5,125,297.5,6,SBD,Raw,F,Open
+Rajkumari #1,RAJ,84,77.8,110,62.5,125,297.5,6,SBD,Raw,F,Open
 Nisha K Sodha,GUJ,84,79.8,110,60,125,295,7,SBD,Raw,F,Open
 Usha. R,KTK,84,81.2,110,50,117.5,277.5,8,SBD,Raw,F,Open
 Neha Mishrr,MP,84,81.5,117.5,47.5,105,270,9,SBD,Raw,F,Open

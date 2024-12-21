@@ -17,7 +17,7 @@ Place,Name,BirthDate,Team,BodyweightKg,WeightClassKg,Best3SquatKg,Best3BenchKg,B
 DQ,Bhagyalaxmi Vaishnav,2000-04-23,TEL,41,43,,,,,F,Sub-Juniors,SBD,Single-ply
 1,Aneesha M,2001-12-07,KER,45.8,47,135,67.5,140,342.5,F,Sub-Juniors,SBD,Single-ply
 2,Priya,2003-02-24,CHAT,47,47,95,42.5,112.5,250,F,Sub-Juniors,SBD,Single-ply
-3,M Minimathi,2004-07-25,PUD,43.7,47,107.5,45,90,242.5,F,Sub-Juniors,SBD,Single-ply
+3,Mini Mathi M,2004-07-25,PUD,43.7,47,107.5,45,90,242.5,F,Sub-Juniors,SBD,Single-ply
 4,Mamindla Srivani,2000-06-16,TEL,45.7,47,90,30,107.5,227.5,F,Sub-Juniors,SBD,Single-ply
 5,Sona Kunjumon,2003-05-17,KER,45.8,47,95,30,100,225,F,Sub-Juniors,SBD,Single-ply
 6,Sk. Karishma,2004-06-18,A P,46.3,47,75,35,110,220,F,Sub-Juniors,SBD,Single-ply
@@ -118,7 +118,7 @@ DQ,S Jenifer,2002-07-22,T N,74.8,84,112.5,,,,F,Sub-Juniors,SBD,Single-ply
 15,Thongam Rakesh,2000-01-18,MANI,52.6,53,100,65,122.5,287.5,M,Sub-Juniors,SBD,Single-ply
 16,Manish Dixit,2002-07-12,UP,51.1,53,100,62.5,120,282.5,M,Sub-Juniors,SBD,Single-ply
 17,Ankush,2000-09-05,HP,52.9,53,90,57.5,130,277.5,M,Sub-Juniors,SBD,Single-ply
-18,Vishal,2002-12-18,DEL,52.5,53,107.5,55,110,272.5,M,Sub-Juniors,SBD,Single-ply
+18,Vishal #2,2002-12-18,DEL,52.5,53,107.5,55,110,272.5,M,Sub-Juniors,SBD,Single-ply
 19,Maibam Ibomcha Meitei,2002-03-16,MANI,52.1,53,100,40,105,245,M,Sub-Juniors,SBD,Single-ply
 20,P Harsh,2001-02-10,CHAT,45.8,53,80,45,110,235,M,Sub-Juniors,SBD,Single-ply
 21,Sachin,2004-05-03,HAR,44.3,53,60,42.5,85,187.5,M,Sub-Juniors,SBD,Single-ply
@@ -163,7 +163,7 @@ DQ,Naorem Ricky,2003-07-03,MANI,60.8,66,,,,,M,Sub-Juniors,SBD,Single-ply
 DQ,Naresh Ramawat,2002-12-17,RAJ,59.5,66,,,,,M,Sub-Juniors,SBD,Single-ply
 DQ,Thingujam Lanchenba Singh,2004-03-23,MANI,61.3,66,80,,,,M,Sub-Juniors,SBD,Single-ply
 DQ,R Balakrishnan,2000-03-20,A&D,62.3,66,,,,,M,Sub-Juniors,SBD,Single-ply
-1,D. Praveen Yadav,2000-01-21,TEL,74,74,230,132.5,240,602.5,M,Sub-Juniors,SBD,Single-ply
+1,D. Praveen Yadav #2,2000-01-21,TEL,74,74,230,132.5,240,602.5,M,Sub-Juniors,SBD,Single-ply
 2,M K Lalitheswara Rao,2000-02-16,A P,73.6,74,230,90,212.5,532.5,M,Sub-Juniors,SBD,Single-ply
 3,Abhishek Sharma,2001-07-01,PUN,72,74,195,110,210,515,M,Sub-Juniors,SBD,Single-ply
 4,Anuj Gaur,2001-06-22,DEL,67.9,74,175,110,225,510,M,Sub-Juniors,SBD,Single-ply
@@ -183,7 +183,7 @@ DQ,R Balakrishnan,2000-03-20,A&D,62.3,66,,,,,M,Sub-Juniors,SBD,Single-ply
 18,Rohit Chandrawanshi,2001-07-11,CHAT,67.1,74,70,55,120,245,M,Sub-Juniors,SBD,Single-ply
 19,Shajith Hameed,2001-12-09,A&D,69.2,74,80,40,120,240,M,Sub-Juniors,SBD,Single-ply
 DQ,Nirmal Singh,2001-11-19,M P,67.9,74,,,,,M,Sub-Juniors,SBD,Single-ply
-1,Vishal,2000-03-07,DEL,81.3,83,210,180,215,605,M,Sub-Juniors,SBD,Single-ply
+1,Vishal #1,2000-03-07,DEL,81.3,83,210,180,215,605,M,Sub-Juniors,SBD,Single-ply
 2,S. Naveen,2001-07-26,T N,81,83,240,125,225,590,M,Sub-Juniors,SBD,Single-ply
 3,Rahul Joshi,2000-04-20,RAJ,78.8,83,220,132.5,225,577.5,M,Sub-Juniors,SBD,Single-ply
 4,Jigender Ram,2000-05-05,JHK,82,83,220,145,200,565,M,Sub-Juniors,SBD,Single-ply
