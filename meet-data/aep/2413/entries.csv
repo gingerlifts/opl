@@ -1,0 +1,4 @@
+Place,Name,WeightClassKg,BirthYear,Team,BodyweightKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Best3DeadliftKg,TotalKg,Event,Equipment,BirthDate,Division,Sex
+1,Alvaro Baquedano Briones,74,2004,LPMAD,73.72,255.0,-265.0,-270.5,255.0,125.0,131.0,-136.5,131.0,185.0,197.5,205.0,205.0,591.0,SBD,Raw,,Open,M
+1,Francisco Jose Cano Fernandez,105,1975,MCEUTI,103.96,225.0,-240.0,240.0,240.0,185.0,-202.5,202.5,202.5,225.0,240.0,-257.5,240.0,682.5,SBD,Raw,,Open,M
+1,Carlos Maregil Justiniano,120,1995,AFA,119.06,250.0,275.0,301.0,301.0,200.5,207.5,-220.5,207.5,220.0,-240.0,240.0,240.0,748.5,SBD,Raw,,Open,M
