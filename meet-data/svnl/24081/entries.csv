@@ -1,6 +1,6 @@
 Place,Sex,WeightClassKg,BodyweightKg,Name,Team,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,TotalKg,Division,Equipment,BirthYear,BirthDate,Event
 1,F,84,82.31,Johanna Hämäläinen-Korhonen,JuPu,60,65,-70,65.0,65,Open,Raw,1987,,B
-1,F,84+,88.57,Venla Riikonen,IdVo,67.5,75,80,80.0,75,Open,Raw,1998,,B
+1,F,84+,88.57,Venla Riikonen,IdVo,67.5,75,-80,75.0,75,Open,Raw,1998,,B
 2,F,84+,93.78,Heini Gröhn,IdVo,45,55,-57.5,55.0,55,Open,Raw,1985,,B
 2,F,84+,103.61,Anne Kekäläinen,JuPu,105,-110,-110,105.0,105,Over 40,Raw,1980,,B
 DQ,M,66,64.72,Markku Säisä,KP,-95,-105,-105,,,Over 50,Raw,1974,,B
