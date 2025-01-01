@@ -30,7 +30,7 @@ Place,Name,BirthYear,Team,BodyweightKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,E
 DQ,Gergő Roland Szarka,2009,Olaszliszk,54.26,-62.5,-62.5,-65.0,,B,,59,Raw,M,,Juniors
 1,Kristóf Krafcsik,2009,Mechwart,62.7,60.0,80.0,-90.0,80.0,B,80.0,66,Raw,M,,Juniors
 2,Milán Müller,2009,HermannOtt,63.2,70.0,75.0,80.0,80.0,B,80.0,66,Raw,M,,Juniors
-3,Dávid Ádám,2009,Homoktövis,60.0,70.0,72.5,77.5,77.5,B,77.5,66,Raw,M,,Juniors
+3,Dávid Ádám #2,2009,Homoktövis,60.0,70.0,72.5,77.5,77.5,B,77.5,66,Raw,M,,Juniors
 4,Milán Vass,2009,KesztAsb,64.4,60.0,65.0,70.0,70.0,B,70.0,66,Raw,M,,Juniors
 5,Olivér Böröczki,2009,Jendrassik,62.5,62.5,65.0,67.5,67.5,B,67.5,66,Raw,M,,Juniors
 6,László Bálint Szitár,2009,IstvánKir,64.5,65.0,67.5,-70.0,67.5,B,67.5,66,Raw,M,,Juniors
@@ -121,7 +121,7 @@ DQ,Máté Gyenes,2007,FöldesGimn,52.7,-65.0,-65.0,-65.0,,B,,53,Raw,M,,Juniors
 11,Martin Mayer,2007,SztIstvBp,64.5,80.0,-85.0,-85.0,80.0,B,80.0,66,Raw,M,,Juniors
 10,Zétény Fodor,2007,SzsztmBatt,64.5,75.0,80.0,-82.5,80.0,B,80.0,66,Raw,M,,Juniors
 12,Róbert Gergő Barta,2008,NeumannTec,61.9,75.0,77.5,-87.5,77.5,B,77.5,66,Raw,M,,Juniors
-13,Dániel Szabó,2007,PéterAndr,64.2,-77.5,77.5,-85.0,77.5,B,77.5,66,Raw,M,,Juniors
+13,Dániel Szabó #1,2007,PéterAndr,64.2,-77.5,77.5,-85.0,77.5,B,77.5,66,Raw,M,,Juniors
 14,Kristóf Kovács-Bíró,2008,IstvánKir,65.6,75.0,77.5,-80.0,77.5,B,77.5,66,Raw,M,,Juniors
 15,Zétény Somodi,2008,KecsKatona,65.7,72.5,77.5,-80.0,77.5,B,77.5,66,Raw,M,,Juniors
 16,Szabolcs Szedleczki,2008,CsihaGyőző,62.2,70.0,-72.5,75.0,75.0,B,75.0,66,Raw,M,,Juniors
@@ -229,7 +229,7 @@ DQ,Kristóf Attila Alföldi,2007,CisztSztIs,90.7,-95.0,-95.0,-95.0,,B,,93,Raw,M,
 6,Patrik Máté Szalai,2007,GépipInfo,113.02,-90.0,-90.0,92.5,92.5,B,92.5,120,Raw,M,,Juniors
 7,Bálint Virga,2008,BesseKisv,108.68,85.0,-87.5,-95.0,85.0,B,85.0,120,Raw,M,,Juniors
 8,Márk János Mihályi,2007,BarossSzol,108.54,-77.5,77.5,82.5,82.5,B,82.5,120,Raw,M,,Juniors
-1,Gábor Kiss,2007,VásárhPTec,146.5,100.0,107.5,115.0,115.0,B,115.0,120+,Raw,M,,Juniors
+1,Gábor Kiss #5,2007,VásárhPTec,146.5,100.0,107.5,115.0,115.0,B,115.0,120+,Raw,M,,Juniors
 2,Ármin István Szilágyi,2008,PetőTechn,128.5,90.0,95.0,-100.0,95.0,B,95.0,120+,Raw,M,,Juniors
 3,Erik Gábor Kőszegi,2007,BarossSzol,128.35,87.5,90.0,-92.5,90.0,B,90.0,120+,Raw,M,,Juniors
 4,Bence Magyar,2007,BerKözTech,130.75,80.0,85.0,-90.0,85.0,B,85.0,120+,Raw,M,,Juniors
