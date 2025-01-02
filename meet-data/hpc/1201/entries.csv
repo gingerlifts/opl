@@ -11,7 +11,7 @@ Place,Name,Division,BirthYear,Country,BodyweightKg,Bench1Kg,Bench2Kg,Bench3Kg,Be
 1,Ottó Antal,MM2,1959,Hungary,58.8,67.5,72.5,75,75,,60,M,Raw,B,75
 1,Gabriel Kovacs,MT2,1995,Slovakia,67.4,130,-140,140,140,,67.5,M,Raw,B,140
 2,Martin Hajdu,MT2,1994,Hungary,65.8,-120,120,-125,120,,67.5,M,Raw,B,120
-3,Krisztian Rozsa,MT2,1996,Hungary,61.4,100,105,110,110,,67.5,M,Raw,B,110
+3,Krisztián Rózsa,MT2,1996,Hungary,61.4,100,105,110,110,,67.5,M,Raw,B,110
 4,Dániel Mészner,MT2,1996,Hungary,66.3,85,-90,-90,85,,67.5,M,Raw,B,85
 5,Adam Marton,MT2,1995,Hungary,64.8,75,80,-85,80,,67.5,M,Raw,B,80
 6,Mihaly Szabo,MT2,1996,Hungary,64.5,50,60,-75,60,,67.5,M,Raw,B,60
@@ -27,7 +27,7 @@ Place,Name,Division,BirthYear,Country,BodyweightKg,Bench1Kg,Bench2Kg,Bench3Kg,Be
 1,Dávid Rácz',MT2,1996,Hungary,74,-130,-130,130,130,,75,M,Raw,B,130
 2,Alex Penzes,MT2,1995,Hungary,72.5,80,-85,-85,80,,75,M,Raw,B,80
 3,Jan Orosz Jr,MT2,1995,Hungary,73.7,-70,75,-80,75,,75,M,Raw,B,75
-4,Tamas Cseh,MT2,1996,Hungary,68.3,60,65,72.5,72.5,,75,M,Raw,B,72.5
+4,Tamás Cseh,MT2,1996,Hungary,68.3,60,65,72.5,72.5,,75,M,Raw,B,72.5
 1,Gergely Cseh,MT3,1994,Hungary,72.9,120,125,-130,125,,75,M,Raw,B,125
 2,Máté Kiss #2,MT3,,Hungary,71.9,115,122.5,-127.5,122.5,,75,M,Raw,B,122.5
 3,Balázs Bartha,MT3,1993,Hungary,72.6,-105,105,112.5,112.5,,75,M,Raw,B,112.5
@@ -39,7 +39,7 @@ Place,Name,Division,BirthYear,Country,BodyweightKg,Bench1Kg,Bench2Kg,Bench3Kg,Be
 4,Laszlo Szabo,MJ,1991,Hungary,73.6,122.5,127.5,-135,127.5,,75,M,Raw,B,127.5
 5,Alex Pal,MJ,1990,Hungary,71.4,100,110,-120,110,,75,M,Raw,B,110
 1,Krisztián Kaiser,MO,1977,Hungary,70.3,125,-130,130,130,,75,M,Raw,B,130
-2,Laszlo Varga,MO,1980,Hungary,72.8,120,130,-137.5,130,,75,M,Raw,B,130
+2,László Varga,MO,1980,Hungary,72.8,120,130,-137.5,130,,75,M,Raw,B,130
 3,Zsolt Horváth,MO,1975,Hungary,72.4,115,120,125,125,,75,M,Raw,B,125
 5,Viktor Kiss,MO,1978,Hungary,72.2,110,115,120,120,,75,M,Raw,B,120
 1,Lazslo Kotormann,MM1,1970,Hungary,71.9,125,130,135,135,,75,M,Raw,B,135
@@ -61,7 +61,7 @@ DQ,Kornel Dobos,MJ,1989,Hungary,75.2,-145,-145,-145,,,82.5,M,Raw,B,
 5,Attila Asboth,MO,1978,Hungary,79.7,130,137.5,145,145,,82.5,M,Raw,B,145
 6,Janos Vitez,MO,1988,Hungary,79.4,135,-140,142.5,142.5,,82.5,M,Raw,B,142.5
 7,Sándor Szűcs,MO,1988,Hungary,76.1,130,135,-140,135,,82.5,M,Raw,B,135
-8,Jozsef Szabo,MO,1992,Hungary,78.4,75,-80,85,85,,82.5,M,Raw,B,85
+8,József Szabó,MO,1992,Hungary,78.4,75,-80,85,85,,82.5,M,Raw,B,85
 DQ,Norbert Csalami,MO,1987,Hungary,81,-147.5,-147.5,-147.5,,,82.5,M,Raw,B,
 DQ,Menyhért Horák,MO,1974,Hungary,76.9,-135,-140,-140,,,82.5,M,Raw,B,
 1,Nguyen Tam,MM1,1970,Hungary,81.8,140,150,-160,150,,82.5,M,Raw,B,150
@@ -193,7 +193,7 @@ DQ,Mihaly Kormany,MO,1979,Hungary,149.9,-180,-180,-180,,,140+,M,Raw,B,
 1,Rita Nagy,FO,1974,Hungary,67.5,100,107.5,112.5,112.5,,67.5,F,Raw,B,112.5
 2,Krisztina Lója,FO,1979,Hungary,61.4,60,65,-67.5,65,,67.5,F,Raw,B,65
 1,Zsuszana Németh,FM2,1955,Hungary,67,65,70,-72.5,70,,67.5,F,Raw,B,70
-1,Alexandra Palko,FJ,1990,Hungary,71.9,55,-62.5,65,65,,75,F,Raw,B,65
+1,Alexandra Palkó,FJ,1990,Hungary,71.9,55,-62.5,65,65,,75,F,Raw,B,65
 2,Edina Magyar,FJ,1990,Hungary,70.5,-60,60,-62.5,60,,75,F,Raw,B,60
 1,Aniko Vaszil,FO,1985,Hungary,70.9,65,70,-77.5,70,,75,F,Raw,B,70
 2,Jutka Sárközi,FO,1975,Hungary,70.4,65,67.5,-70,67.5,,75,F,Raw,B,67.5
