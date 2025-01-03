@@ -9,7 +9,7 @@ Place,Name,BirthYear,Team,BodyweightKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,E
 8,Milán Kiss,2010,GönczyPál,51.98,45.0,50.0,-52.5,50.0,B,50.0,53,Raw,M,,Juniors
 9,Péter Dávid Pallai,2009,NémethLGim,51.98,47.5,50.0,-55.0,50.0,B,50.0,53,Raw,M,,Juniors
 10,József Simon,2009,SzabóPVész,52.14,45.0,50.0,-55.0,50.0,B,50.0,53,Raw,M,,Juniors
-11,Dávid Balog,2009,KerecsMagy,45.2,-45.0,-45.0,45.0,45.0,B,45.0,53,Raw,M,,Juniors
+11,David Balog,2009,KerecsMagy,45.2,-45.0,-45.0,45.0,45.0,B,45.0,53,Raw,M,,Juniors
 12,Máté Szilágyi,2010,IstvánKir,49.7,32.5,35.0,37.5,37.5,B,37.5,53,Raw,M,,Juniors
 13,Hunor Mátyás,2010,GyulaiImpl,42.84,30.0,35.0,-40.0,35.0,B,35.0,53,Raw,M,,Juniors
 14,Ákos Döge,2010,GyulaiImpl,40.22,30.0,32.5,-35.0,32.5,B,32.5,53,Raw,M,,Juniors
@@ -287,7 +287,7 @@ DQ,Barna Bodai,2007,EötvösGimn,129.4,-110.0,-110.0,-110.0,,B,,120+,Raw,M,,Juni
 29,Samson Uwem Afangide,2006,Nagyboldog,70.6,80.0,82.5,-87.5,82.5,B,82.5,74,Raw,M,,Juniors
 30,Benedek Horváth,2005,ZrínyiZalE,68.5,70.0,75.0,80.0,80.0,B,80.0,74,Raw,M,,Juniors
 31,Bence Kerkai,2004,ZegKölcsey,72.6,80.0,-85.0,-85.0,80.0,B,80.0,74,Raw,M,,Juniors
-32,Dávid Kovács,2005,SportKrea,70.7,-75.0,75.0,-85.0,75.0,B,75.0,74,Raw,M,,Juniors
+32,David Kovacs,2005,SportKrea,70.7,-75.0,75.0,-85.0,75.0,B,75.0,74,Raw,M,,Juniors
 33,László Dániel Varga,2006,SztIstvBp,71.6,-70.0,-70.0,75.0,75.0,B,75.0,74,Raw,M,,Juniors
 34,Bence Fricz,2004,BMEáltalGi,71.3,-70.0,72.5,-80.0,72.5,B,72.5,74,Raw,M,,Juniors
 35,Roland Gál,2006,KossuthEva,67.6,60.0,70.0,-75.0,70.0,B,70.0,74,Raw,M,,Juniors
@@ -446,7 +446,7 @@ DQ,Fruzsina Dósa,2009,TújvSzéch,47.58,-25.0,-25.0,-25.0,,B,,52,Raw,F,,Juniors
 5,Tímea Tóth,2010,MakovCseng,66.2,32.5,35.0,37.5,37.5,B,37.5,69,Raw,F,,Juniors
 6,Rebeka Larissza Vadászi,2009,CsobajiÁI,63.55,27.5,30.0,32.5,32.5,B,32.5,69,Raw,F,,Juniors
 7,Panna Petruzsán,2009,GyulaiImpl,68.25,25.0,-27.5,-27.5,25.0,B,25.0,69,Raw,F,,Juniors
-1,Vanda Savanyu,2009,NyirádiErz,73.05,57.5,62.5,65.0,65.0,B,65.0,76,Raw,F,,Juniors
+1,Vanda Savanyú,2009,NyirádiErz,73.05,57.5,62.5,65.0,65.0,B,65.0,76,Raw,F,,Juniors
 2,Anna Petra Piák,2009,EncsZrínyi,71.8,40.0,42.5,-45.0,42.5,B,42.5,76,Raw,F,,Juniors
 3,Adél Korányi-Gebura,2009,EötvJKat,73.35,42.5,-45.0,-45.0,42.5,B,42.5,76,Raw,F,,Juniors
 4,Gizella Vadászi,2009,CsobajiÁI,69.95,32.5,35.0,37.5,37.5,B,37.5,76,Raw,F,,Juniors
