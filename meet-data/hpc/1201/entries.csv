@@ -16,7 +16,7 @@ Place,Name,Division,BirthYear,Country,BodyweightKg,Bench1Kg,Bench2Kg,Bench3Kg,Be
 5,Ádám Marton,MT2,1995,Hungary,64.8,75,80,-85,80,,67.5,M,Raw,B,80
 6,Mihaly Szabo,MT2,1996,Hungary,64.5,50,60,-75,60,,67.5,M,Raw,B,60
 7,Patrik Kovats,MT2,1996,Hungary,63.8,55,-60,-60,55,,67.5,M,Raw,B,55
-1,Krisztian Olah,MJ,1989,Hungary,61,90,100,107.5,107.5,,67.5,M,Raw,B,107.5
+1,Krisztián Oláh,MJ,1989,Hungary,61,90,100,107.5,107.5,,67.5,M,Raw,B,107.5
 2,Istvan Pados,MJ,1991,Hungary,66,80,85,87.5,87.5,,67.5,M,Raw,B,87.5
 3,Attila Bolcskei,MJ,1990,Hungary,66.8,67.5,72.5,77.5,77.5,,67.5,M,Raw,B,77.5
 1,Ferenc Lakner,MO,1983,Hungary,66.9,-125,130,-135,130,,67.5,M,Raw,B,130
@@ -45,7 +45,7 @@ Place,Name,Division,BirthYear,Country,BodyweightKg,Bench1Kg,Bench2Kg,Bench3Kg,Be
 1,Lazslo Kotormann,MM1,1970,Hungary,71.9,125,130,135,135,,75,M,Raw,B,135
 1,Laszlo Rubos,MM3,1948,Hungary,72.4,90,100,-110,100,,75,M,Raw,B,100
 1,József Baranyai,MM4,1940,Hungary,74.1,92.5,-95,,92.5,,75,M,Raw,B,92.5
-DQ,Daniel Golley,MT1,1998,Hungary,77.7,-70,-70,-70,,,82.5,M,Raw,B,
+DQ,Dániel Gölley,MT1,1998,Hungary,77.7,-70,-70,-70,,,82.5,M,Raw,B,
 1,Viktor Gergő Vakarcs,MT2,1995,Hungary,81.2,140,145,151,151,152.5,82.5,M,Raw,B,151
 2,Norbert Berta,MT2,1996,Hungary,80.3,115,-125,125,125,,82.5,M,Raw,B,125
 1,Tibor Pupos,MT3,1993,Hungary,81.1,140,150,-160,150,,82.5,M,Raw,B,150
@@ -116,7 +116,7 @@ DQ,David Galambos,MJ,1989,Hungary,85.7,-150,-150,-150,,,90,M,Raw,B,
 10,Péter Vajda,MO,1988,Hungary,91,-145,150,155,155,,100,M,Raw,B,155
 11,Iván Kozári,MO,1976,Hungary,98.1,-152.5,152.5,-155,152.5,,100,M,Raw,B,152.5
 12,Szabolcs Lukacsi,MO,1976,Hungary,93.2,140,150,-160,150,,100,M,Raw,B,150
-13,Peter Nemeth,MO,1981,Hungary,97.9,150,-160,-172.5,150,,100,M,Raw,B,150
+13,Péter Németh,MO,1981,Hungary,97.9,150,-160,-172.5,150,,100,M,Raw,B,150
 14,Ákos Galyas-Lakatos,MO,1982,Hungary,98,140,147.5,-155,147.5,,100,M,Raw,B,147.5
 15,Zoltán Győri,MO,1975,Hungary,93.6,120,130,142.5,142.5,,100,M,Raw,B,142.5
 16,Daniel Horvath #4,MO,1983,Hungary,99,-120,125,130,130,,100,M,Raw,B,130
@@ -163,14 +163,14 @@ DQ,Gábor Rauschenberger,MO,1976,Hungary,117.5,-215,,,,,125,M,Raw,B,
 1,Géza Tóth,MM1,1972,Hungary,113.7,195,205,-210,205,,125,M,Raw,B,205
 2,Erik Susztay,MM1,1972,Hungary,123.3,205,-210,-210,205,,125,M,Raw,B,205
 3,Tamás Szabó,MM1,1971,Hungary,115.7,180,-190,-190,180,,125,M,Raw,B,180
-1,Istvan Bogardi,MM3,1947,Hungary,114,135,142.5,150,150,,125,M,Raw,B,150
+1,István Bogárdi,MM3,1947,Hungary,114,135,142.5,150,150,,125,M,Raw,B,150
 1,László Mészáros,MO,1968,Hungary,130.3,280,290,,290,,140,M,Raw,B,290
 2,Zsolt Viktór Szabó,MO,1976,Hungary,134.6,190,200,-205,200,,140,M,Raw,B,200
 1,Sándor Béres,MM1,1967,Hungary,131,245,250,255,255,-260,140,M,Raw,B,255
 2,Ján Orosz,MM1,1964,Hungary,127.6,220,230,-240,230,,140,M,Raw,B,230
 DQ,Csongor Kocsis,MM1,1964,Hungary,132.2,,,,,,140,M,Raw,B,
 1,Jozef Péter,MM3,1950,Hungary,132.2,170,-180,-180,170,,140,M,Raw,B,170
-1,Laszlo Szelei,MT1,1997,Hungary,132.9,70,75,80,80,,140,M,Raw,B,80
+1,László Szelei,MT1,1997,Hungary,132.9,70,75,80,80,,140,M,Raw,B,80
 DQ,Mihaly Kormany,MO,1979,Hungary,149.9,-180,-180,-180,,,140+,M,Raw,B,
 1,István Bodnár,MM1,1965,Hungary,161.5,200,210,220,220,,140+,M,Raw,B,220
 1,Katalin Mezei,FO,1979,Hungary,45.8,50,52.5,-55,52.5,,48,F,Raw,B,52.5
@@ -195,7 +195,7 @@ DQ,Mihaly Kormany,MO,1979,Hungary,149.9,-180,-180,-180,,,140+,M,Raw,B,
 1,Zsuszana Németh,FM2,1955,Hungary,67,65,70,-72.5,70,,67.5,F,Raw,B,70
 1,Alexandra Palkó,FJ,1990,Hungary,71.9,55,-62.5,65,65,,75,F,Raw,B,65
 2,Edina Magyar,FJ,1990,Hungary,70.5,-60,60,-62.5,60,,75,F,Raw,B,60
-1,Aniko Vaszil,FO,1985,Hungary,70.9,65,70,-77.5,70,,75,F,Raw,B,70
+1,Anikó Vaszil,FO,1985,Hungary,70.9,65,70,-77.5,70,,75,F,Raw,B,70
 2,Jutka Sárközi,FO,1975,Hungary,70.4,65,67.5,-70,67.5,,75,F,Raw,B,67.5
 1,Piroska Horvathné Balogh,FM1,1971,Hungary,69.4,112.5,120,127.5,127.5,,75,F,Raw,B,127.5
 1,Tünde Olajos,FJ,1989,Hungary,79.6,75,80,-82.5,80,,82.5,F,Raw,B,80
