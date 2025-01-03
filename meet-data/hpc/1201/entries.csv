@@ -36,7 +36,7 @@ Place,Name,Division,BirthYear,Country,BodyweightKg,Bench1Kg,Bench2Kg,Bench3Kg,Be
 1,Károly Szabó,MJ,1991,Hungary,74.9,160,165,173,173,,75,M,Raw,B,173
 2,David Csizmadia,MJ,1991,Hungary,73.1,150,160,162.5,162.5,,75,M,Raw,B,162.5
 3,Norbert Kalocsai,MJ,1991,Hungary,73.6,120,135,-145,135,,75,M,Raw,B,135
-4,Laszlo Szabo,MJ,1991,Hungary,73.6,122.5,127.5,-135,127.5,,75,M,Raw,B,127.5
+4,László Szabó,MJ,1991,Hungary,73.6,122.5,127.5,-135,127.5,,75,M,Raw,B,127.5
 5,Alex Pal,MJ,1990,Hungary,71.4,100,110,-120,110,,75,M,Raw,B,110
 1,Krisztián Kaiser,MO,1977,Hungary,70.3,125,-130,130,130,,75,M,Raw,B,130
 2,László Varga,MO,1980,Hungary,72.8,120,130,-137.5,130,,75,M,Raw,B,130
@@ -131,7 +131,7 @@ DQ,Zsolt Kovács,MO,1976,Hungary,90.9,-160,-170,-170,,,100,M,Raw,B,
 3,Gábor Cseh,MM1,1967,Hungary,98.6,115,-120,-122.5,115,,100,M,Raw,B,115
 1,János Hagymási,MM4,1941,Hungary,92.2,60,-65,-65,60,,100,M,Raw,B,60
 1,Balázs Fehér,MT2,1995,Hungary,102.9,-155,165,170,170,,110,M,Raw,B,170
-2,Istvan Anyos,MT2,1995,Hungary,104.7,150,160,-170,160,,110,M,Raw,B,160
+2,István Ányos,MT2,1995,Hungary,104.7,150,160,-170,160,,110,M,Raw,B,160
 3,Bence Veres,MT2,1995,Hungary,108.7,80,85,-90,85,,110,M,Raw,B,85
 1,Janos Vismeg,MT3,1994,Hungary,102.7,155,162.5,-170,162.5,,110,M,Raw,B,162.5
 1,Milan Hegedus,MJ,1990,Hungary,109.4,170,-175,175,175,,110,M,Raw,B,175
