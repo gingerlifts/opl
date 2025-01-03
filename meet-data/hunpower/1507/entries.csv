@@ -1,6 +1,6 @@
 Place,Name,BirthYear,Team,BodyweightKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,TotalKg,Event,WeightClassKg,Division,Equipment,Sex,BirthDate
 1,Nátán Balog,2000,Marvel,56.9,80.0,90.0,97.5,97.5,97.5,B,59,Sub-Juniors,Single-ply,M,
-2,Benjamin Áder,1998,Delta TK,57.0,80.0,85.0,92.5,92.5,92.5,B,59,Sub-Juniors,Single-ply,M,
+2,Benjámin Áder,1998,Delta TK,57.0,80.0,85.0,92.5,92.5,92.5,B,59,Sub-Juniors,Single-ply,M,
 3,Róbert Szincsák,1999,Bihari SE,57.4,75.0,90.0,-95.0,90.0,90.0,B,59,Sub-Juniors,Single-ply,M,
 1,István Pataki,1998,Mérk SE,62.2,110.0,120.0,-125.0,120.0,120.0,B,66,Sub-Juniors,Single-ply,M,
 2,Zoltán Tóth,1999,Bihari SE,65.3,70.0,90.0,100.0,100.0,100.0,B,66,Sub-Juniors,Single-ply,M,
@@ -17,7 +17,7 @@ Place,Name,BirthYear,Team,BodyweightKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,T
 1,Lili Szabó,2000,Marvel,68.3,55.0,62.5,-67.5,62.5,62.5,B,72,Sub-Juniors,Single-ply,F,
 1,Lilla Erdei,1997,Csárda Gym,94.3,40.0,47.5,50.0,50.0,50.0,B,84+,Sub-Juniors,Single-ply,F,
 1,Nátán Balog,2000,Marvel,56.9,80.0,90.0,97.5,97.5,97.5,B,59,Juniors,Single-ply,M,
-2,Benjamin Áder,1998,Delta TK,57.0,80.0,85.0,92.5,92.5,92.5,B,59,Juniors,Single-ply,M,
+2,Benjámin Áder,1998,Delta TK,57.0,80.0,85.0,92.5,92.5,92.5,B,59,Juniors,Single-ply,M,
 3,Róbert Szincsák,1999,Bihari SE,57.4,75.0,90.0,-95.0,90.0,90.0,B,59,Juniors,Single-ply,M,
 4,Richárd Eckert,1992,SugóPower,57.6,90.0,-110.0,-110.0,90.0,90.0,B,59,Juniors,Single-ply,M,
 1,Balázs Menyhárt,1994,Delta TK,64.5,135.0,142.5,150.0,150.0,150.0,B,66,Juniors,Single-ply,M,
