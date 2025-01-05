@@ -261,10 +261,6 @@ pub enum Federation {
     #[strum(to_string = "CNFA", serialize = "cnfa")]
     CNFA,
 
-    /// Colombian Powerlifting Federation, IPF.
-    #[strum(to_string = "ColPF", serialize = "colpf")]
-    ColPF,
-
     /// Commonwealth Powerlifting Federation, IPF.
     #[strum(to_string = "CommonwealthPF", serialize = "commonwealthpf")]
     CommonwealthPF,
@@ -390,6 +386,10 @@ pub enum Federation {
     /// Fellowship of Christian Athletes, Defunct US based federation.
     #[strum(to_string = "FCA", serialize = "fca")]
     FCA,
+
+    /// Federación Colombiana de Levantamiento de Potencia, Colombian IPF Affiliate.
+    #[strum(to_string = "FCLP", serialize = "fclp")]
+    FCLP,
 
     /// Federacao De Culturismo Epowerlifting De Portugal, Portuguese IPF Affiliate.
     #[strum(to_string = "FCP", serialize = "fcp")]
@@ -2047,7 +2047,6 @@ impl Federation {
             Federation::CBPL => false,
             Federation::ChinaPA => false,
             Federation::CNFA => FULLY_TESTED,
-            Federation::ColPF => FULLY_TESTED,
             Federation::CommonwealthPF => FULLY_TESTED,
             Federation::CPA => false,
             Federation::CPC => false,
@@ -2076,6 +2075,7 @@ impl Federation {
             Federation::FAPL => FULLY_TESTED,
             Federation::FBPD => false,
             Federation::FCA => false,
+            Federation::FCLP => FULLY_TESTED,
             Federation::FCP => FULLY_TESTED,
             Federation::FCST => false,
             Federation::FDNLP => FULLY_TESTED,
@@ -2507,7 +2507,6 @@ impl Federation {
             Federation::CBPL => Some(Country::USA),
             Federation::ChinaPA => Some(Country::China),
             Federation::CNFA => Some(Country::France),
-            Federation::ColPF => Some(Country::Colombia),
             Federation::CommonwealthPF => None,
             Federation::CPA => Some(Country::Canada),
             Federation::CPC => Some(Country::Canada),
@@ -2535,6 +2534,7 @@ impl Federation {
             Federation::FAPL => Some(Country::Algeria),
             Federation::FBPD => Some(Country::Russia),
             Federation::FCA => Some(Country::USA),
+            Federation::FCLP => Some(Country::Colombia),
             Federation::FCP => Some(Country::Portugal),
             Federation::FCST => Some(Country::Czechia),
             Federation::FDNLP => Some(Country::Peru),
@@ -2993,7 +2993,6 @@ impl Federation {
             Federation::CBPL => None,
             Federation::ChinaPA => Some(Federation::GPA),
             Federation::CNFA => Some(Federation::IPF),
-            Federation::ColPF => Some(Federation::IPF),
             Federation::CommonwealthPF => Some(Federation::IPF),
             Federation::CPA => Some(Federation::WPA),
             Federation::CPC => Some(Federation::WPC),
@@ -3034,6 +3033,7 @@ impl Federation {
             Federation::FAPL => Some(Federation::IPF),
             Federation::FBPD => None,
             Federation::FCA => None,
+            Federation::FCLP => Some(Federation::IPF),
             Federation::FCP => Some(Federation::IPF),
             Federation::FCST => Some(Federation::GPC),
             Federation::FDNLP => Some(Federation::IPF),
@@ -3573,7 +3573,6 @@ impl Federation {
             Federation::CBPL => PointsSystem::Wilks,
             Federation::ChinaPA => PointsSystem::Wilks,
             Federation::CNFA => Federation::ipf_rules_on(date),
-            Federation::ColPF => Federation::ipf_rules_on(date),
             Federation::CommonwealthPF => Federation::ipf_rules_on(date),
             Federation::CPA => PointsSystem::Wilks,
             Federation::CPC => PointsSystem::Wilks,
@@ -3601,6 +3600,7 @@ impl Federation {
             Federation::FAPL => Federation::ipf_rules_on(date),
             Federation::FBPD => PointsSystem::Wilks,
             Federation::FCA => PointsSystem::Wilks,
+            Federation::FCLP => Federation::ipf_rules_on(date),
             Federation::FCP => Federation::ipf_rules_on(date),
             Federation::FCST => PointsSystem::Wilks,
             Federation::FDNLP => Federation::ipf_rules_on(date),
