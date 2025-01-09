@@ -10,7 +10,7 @@ DQ,Alicia Foo,F,,2002,22,Sleeves,Open,46.8,47,-95,95,100,100,-45,-45,-45,,100,10
 5,Glynis Tan,F,,2002,22,Sleeves,Open,50.35,52,90,95,-100,95,55,-60,60,60,115,125,132.5,132.5,287.5,SBD,Singapore Institute of Technology
 6,Sarah Law,F,,2007,17,Sleeves,Open,51.55,52,87.5,95,-100,95,-45,-50,50,50,-127.5,127.5,140.5,140.5,285.5,SBD,Nanyang Polytechnic
 7,Joelle Ng,F,,1999,25,Sleeves,Open,50.85,52,-80,80,85,85,40,-45,45,45,102.5,112.5,-117.5,112.5,242.5,SBD,Nanyang Technological University
-DQ,Lynn Ong,F,,2001,23,Sleeves,Open,52.1,57,80,100,-110,100,55,57.5,-60,57.5,110,-120,-120,110,267.5,SBD,Singapore Institute of Management
+G,Lynn Ong,F,,2001,23,Sleeves,Open,52.1,57,80,100,-110,100,55,57.5,-60,57.5,110,-120,-120,110,267.5,SBD,Singapore Institute of Management
 1,Lim Suyi,F,,2002,22,Sleeves,Open,56.85,57,117.5,-125,130.5,130.5,57.5,-62.5,-62.5,57.5,142.5,152.5,160,160,348,SBD,Nanyang Technological University
 2,Ming Xuan Chong,F,,2001,23,Sleeves,Open,56.1,57,120,125,-131,125,70,-75.5,-75.5,70,140,-147.5,-147.5,140,335,SBD,Singapore Institute of Management
 3,Glynnis Low,F,,2001,23,Sleeves,Open,56.45,57,102.5,110,115,115,70,72.5,-76,72.5,135,145,-155,145,332.5,SBD,Nanyang Technological University
@@ -18,7 +18,7 @@ DQ,Lynn Ong,F,,2001,23,Sleeves,Open,52.1,57,80,100,-110,100,55,57.5,-60,57.5,110
 5,Ashlyn Teo,F,,2005,19,Sleeves,Open,55.55,57,100,107.5,112.5,112.5,52.5,57.5,-60,57.5,110,122.5,135,135,305,SBD,Republic Polytechnic
 6,Wen Ni Koh,F,,2004,20,Sleeves,Open,56.25,57,102.5,110,115,115,55,-57.5,-57.5,55,117.5,125,-130,125,295,SBD,Singapore Institute of Technology
 7,Kim Crystal,F,,2000,24,Sleeves,Open,55.4,57,82.5,92.5,-100,92.5,40,45,-47.5,45,102.5,115,-120,115,252.5,SBD,Singapore University of Social Sciences
-8,Amanda Tan jia Yi,F,,2001,23,Sleeves,Open,54.8,57,85,87.5,95,95,50,55,-57.5,55,90,100,-102.5,100,250,SBD,Singapore Institute of Technology
+8,Amanda Tan Jia Yi,F,,2001,23,Sleeves,Open,54.8,57,85,87.5,95,95,50,55,-57.5,55,90,100,-102.5,100,250,SBD,Singapore Institute of Technology
 1,Day Yun Chan,F,,2000,24,Sleeves,Open,62,63,135,142.5,145,145,72.5,77.5,80,80,175,185,190,190,415,SBD,Singapore Institute of Management
 2,Hmone Nanthar Htut,F,,2004,20,Sleeves,Open,62.7,63,117.5,125,-132.5,125,65,70,-72.5,70,152.5,165,-178,165,360,SBD,National University of Singapore
 3,Yu Hui Chua,F,,2000,24,Sleeves,Open,61.35,63,95,102.5,-110,102.5,52.5,57.5,-60,57.5,130,145,152.5,152.5,312.5,SBD,Nanyang Technological University
@@ -33,8 +33,8 @@ DQ,Joyce Leen,F,,2003,21,Sleeves,Open,65.1,69,62.5,70,80,80,-32.5,-35,-35,,85,95
 2,Le Yao Zhu,F,,2001,23,Sleeves,Open,73.4,76,117.5,125,130,130,62.5,65,67.5,67.5,122.5,132.5,-142.5,132.5,330,SBD,National University of Singapore
 3,Clarice Wan,F,,2002,22,Sleeves,Open,71.25,76,97.5,107.5,-117.5,107.5,52.5,57.5,60,60,105,115,127.5,127.5,295,SBD,National University of Singapore
 1,Nikkisha Norhisham,F,,2003,21,Sleeves,Open,82.75,84,122.5,-130,135,135,62.5,65,67.5,67.5,150,160,-172.5,160,362.5,SBD,Singapore University of Social Sciences
-1,Mei Chen Lim,F,,2003,21,Sleeves,Open,92.05,84,-157.5,157.5,167.5,167.5,70,75,77.5,77.5,162.5,172.5,177.5,177.5,422.5,SBD,Singapore Institute of Technology
-2,Shamini Ramamurthy,F,,2000,24,Sleeves,Open,102.3,84,65,75,85,85,37.5,42.5,47.5,47.5,90,102.5,115,115,247.5,SBD,Singapore University of Social Sciences
+1,Mei Chen Lim,F,,2003,21,Sleeves,Open,92.05,84+,-157.5,157.5,167.5,167.5,70,75,77.5,77.5,162.5,172.5,177.5,177.5,422.5,SBD,Singapore Institute of Technology
+2,Shamini Ramamurthy,F,,2000,24,Sleeves,Open,102.3,84+,65,75,85,85,37.5,42.5,47.5,47.5,90,102.5,115,115,247.5,SBD,Singapore University of Social Sciences
 1,Lun Ting Chia,M,,2000,24,Sleeves,Open,58.95,59,170,180,185.5,185.5,100,105,-113,105,170,185,190.5,190.5,481,SBD,Singapore Institute of Technology
 DQ,Lim Bryan,M,,2000,24,Sleeves,Open,58.7,59,155,162.5,-170,162.5,-95,-95,-95,,150,170,185,185,,SBD,Singapore Institute of Management
 1,Nathan Ho,M,,2000,24,Sleeves,Open,65.95,66,215,230,237.5,237.5,120,-125,-125,120,240,265,-275,265,622.5,SBD,Singapore Institute of Technology
@@ -58,7 +58,7 @@ DQ,Lim Bryan,M,,2000,24,Sleeves,Open,58.7,59,155,162.5,-170,162.5,-95,-95,-95,,1
 7,Augustine Teo,M,,2004,20,Sleeves,Open,72.75,74,180,190,-200,190,107.5,110,115,115,245,262.5,270,270,575,SBD,Nanyang Polytechnic
 8,Deon Chua,M,,2000,24,Sleeves,Open,72.15,74,180,187.5,-192.5,187.5,130,137.5,142.5,142.5,200,-212.5,-212.5,200,530,SBD,Singapore University of Social Sciences
 9,Wayne Kwok,M,,2000,24,Sleeves,Open,73.15,74,190,200,205,205,102.5,-107.5,107.5,107.5,210,-225,-235,210,522.5,SBD,Singapore Institute of Technology
-10,Yaoyang wang,M,,2004,20,Sleeves,Open,72.75,74,170,177.5,185,185,112.5,117.5,-125,117.5,192.5,202.5,210,210,512.5,SBD,Singpore Polytechnic
+10,Yaoyang Wang,M,,2004,20,Sleeves,Open,72.75,74,170,177.5,185,185,112.5,117.5,-125,117.5,192.5,202.5,210,210,512.5,SBD,Singpore Polytechnic
 11,Jovier Chong,M,,2002,22,Sleeves,Open,73.7,74,-175,175,185,185,102.5,107.5,115,115,190,205,212.5,212.5,512.5,SBD,National University of Singapore
 12,Keiji Chew,M,,2001,23,Sleeves,Open,73,74,175,190,-200,190,105,115,-120,115,175,192.5,205,205,510,SBD,Singapore University of Social Sciences
 13,Ethan Jin,M,,2007,17,Sleeves,Open,71.6,74,-160,160,175,175,105,-112.5,112.5,112.5,160,180,202.5,202.5,490,SBD,Singapore Polytechnic
@@ -67,7 +67,7 @@ DQ,Lim Bryan,M,,2000,24,Sleeves,Open,58.7,59,155,162.5,-170,162.5,-95,-95,-95,,1
 16,Caron Ng,M,,2005,19,Sleeves,Open,72.85,74,167.5,177.5,,177.5,80,85,90,90,180,192.5,205,205,472.5,SBD,Temasek Polytechnic
 17,Hamkah Hamzah,M,,2003,21,Sleeves,Open,72.65,74,140,-150,-160,140,115,-122.5,125,125,190,197.5,205,205,470,SBD,Republic Polytechnic
 18,Kieran Chan,M,,2003,21,Sleeves,Open,73.5,74,160,167.5,175,175,100,105,107.5,107.5,160,177.5,-187.5,177.5,460,SBD,National University of Singapore
-19,Heng Shi Quan (Jayden),M,,2000,24,Sleeves,Open,71.25,74,145,150,152.5,152.5,100,-110,-110,100,175,192.5,-205,192.5,445,SBD,Singapore Management University
+19,Heng Shi Quan Jayden,M,,2000,24,Sleeves,Open,71.25,74,145,150,152.5,152.5,100,-110,-110,100,175,192.5,-205,192.5,445,SBD,Singapore Management University
 20,Aidil Zafran Bin Mohamed Saufee,M,,2006,18,Sleeves,Open,71.8,74,130,142.5,-150,142.5,95,-102.5,102.5,102.5,175,185,190,190,435,SBD,Singpore Polytechnic
 21,Sean Wong,M,,2000,24,Sleeves,Open,70.7,74,130,142.5,150,150,90,95,100,100,147.5,-157.5,-157.5,147.5,397.5,SBD,Singapore Institute of Management
 22,Fabian Fok,M,,1999,25,Sleeves,Open,69.55,74,100,112.5,117.5,117.5,75,82.5,87.5,87.5,130,142.5,152.5,152.5,357.5,SBD,Nanyang Technological University
@@ -88,7 +88,7 @@ DQ,Lim Bryan,M,,2000,24,Sleeves,Open,58.7,59,155,162.5,-170,162.5,-95,-95,-95,,1
 15,Josiah Lim,M,,2005,19,Sleeves,Open,81.05,83,155,162.5,172.5,172.5,92.5,100,105,105,185,192.5,200,200,477.5,SBD,Singapore Polytechnic
 16,Henry Lian,M,,1998,26,Sleeves,Open,81.5,83,130,140,-155,140,-100,100,112.5,112.5,180,192.5,210,210,462.5,SBD,Singapore University of Technology and Design
 17,Shonim Shaheen,M,,2004,19,Sleeves,Open,76.35,83,-120,120,135,135,80,85,90,90,145,155,160,160,385,SBD,Singapore University of Technology and Design
-DQ,Jomari Esquivel,M,,2024,0,Sleeves,Open,84.3,93,200,207.5,210,210,130,135,140,140,230,250,270,270,620,SBD,PSB Academy
+G,Jomari Esquivel,M,,2024,0,Sleeves,Open,84.3,93,200,207.5,210,210,130,135,140,140,230,250,270,270,620,SBD,PSB Academy
 1,Woei Jin Seah,M,,2000,24,Sleeves,Open,92.5,93,245,255,261,261,185,191,194,194,280,-295,300.5,300.5,755.5,SBD,Nanyang Technological University
 2,Jing Yi Low,M,,2004,20,Sleeves,Open,91.9,93,215,227.5,235,235,117.5,125,127.5,127.5,270,290,-311.5,290,652.5,SBD,Nanyang Polytechnic
 3,Jing Long,M,,2000,24,Sleeves,Open,87.05,93,200,215,225,225,140,145,150,150,255,270,275,275,650,SBD,National University of Singapore
@@ -112,4 +112,4 @@ DQ,Jomari Esquivel,M,,2024,0,Sleeves,Open,84.3,93,200,207.5,210,210,130,135,140,
 7,Jaron Tay,M,,1993,31,Sleeves,Open,93.3,105,190,205,220,220,110,120,132.5,132.5,185,205,215,215,567.5,SBD,Singapore University of Social Sciences
 8,Iskandar Ramthan,M,,1999,25,Sleeves,Open,101.25,105,-180,-185,185,185,100,107.5,115,115,195,205,215,215,515,SBD,Nanyang Technological University
 9,Jin Xu Lim,M,,1998,26,Sleeves,Open,101.55,105,135,150,160,160,92.5,100,105,105,145,160,170,170,435,SBD,Singapore Management University
-1,Anthony lee,M,,1999,25,Sleeves,Open,118.55,120,225,235,-250,235,130,135,140,140,235,250,-265,250,625,SBD,Nanyang Technological University
+1,Anthony Lee #7,M,,1999,25,Sleeves,Open,118.55,120,225,235,-250,235,130,135,140,140,235,250,-265,250,625,SBD,Nanyang Technological University
