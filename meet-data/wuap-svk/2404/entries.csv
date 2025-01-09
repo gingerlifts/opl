@@ -23,7 +23,7 @@ Place,Name,Sex,BirthDate,Age,Equipment,Division,BodyweightKg,WeightClassKg,Squat
 8,Emilija Zailac,F,,32,Raw,Open,104.9,90+,,,,,65,72.5,-77.5,72.5,,,,,72.5,B
 9,Nikola Puchovská,F,,26,Raw,Open,69.4,75,,,,,47.5,50,-52.5,50,,,,,50,B
 10,Nadiia Holynská,F,,42,Raw,M 40-49,67.8,75,,,,,42.5,-45,45,45,,,,,45,B
-11,Monika Mondoková,F,,37,Raw,Open,85.1,90+,,,,,42.5,45,47.5,47.5,,,,,47.5,B
+11,Monika Mondoková,F,,37,Raw,Open,85.1,90,,,,,42.5,45,47.5,47.5,,,,,47.5,B
 1,Libor Bodjan,M,,19,Raw,T 18-19,60,60,,,,,105,110,112.5,112.5,,,,,112.5,B
 2,Ivan Čerešník,M,,19,Raw,T 18-19,80.7,82.5,,,,,140,145,150,150,,,,,150,B
 3,Michal Hucík,M,,19,Raw,T 18-19,87.2,90,,,,,140,150,155,155,,,,,155,B
@@ -37,7 +37,7 @@ Place,Name,Sex,BirthDate,Age,Equipment,Division,BodyweightKg,WeightClassKg,Squat
 11,Radoslav Riso,M,,16,Raw,T 16-17,81.9,82.5,,,,,120,125,130,130,,,,,130,B
 12,Martin Szombath,M,,19,Raw,T 18-19,93,100,,,,,130,-140,140,140,,,,,140,B
 13,Szabolcs Svajda,M,,17,Raw,T 16-17,64.2,67.5,,,,,100,-107.5,-107.5,100,,,,,100,B
-14,Stanislav Šebesta,M,,18,Raw,T 18-19,85.6,100,,,,,115,122.5,130,130,,,,,130,B
+14,Stanislav Šebesta,M,,18,Raw,T 18-19,85.6,90,,,,,115,122.5,130,130,,,,,130,B
 15,Tomáš Azór,M,,17,Raw,T 16-17,64.9,67.5,,,,,100,-115,-115,100,,,,,100,B
 16,Imre Ladyka,M,,17,Raw,T 16-17,94.8,100,,,,,130,137.5,-142.5,137.5,,,,,137.5,B
 17,Ladislav Paliesek,M,,18,Raw,T 18-19,123.9,125,,,,,-135,135,147.5,147.5,,,,,147.5,B
@@ -62,13 +62,13 @@ Place,Name,Sex,BirthDate,Age,Equipment,Division,BodyweightKg,WeightClassKg,Squat
 13,Martin Duračka,M,,20,Raw,Juniors,69,75,,,,,92.5,100,-105,100,,,,,100,B
 14,Samuel Danis,M,,23,Raw,Juniors,90.7,100,,,,,105,115,120,120,,,,,120,B
 15,Samuel Sasko,M,,20,Raw,Juniors,76.2,82.5,,,,,90,100,-105,100,,,,,100,B
-16,Juraj Ďureje,M,,20,Raw,Juniors,82.6,100,,,,,95,-100,-100,95,,,,,95,B
+16,Juraj Ďureje,M,,20,Raw,Juniors,82.6,90,,,,,95,-100,-100,95,,,,,95,B
 17,Marcell Kiss,M,,23,Raw,Juniors,117.2,125,,,,,-95,105,-110,105,,,,,105,B
 DQ,Alex Horacsek,M,,23,Raw,Juniors,90.3,100,,,,,-150,,,,,,,,,B
 1,Denys Kovalov,M,,46,Raw,M 40-49,98.3,100,,,,,195,-200,200,200,,,,,200,B
 2,Imrich Vörös,M,,40,Raw,M 40-49,170.7,140+,,,,,230,-240,240,240,,,,,240,B
 3,Štefan Červenák,M,,40,Raw,M 40-49,120.5,125,,,,,195,205,212.5,212.5,,,,,212.5,B
-4,Sándor Vörös,M,,49,Raw,M 40-49,141,125+,,,,,195,-210,-210,195,,,,,195,B
+4,Sándor Vörös,M,,49,Raw,M 40-49,141,140+,,,,,195,-210,-210,195,,,,,195,B
 5,Pavol Ivan,M,,41,Raw,M 40-49,123.5,125,,,,,190,200,-207.5,200,,,,,200,B
 6,Branislav Tománek,M,,50,Raw,M 50-59,81.5,82.5,,,,,133,140,145,145,,,,,145,B
 7,Erik Valent,M,,40,Raw,M 40-49,84.3,90,,,,,150,-155,-155,150,,,,,150,B
