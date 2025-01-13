@@ -1,7 +1,7 @@
 Division,WeightClassKg,Place,Name,Team,BodyweightKg,Best3SquatKg,Best3BenchKg,Best3DeadliftKg,TotalKg,Equipment,Event,Sex,BirthDate
 Boys,51.71,1,Braden Watson,Center Point,51.71,158.76,95.25,172.37,426.38,Unlimited,SBD,M,
 Boys,51.71,2,Josh Ramirez,Somerset,51.71,120.2,70.31,156.49,347,Unlimited,SBD,M,
-Boys,51.71,3,Kobe McGee,Junction,50.35,115.67,65.77,129.27,310.71,Unlimited,SBD,M,
+Boys,51.71,3,Kobe Mcgee,Junction,50.35,115.67,65.77,129.27,310.71,Unlimited,SBD,M,
 Boys,51.71,4,Beto Moncada,Crystal City,51.71,95.25,61.23,111.13,267.62,Unlimited,SBD,M,
 Boys,51.71,5,Ricardo Medina,Somerset,51.26,88.45,47.63,104.33,240.4,Unlimited,SBD,M,
 Boys,55.79,1,Lee Cruz,Floresville,55.79,124.74,88.45,124.74,337.93,Unlimited,SBD,M,
@@ -103,5 +103,5 @@ Boys,139.71,6,Tacori Hodge-Cook,Somerset,139.25,124.74,124.74,156.49,405.97,Unli
 Boys,139.71+,1,Rafael Benavides,Junction,154.67,272.16,172.37,272.16,716.68,Unlimited,SBD,M,
 Boys,139.71+,2,Cooper Molitor,Hondo,142.43,233.6,142.88,210.92,587.4,Unlimited,SBD,M,
 Boys,139.71+,3,Adriel Gonzalez,Uvalde,140.61,242.67,124.74,197.31,564.72,Unlimited,SBD,M,
-Boys,139.71+,4,Nicolas Moreno,Floresville,148.32,204.12,129.27,197.31,530.7,Unlimited,SBD,M,
+Boys,139.71+,4,Nicolás Moreno,Floresville,148.32,204.12,129.27,197.31,530.7,Unlimited,SBD,M,
 Boys,139.71+,5,Vicente Torres,Rocksprings,174.63,145.15,92.99,167.83,405.97,Unlimited,SBD,M,
