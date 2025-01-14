@@ -1,5 +1,5 @@
 Name,Sex,BodyweightKg,WeightClassKg,Division,Age,Event,Equipment,Best3BenchKg,Best3DeadliftKg,TotalKg,Place,BirthDate
-Charlotte Price,F,63.41,67.5,Amateur Masters 40-44,40,BD,Raw,92.99,158.76,251.74,1,
+Charlotte Price,F,63.41,67.5,Amateur Masters 40-44,,BD,Raw,92.99,158.76,251.74,1,1980-04-29
 Madison Snell,F,61.33,67.5,Amateur Teen 11-13,13,BD,Raw,54.43,113.4,167.83,1,
 Trish Fleissner,F,77.47,82.5,Amateur Masters 50-54,50,D,Raw,,113.4,113.4,1,
 Kristi Mets,F,79.74,82.5,Amateur Masters 50-54,50,BD,Raw,92.99,142.88,235.87,1,
@@ -23,4 +23,4 @@ Zach Wenrich,M,107.77,110,Pro Open,,B,Unlimited,387.82,,387.82,1,
 Roy Benn,M,119.48,125,Amateur Masters 45-49,45,BD,Unlimited,235.87,235.87,471.74,1,
 Bryce Danovskis,M,117.03,125,Amateur Open,,BD,Single-ply,179.17,242.67,421.84,1,
 Jamie Cromley-Poust,M,133.27,140,Amateur Open,,B,Unlimited,347,,347,1,
-Alex Shaw,M,127.73,140,Pro Submasters 35-39,,D,Unlimited,,274.42,274.42,1,
+Alex Shaw #1,M,127.73,140,Pro Submasters 35-39,,D,Unlimited,,274.42,274.42,1,
