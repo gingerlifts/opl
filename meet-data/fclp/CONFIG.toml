@@ -71,3 +71,5 @@
     sex = "F"
 
 [exemptions]
+
+2407 = ["ExemptWeightClassConsistency"]  # Didn't use lower teen classes
