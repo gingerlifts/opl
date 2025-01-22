@@ -420,6 +420,10 @@ pub enum Federation {
     #[strum(to_string = "Fedepotencia", serialize = "fedepotencia")]
     Fedepotencia,
 
+    /// Federación Ecuatoriana de Fisicoculturismo y Potencia, Ecuador IPF affiliate.
+    #[strum(to_string = "FEFICULP", serialize = "feficulp")]
+    FEFICULP,
+
     /// Federación de Lifterspower de México A.C., WP.
     #[strum(to_string = "FELIPOME", serialize = "felipome")]
     FELIPOME,
@@ -435,6 +439,10 @@ pub enum Federation {
     /// Federación Sudamericana de Powerlifting, IPF.
     #[strum(to_string = "FESUPO", serialize = "fesupo")]
     FESUPO,
+
+    /// Federación Venezolana de Potencia, Venezuela IPF affiliate.
+    #[strum(to_string = "FEVEPO", serialize = "fevepo")]
+    FEVEPO,
 
     /// Federation Francaise de Force, IPF.
     #[strum(to_string = "FFForce", serialize = "ffforce")]
@@ -481,6 +489,10 @@ pub enum Federation {
     /// Federatia Romana de Powerlifting, Romanian IPF affiliate.
     #[strum(to_string = "FRPL", serialize = "frpl")]
     FRPL,
+
+    /// Federación Uruguaya de Levantamiento de Potencia, Uruguay IPF affiliate.
+    #[strum(to_string = "FULP", serialize = "fulp")]
+    FULP,
 
     /// Guyana Amateur Powerlifting Federation, Guyanese IPF affiliate.
     #[strum(to_string = "GAPLF", serialize = "gaplf")]
@@ -956,6 +968,11 @@ pub enum Federation {
     /// Nauru Powerlifting Federation, IPF.
     #[strum(to_string = "NauruPF", serialize = "naurupf")]
     NauruPF,
+
+    /// Unaffiliated meets held in the Netherlands.
+    #[serde(rename = "Netherlands-UA")]
+    #[strum(to_string = "Netherlands-UA", serialize = "netherlands-ua")]
+    NetherlandsUA,
 
     /// NextGenPF, a USA-IN Push/Pull/Curl federation.
     #[strum(to_string = "NextGenPF", serialize = "nextgenpf")]
@@ -1831,6 +1848,11 @@ pub enum Federation {
     #[strum(to_string = "WRPF-Iceland", serialize = "wrpf-iceland")]
     WRPFIceland,
 
+    /// Indian WRPF affiliate.
+    #[serde(rename = "WRPF-India")]
+    #[strum(to_string = "WRPF-India", serialize = "wrpf-india")]
+    WRPFIndia,
+
     /// Irish WRPF affiliate.
     #[serde(rename = "WRPF-Ireland")]
     #[strum(to_string = "WRPF-Ireland", serialize = "wrpf-ireland")]
@@ -2087,10 +2109,12 @@ impl Federation {
             Federation::FECAPOLIF => FULLY_TESTED,
             Federation::FECHIPO => FULLY_TESTED,
             Federation::Fedepotencia => FULLY_TESTED,
+            Federation::FEFICULP => FULLY_TESTED,
             Federation::FELIPOME => FULLY_TESTED,
             Federation::FEMEPO => FULLY_TESTED,
             Federation::FEPOA => false,
             Federation::FESUPO => FULLY_TESTED,
+            Federation::FEVEPO => FULLY_TESTED,
             Federation::FFForce => FULLY_TESTED,
             Federation::FFHMFAC => FULLY_TESTED,
             Federation::FHSAA => FULLY_TESTED,
@@ -2103,6 +2127,7 @@ impl Federation {
             Federation::FPR => FULLY_TESTED,
             Federation::FRPL => FULLY_TESTED,
             Federation::FSFA => FULLY_TESTED,
+            Federation::FULP => FULLY_TESTED,
             Federation::GAPLF => FULLY_TESTED,
             Federation::GDFPF => FULLY_TESTED,
             Federation::GermanyUA => false,
@@ -2216,6 +2241,7 @@ impl Federation {
             Federation::NASA => FULLY_TESTED,
             Federation::NaturalPA => FULLY_TESTED,
             Federation::NauruPF => FULLY_TESTED,
+            Federation::NetherlandsUA => false,
             Federation::NextGenPF => false,
             Federation::NIPF => FULLY_TESTED,
             Federation::NORCAL => FULLY_TESTED,
@@ -2421,6 +2447,7 @@ impl Federation {
             Federation::WRPFEIRE => false,
             Federation::WRPFHUN => false,
             Federation::WRPFIceland => false,
+            Federation::WRPFIndia => false,
             Federation::WRPFIreland => false,
             Federation::WRPFItaly => false,
             Federation::WRPFKAZ => false,
@@ -2547,10 +2574,12 @@ impl Federation {
             Federation::FECAPOLIF => Some(Country::Cameroon),
             Federation::FECHIPO => Some(Country::Chile),
             Federation::Fedepotencia => Some(Country::Guatemala),
+            Federation::FEFICULP => Some(Country::Ecuador),
             Federation::FELIPOME => Some(Country::Mexico),
             Federation::FEMEPO => Some(Country::Mexico),
             Federation::FEPOA => Some(Country::Argentina),
             Federation::FESUPO => None,
+            Federation::FEVEPO => Some(Country::Venezuela),
             Federation::FFForce => Some(Country::France),
             Federation::FFHMFAC => Some(Country::France),
             Federation::FHSAA => Some(Country::USA),
@@ -2563,6 +2592,7 @@ impl Federation {
             Federation::FPR => Some(Country::Russia),
             Federation::FRPL => Some(Country::Romania),
             Federation::FSFA => Some(Country::France),
+            Federation::FULP => Some(Country::Uruguay),
             Federation::GAPLF => Some(Country::Guyana),
             Federation::GDFPF => Some(Country::Germany),
             Federation::GermanyUA => Some(Country::Germany),
@@ -2670,6 +2700,7 @@ impl Federation {
             Federation::NASA => Some(Country::USA),
             Federation::NaturalPA => Some(Country::USA),
             Federation::NauruPF => Some(Country::Nauru),
+            Federation::NetherlandsUA => Some(Country::Netherlands),
             Federation::NextGenPF => Some(Country::USA),
             Federation::NORCAL => Some(Country::USA),
             Federation::NIPF => Some(Country::NorthernIreland),
@@ -2868,6 +2899,7 @@ impl Federation {
             Federation::WRPFEIRE => Some(Country::Ireland),
             Federation::WRPFHUN => Some(Country::Hungary),
             Federation::WRPFIceland => Some(Country::Iceland),
+            Federation::WRPFIndia => Some(Country::India),
             Federation::WRPFIreland => Some(Country::Ireland),
             Federation::WRPFItaly => Some(Country::Italy),
             Federation::WRPFKAZ => Some(Country::Kazakhstan),
@@ -3047,10 +3079,12 @@ impl Federation {
             Federation::FECAPOLIF => Some(Federation::IPF),
             Federation::FECHIPO => Some(Federation::IPF),
             Federation::Fedepotencia => Some(Federation::IPF),
+            Federation::FEFICULP => Some(Federation::IPF),
             Federation::FELIPOME => Some(Federation::WP),
             Federation::FEMEPO => Some(Federation::IPF),
             Federation::FEPOA => Some(Federation::GPC),
             Federation::FESUPO => Some(Federation::IPF),
+            Federation::FEVEPO => Some(Federation::IPF),
             Federation::FFForce => Some(Federation::IPF),
             Federation::FFHMFAC => Some(Federation::IPF),
             Federation::FHSAA => None,
@@ -3070,6 +3104,7 @@ impl Federation {
             }
             Federation::FRPL => Some(Federation::IPF),
             Federation::FSFA => Some(Federation::WDFPF),
+            Federation::FULP => Some(Federation::IPF),
             Federation::GAPLF => Some(Federation::IPF),
             Federation::GDFPF => Some(Federation::WDFPF),
             Federation::GermanyUA => None,
@@ -3191,6 +3226,7 @@ impl Federation {
             Federation::NASA => None,
             Federation::NaturalPA => None,
             Federation::NauruPF => Some(Federation::IPF),
+            Federation::NetherlandsUA => None,
             Federation::NextGenPF => None,
             Federation::NIPF => Some(Federation::IPF),
             Federation::NORCAL => None,
@@ -3432,6 +3468,7 @@ impl Federation {
             Federation::WRPFEIRE => Some(Federation::WRPF),
             Federation::WRPFHUN => Some(Federation::WRPF),
             Federation::WRPFIceland => Some(Federation::WRPF),
+            Federation::WRPFIndia => Some(Federation::WRPF),
             Federation::WRPFIreland => Some(Federation::WRPF),
             Federation::WRPFItaly => Some(Federation::WRPF),
             Federation::WRPFKAZ => Some(Federation::WRPF),
@@ -3615,10 +3652,12 @@ impl Federation {
             Federation::FECAPOLIF => Federation::ipf_rules_on(date),
             Federation::FECHIPO => Federation::ipf_rules_on(date),
             Federation::Fedepotencia => Federation::ipf_rules_on(date),
+            Federation::FEFICULP => Federation::ipf_rules_on(date),
             Federation::FELIPOME => Federation::wp_rules_on(date),
             Federation::FEMEPO => Federation::ipf_rules_on(date),
             Federation::FEPOA => PointsSystem::Wilks,
             Federation::FESUPO => Federation::ipf_rules_on(date),
+            Federation::FEVEPO => Federation::ipf_rules_on(date),
             Federation::FFForce => Federation::ipf_rules_on(date),
             Federation::FFHMFAC => Federation::ipf_rules_on(date),
             Federation::FHSAA => PointsSystem::Wilks,
@@ -3631,6 +3670,7 @@ impl Federation {
             Federation::FPR => Federation::ipf_rules_on(date),
             Federation::FRPL => Federation::ipf_rules_on(date),
             Federation::FSFA => PointsSystem::Wilks,
+            Federation::FULP => Federation::ipf_rules_on(date),
             Federation::GAPLF => Federation::ipf_rules_on(date),
             Federation::GDFPF => PointsSystem::Wilks,
             Federation::GermanyUA => PointsSystem::Wilks,
@@ -3752,6 +3792,7 @@ impl Federation {
             Federation::NASA => PointsSystem::NASA,
             Federation::NaturalPA => PointsSystem::Wilks,
             Federation::NauruPF => Federation::ipf_rules_on(date),
+            Federation::NetherlandsUA => PointsSystem::Dots,
             Federation::NextGenPF => PointsSystem::Wilks,
             Federation::NORCAL => PointsSystem::Wilks,
             Federation::NIPF => Federation::ipf_rules_on(date),
@@ -3992,6 +4033,7 @@ impl Federation {
             Federation::WRPFEIRE => PointsSystem::Wilks,
             Federation::WRPFHUN => PointsSystem::Wilks,
             Federation::WRPFIceland => PointsSystem::Wilks,
+            Federation::WRPFIndia => PointsSystem::Wilks,
             Federation::WRPFIreland => PointsSystem::Wilks,
             Federation::WRPFItaly => PointsSystem::Wilks,
             Federation::WRPFKAZ => PointsSystem::Wilks,
