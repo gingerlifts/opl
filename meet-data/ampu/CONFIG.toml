@@ -55,3 +55,4 @@
     date_range = ["1990-01-01", "9999-01-01"]
     sex = "F"
 
+[exemptions]
