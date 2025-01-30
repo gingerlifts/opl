@@ -105,7 +105,7 @@
   @include name-color(#3B72FF);
 }
 
-// The sahde of blue used as one of the colors of the University of North Carolina.
+// The shade of blue used as one of the colors of the University of North Carolina.
 .carolinablue {
   @include name-color(#4B9CD3);
 }
@@ -137,6 +137,10 @@
 // Color used in the DOTS formula application. A dark red.
 .dots_red {
   @include name-color(#84000E);
+}
+
+.dark_maroon {
+  @include name-color(#550000);
 }
 
 .orange {
@@ -334,6 +338,11 @@
   background-image: linear-gradient(to right, $blue, $yellow);
 }
 
+.blue_to_white_to_orange_to_white_to_red {
+  @include gradient-prereqs($default-color);
+  background-image: linear-gradient(to right, #0036A4, #FFFFFF, #FFAD00, #FFFFFF, #C81026);
+}
+
 .green_to_gray {
   $neongreen: #39ff14;
   $lightgray: #A1A1A1;
@@ -468,6 +477,13 @@
   $darkpink: #E75480;
   @include gradient-prereqs($lightpink);
   background-image: linear-gradient(to right, $lightpink, $darkpink);
+}
+
+.purple_ombre {
+  $purple1: #c07ff5;
+  $purple2: #f37ff5;
+  @include gradient-prereqs($purple1);
+  background-image: linear-gradient(to right, $purple1, $purple2);
 }
 
 .purple_to_hotpink {
@@ -692,6 +708,22 @@
 .laura_kelly {
   @include gradient-prereqs(#00f2ff);
   background-image: linear-gradient(to right, #00f2ff, #ae76ff);
+}
+
+// Designed by Josip Torić.
+.josip_toric {
+  font-weight: bolder;
+  font-family: "Lucinda Handwriting", cursive;
+  color: transparent;
+  background: #BB228A;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: josip_toric_animation 1s ease-in-out infinite;
+  text-shadow: 0px -1px 3px #BB228A;
+}
+@keyframes josip_toric_animation {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
 }
 
 .fire_animation {

@@ -325,7 +325,7 @@ Place,Name,BirthDate,Sex,BodyweightKg,WeightClassKg,Division,Equipment,Event,Bes
 2,Sándor Busák,1952-04-26,M,88.7,90,MM4,Raw,B,,105,,105
 3,Ernő Újvári,1948-05-30,M,88.1,90,MM4,Raw,B,,100,,100
 1,Imre József Élő,1942-11-01,M,88.6,90,MM5,Raw,B,,85,,85
-1,Benjámín Móricz,1995-08-12,M,88.3,90,MO,Raw,B,,230,,230
+1,Benjamin Móricz,1995-08-12,M,88.3,90,MO,Raw,B,,230,,230
 1,Balázs Bíró,1996-09-26,M,89.4,90,MO,Raw,B,,192.5,,192.5
 2,Gábor Molnár,1992-12-08,M,87.9,90,MO,Raw,B,,180,,180
 3,Balázs Hadházi,1989-10-18,M,89.1,90,MO,Raw,B,,175,,175
@@ -346,7 +346,7 @@ Place,Name,BirthDate,Sex,BodyweightKg,WeightClassKg,Division,Equipment,Event,Bes
 1,Viktor Kiss,1993-10-06,M,98,100,MO,Raw,D,,,312.5,312.5
 1,Péter Czentye,1989-01-23,M,97.4,100,MO,Raw,D,,,325,325
 2,Szabolcs Szatmári,1992-01-22,M,91.9,100,MO,Raw,D,,,290,290
-2,Bence Toth,1996-05-30,M,99.7,100,MO,Raw,D,,,322.5,322.5
+2,Bence Tóth,1996-05-30,M,99.7,100,MO,Raw,D,,,322.5,322.5
 3,Kornél Fodor,1998-12-11,M,97.2,100,MO,Raw,D,,,290,290
 3,Tamás Barna,1992-12-25,M,94.9,100,MO,Raw,D,,,312.5,312.5
 4,Gabor Kajtor,1983-08-15,M,96.4,100,MO,Raw,D,,,260,260
@@ -465,7 +465,7 @@ Place,Name,BirthDate,Sex,BodyweightKg,WeightClassKg,Division,Equipment,Event,Bes
 3,Gergő Attila Zádor,2000-07-25,M,91.9,100,MJ,Wraps,SBD,150,107.5,165,422.5
 1,Antal Tábor,1979-06-04,M,99.4,100,MM1,Wraps,SBD,260,170,273,703
 2,Gábor Szabó,1975-10-24,M,97.7,100,MM1,Wraps,SBD,120,100,210,430
-1,Milán Apaceller,1993-10-22,M,97.1,100,MO,Wraps,SBD,290,190,317.5,797.5
+1,Milán Apaceller,1993-10-22,M,97.1,100,MO,Raw,SBD,290,190,317.5,797.5
 1,István Bakkancsos,1994-03-18,M,99.1,100,MO,Wraps,SBD,295,200,280,775
 2,Tibor Kiss,1988-10-17,M,92.9,100,MO,Wraps,SBD,270,195,270,735
 2,Szilveszter Zsilák,1992-12-17,M,99.2,100,MO,Wraps,SBD,280,160,310,750

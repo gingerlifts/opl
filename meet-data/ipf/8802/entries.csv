@@ -22,7 +22,7 @@ Place,WeightClassKg,Sex,Division,Name,BirthYear,Country,Best3SquatKg,Best3BenchK
 5,75,M,Masters 1,Olavi Nordgren,1941,Finland,205,120,255,580,SBD,Single-ply
 6,75,M,Masters 1,Gerard Beaudoux,1945,France,195,135,240,570,SBD,Single-ply
 7,75,M,Masters 1,Gunnar Lorenzen,1946,Norway,190,107.5,225,522.5,SBD,Single-ply
-8,75,M,Masters 1,Billy Kidd,1945,Ireland,190,110,220,520,SBD,Single-ply
+8,75,M,Masters 1,William Kidd,1945,Ireland,190,110,220,520,SBD,Single-ply
 1,82.5,M,Masters 1,Jos Verhagen,1944,Netherlands,270,155,290,715,SBD,Single-ply
 2,82.5,M,Masters 1,Ron Vaughan,1944,UK,260,152.5,287.5,700,SBD,Single-ply
 3,82.5,M,Masters 1,Marcel Dechoc,1941,France,240,147.5,265,652.5,SBD,Single-ply
@@ -70,7 +70,7 @@ DQ,100,M,Masters 1,Dennis Thompson,1946,USA,275,,,,SBD,Single-ply
 11,110,M,Masters 1,Kyösti Mäkinen,1943,Finland,260,145,265,670,SBD,Single-ply
 12,110,M,Masters 1,John Costelli,1940,Switzerland,242.5,135,232.5,610,SBD,Single-ply
 13,110,M,Masters 1,Denny Whitt,1945,Canada,205,135,215,555,SBD,Single-ply
-14,110,M,Masters 1,Jose Munoz,1942,Spain,170,90,180,440,SBD,Single-ply
+14,110,M,Masters 1,Jose Munoz #1,1942,Spain,170,90,180,440,SBD,Single-ply
 1,125,M,Masters 1,David Carter #1,1947,UK,332.5,175,370,877.5,SBD,Single-ply
 2,125,M,Masters 1,Brian Meek,1946,USA,307.5,200,295,802.5,SBD,Single-ply
 3,125,M,Masters 1,Miroslaw Kliment,1947,West Germany,285,180,300,765,SBD,Single-ply
