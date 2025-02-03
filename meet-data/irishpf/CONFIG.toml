@@ -40,7 +40,7 @@
     fe = {name="F-E", min=0, max=999, equipment="Single-ply", sex="F"}
 
 [weightclasses.default_M]
-    classes = ["59","66","74","83","93","105","120","120+"]
+    classes = ["53","59","66","74","83","93","105","120","120+"]
     date_range = ["2011-01-01", "9999-01-01"]
     sex = "M"
 	
