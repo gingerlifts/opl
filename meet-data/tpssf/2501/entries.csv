@@ -43,8 +43,8 @@ Place,Name,Sex,BirthDate,Age,Equipment,Division,BodyweightKg,WeightClassKg,Squat
 2,Muhammet Osman Demiray,M,,22,Raw,MR-Jr,91.8,93,,,,245,,,,162.5,,,,242.5,650,SBD
 3,Osman Kaan Üstün,M,,20,Raw,MR-Jr,92.9,93,,,,235,,,,132.5,,,,260,627.5,SBD
 4,Burhan Umut Taştan,M,,23,Raw,MR-Jr,92.3,93,,,,205,,,,140,,,,270,615,SBD
-5,AlİHAN Salih Özdoğan,M,,21,Raw,MR-Jr,92.4,93,,,,202.5,,,,142.5,,,,257.5,602.5,SBD
-6,Alİ Erbaş,M,,21,Raw,MR-Jr,92.1,93,,,,227.5,,,,130,,,,240,597.5,SBD
+5,Ali̇han Salih Özdoğan,M,,21,Raw,MR-Jr,92.4,93,,,,202.5,,,,142.5,,,,257.5,602.5,SBD
+6,Ali Erbaş,M,,21,Raw,MR-Jr,92.1,93,,,,227.5,,,,130,,,,240,597.5,SBD
 7,Yiğit Uygunlar,M,,22,Raw,MR-Jr,91.3,93,,,,192.5,,,,115,,,,240,547.5,SBD
 8,Ufuk Karaçalı,M,,22,Raw,MR-Jr,89.8,93,,,,190,,,,122.5,,,,220,532.5,SBD
 9,Emrullah Kocayürek,M,,21,Raw,MR-Jr,92.4,93,,,,182.5,,,,115,,,,220,517.5,SBD
@@ -120,7 +120,7 @@ Place,Name,Sex,BirthDate,Age,Equipment,Division,BodyweightKg,WeightClassKg,Squat
 5,Alperen Yazgan,M,,18,Raw,MR-SJ,81.6,83,,,,130,,,,82.5,,,,200,412.5,SBD
 1,Sarp Bulut,M,,18,Raw,MR-SJ,91.3,93,,,,200,,,,115,,,,235,550,SBD
 2,Iurii Aydın,M,,17,Raw,MR-SJ,87.6,93,,,,190,,,,117.5,,,,237.5,545,SBD
-3,Yiğit Emir YURTAL,M,,16,Raw,MR-SJ,91.1,93,,,,125,,,,117.5,,,,180,422.5,SBD
+3,Yiğit Emir Yurtal,M,,16,Raw,MR-SJ,91.1,93,,,,125,,,,117.5,,,,180,422.5,SBD
 4,Atakan Pakır,M,,18,Raw,MR-SJ,83.7,93,,,,162.5,,,,67.5,,,,175,405,SBD
 1,Ömer Kaan Boztaş,M,,16,Raw,MR-SJ,109.8,120,,,,182.5,,,,135,,,,222.5,540,SBD
 1,Maksim Zhila,M,,18,Raw,MR-SJ,140.4,120+,,,,260,,,,160,,,,230,650,SBD
