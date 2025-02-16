@@ -5,7 +5,7 @@ Place,Name,BirthYear,Team,BodyweightKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,T
 1,Kristjana M Steingrímsdóttir,1997,LFK,135.15,80.0,90.0,-100.0,90.0,90.0,Open,F,84+,Raw,,B
 1,Jón Sigurður Gunnarsson,1992,,58.75,100.0,110.0,-120.0,110.0,110.0,Open,M,59,Raw,,B
 1,Davíð Þór Penalver,1985,MAS,92.45,135.0,142.5,147.4,147.4,147.4,Open,M,93,Raw,,B
-DQ,Davíð Þór Penalver,1985,MAS,92.00,,,,,,Open,M,93,Raw,,
+DQ,Davíð Þór Penalver,1985,MAS,92.00,,,,,,Open,M,93,Raw,,B
 1,Stefán Orri Eyþórsson,2000,BRE,101.60,147.5,157.5,-162.5,157.5,157.5,Open,M,105,Raw,,B
 1,Þorvarður Ólafsson,1992,MAS,109.75,165.0,-175.0,175.0,175.0,175.0,Open,M,120,Raw,,B
 1,Gabríel Ómar Hafsteinsson,2000,BRE,127.45,155.0,160.0,-162.5,160.0,160.0,Open,M,120+,Raw,,B
@@ -25,7 +25,7 @@ DQ,Davíð Þór Penalver,1985,MAS,92.00,,,,,,Open,M,93,Raw,,
 1,Þóra Kristín Hjaltadóttir,1981,MAS,81.35,67.5,70.0,75.0,75.0,75.0,Masters 1,F,84,Raw,,B
 2,Brynhildur L. Björnsdóttir,1977,KFR,77.25,55.0,57.5,60.0,60.0,60.0,Masters 1,F,84,Raw,,B
 3,Birna Ómarsdóttir,1983,MAS,80.25,-50.0,52.5,55.0,55.0,55.0,Masters 1,F,84,Raw,,B
-DQ,Þóra Kristín Hjaltadóttir,1981,MAS,83.00,,,,,,Masters 1,F,84,Raw,,
+DQ,Þóra Kristín Hjaltadóttir,1981,MAS,83.00,,,,,,Masters 1,F,84,Raw,,B
 1,Bjarni Birgir Fáfnisson,1983,MAS,73.35,120.0,127.5,135.0,135.0,135.0,Masters 1,M,74,Raw,,B
 1,Ríkharð Bjarni Snorrason,1982,BOL,85.20,150.0,160.0,,160.0,160.0,Masters 1,M,93,Raw,,B
 1,Ingimundur Björgvinsson,1982,KFR,118.60,195.0,202.5,205.5,205.5,205.5,Masters 1,M,120,Raw,,B
