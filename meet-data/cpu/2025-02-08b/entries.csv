@@ -1,7 +1,7 @@
 ﻿Place,Name,Sex,Age,BirthDate,Country,State,Equipment,Division,BodyweightKg,WeightClassKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Best3DeadliftKg,TotalKg,Event
 1,George Silas McRae,M,,,Canada,BC,Raw,Youth 2,28.87,30,20,25,30,30,15,17.5,-20,17.5,42.5,47.5,52.5,52.5,100,SBD
 1,Radmir Yarullin,M,,,Canada,BC,Raw,Sub-Juniors,68.91,74,135,-145,150,150,82.5,87.5,90,90,140,142.5,145,145,385,SBD
-1,Ethan Campbell,M,,,Canada,BC,Raw,Sub-Juniors,90.07,93,180,190,-195,190,100,-110,110,110,210,227.5,-230,227.5,527.5,SBD
+1,Ethan Campbell #4,M,,,Canada,BC,Raw,Sub-Juniors,90.07,93,180,190,-195,190,100,-110,110,110,210,227.5,-230,227.5,527.5,SBD
 2,Finn Parr,M,,,Canada,BC,Raw,Sub-Juniors,89.42,93,157.5,175,-185,175,107.5,115,-125,115,215,227.5,-245,227.5,517.5,SBD
 1,Brenndyn Yee,M,,,Canada,BC,Raw,Juniors,73.12,74,160,170,185,185,100,112.5,-120,112.5,190,202.5,-207.5,202.5,500,SBD
 2,Paul Famadico,M,,,Canada,BC,Raw,Juniors,72.1,74,155,170,172.5,172.5,95,102.5,-107.5,102.5,205,222.5,-235,222.5,497.5,SBD
@@ -23,7 +23,7 @@
 4,Shan Naziripour,M,,,Canada,BC,Raw,Open,74.99,83,132.5,140,145,145,95,100,105,105,190,195,197.5,197.5,447.5,SBD
 1,Quentin Lund,M,,,Canada,BC,Single-ply,Juniors,71.59,74,190,200.5,-210,200.5,105,-117.5,-117.5,105,175,182.5,190.5,190.5,496,SBD
 1,Ramtin Manavi-Kherad,M,,,Canada,BC,Single-ply,Open,82.37,83,230,240,250,250,185,195,205,205,240,250,260,260,715,SBD
-1,Daniel Lee,M,,,Canada,BC,Raw,Open,65.85,66,195,205,-207.5,205,112.5,117.5,-122.5,117.5,217.5,230,240,240,562.5,SBD
+1,Daniel Lee #17,M,,,Canada,BC,Raw,Open,65.85,66,195,205,-207.5,205,112.5,117.5,-122.5,117.5,217.5,230,240,240,562.5,SBD
 1,Ryo Kidachi,M,,,Canada,BC,Raw,Open,80.6,83,170,180,185,185,135,142.5,147.5,147.5,205,220,235,235,567.5,SBD
 2,Hung Wang,M,,,Canada,BC,Raw,Open,76.21,83,147.5,155,165,165,105,110,115,115,-165,180,195,195,475,SBD
 3,Raymond Zhang,M,,,Canada,BC,Raw,Open,82.71,83,132.5,140,147.5,147.5,102.5,107.5,-110,107.5,175,185,195,195,450,SBD
@@ -75,7 +75,7 @@ DQ,Sandra-Lynn Dewitte,F,,,Canada,BC,Raw,Masters 2,104.97,84+,-117.5,-117.5,-117
 1,Josephine Lentz,F,,,Canada,BC,Raw,SO,71.13,76,-37.5,42.5,45,45,25,27.5,-30,27.5,55,60,65,65,137.5,SBD
 1,Rowan Bergen,M,,,Canada,BC,Raw,SO,70.24,74,,,,,-50,52.5,-57.5,52.5,65,70,75,75,127.5,BD
 1,Lee McCook,M,,,Canada,BC,Raw,SO,86.87,93,,,,,50,60,70,70,107.5,110,112.5,112.5,182.5,BD
-1,Parker Nelson,M,,,Canada,BC,Raw,SO,131.36,120+,,,,,60,82.5,-97.5,82.5,85,100,110,110,192.5,BD
+1,Parker Nelson #1,M,,,Canada,BC,Raw,SO,131.36,120+,,,,,60,82.5,-97.5,82.5,85,100,110,110,192.5,BD
 1,Paige Norton,F,,,Canada,BC,Raw,SO,50.22,52,,,,,25,30,-37.5,30,42.5,47.5,52.5,52.5,82.5,BD
 1,Riley Aun Camarce,M,,,Canada,BC,Raw,Sub-Juniors,57.86,59,,,,,95,100,-105,100,,,,,100,B
 1,Joshua Longinos,M,,,Canada,BC,Raw,Open,65.11,66,,,,,125,132.5,-137.5,132.5,,,,,132.5,B
