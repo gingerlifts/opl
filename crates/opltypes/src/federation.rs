@@ -3917,7 +3917,7 @@ impl Federation {
             Federation::THSPA => PointsSystem::Wilks,
             Federation::THSWPA => PointsSystem::Wilks,
             Federation::TPSSF => Federation::ipf_rules_on(date),
-            Federation::TurkeyUA => PointsSystem::ipf_rules_on(date),
+            Federation::TurkeyUA => Federation::ipf_rules_on(date),
             Federation::UAEPL => Federation::ipf_rules_on(date),
             Federation::UAEUA => PointsSystem::Dots,
             Federation::UDFPF => PointsSystem::Wilks,
