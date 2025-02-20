@@ -1,4 +1,4 @@
-﻿Name,Country,State,Division,BodyweightLbs,WeightClassLbs,BirthDate,Age,Squat1Lbs,Squat2Lbs,Squat3Lbs,Best3SquatLbs,Bench1Lbs,Bench2Lbs,Bench3Lbs,Best3BenchLbs,Deadlift1Lbs,Deadlift2Lbs,Deadlift3Lbs,Best3DeadliftLbs,TotalLbs,Place,Event,Sex,Equipment
+Name,Country,State,Division,BodyweightLbs,WeightClassLbs,BirthDate,Age,Squat1Lbs,Squat2Lbs,Squat3Lbs,Best3SquatLbs,Bench1Lbs,Bench2Lbs,Bench3Lbs,Best3BenchLbs,Deadlift1Lbs,Deadlift2Lbs,Deadlift3Lbs,Best3DeadliftLbs,TotalLbs,Place,Event,Sex,Equipment
 Tony Polito,USA,MA,Amateur Open,240.8,242,,28,,,,610,,,,355,,,,545,1510,1,SBD,M,Wraps
 Pam Houlihan,USA,MA,Amateur Masters 55-59,138.1,148,,56,,,,280,,,,135,,,,330,745,1,SBD,F,Wraps
 Marcela Castillo,USA,MA,Amateur Juniors 20-23,158.6,165,,23,,,,265,,,,165,,,,380,810,1,SBD,F,Wraps
@@ -8,7 +8,7 @@ Joe Weber,USA,MA,Amateur Open,145.6,148,,27,,,,360,,,,245,,,,405,1010,1,SBD,M,Wr
 Austin Bernard,USA,MA,Amateur Open,152.8,165,,27,,,,295,,,,225,,,,355,875,1,SBD,M,Wraps
 Nate Brownie,USA,MA,Amateur Open,170.2,181,,31,,,,640,,,,315,,,,500,1455,1,SBD,M,Multi-ply
 Dexter Bidot,USA,MA,Pro Open,174.2,181,,37,,,,,,,,,,,,675,675,1,D,M,Multi-ply
-John Walsh #4,USA,MA,Amateur Open,192,198,,39,,,,450,,,,295,,,,475,1220,1,SBD,M,Wraps
+John Walsh4,USA,MA,Amateur Open,192,198,,39,,,,450,,,,295,,,,475,1220,1,SBD,M,Wraps
 Roan McNaughton,USA,MA,Amateur Submasters 33-39,198.4,198,,34,,,,565,,,,375,,,,640,1580,1,SBD,M,Wraps
 William Viegas,USA,MA,Amateur Teen 14-15,191.8,198,,15,,,,385,,,,210,,,,520,1115,1,SBD,M,Raw
 Joseph Vieira Jr,USA,MA,Amateur Teen 16-17,193.8,198,,16,,,,315,,,,200,,,,385,900,1,SBD,M,Raw
