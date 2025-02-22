@@ -60,7 +60,7 @@ require_manual_disambiguation = true
 	m80pt = {name="M80+T", min=80, max=999, tested="Yes"}
 
 	# PLU-style Para divisions, but tested.
-	paraopen = {name="ParaSports OpenT", min=0, max=999}
+	paraopenT = {name="ParaSports OpenT", min=0, max=999}
 	para13_15T = {name="ParaSports J13-15T", min=13, max=15, tested="Yes"}
 	para16_17T = {name="ParaSports J16-17T", min=16, max=17, tested="Yes"}
 	para18_19T = {name="ParaSports J18-19T", min=18, max=19, tested="Yes"}
