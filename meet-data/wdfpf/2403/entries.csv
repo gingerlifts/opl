@@ -1,7 +1,7 @@
 Place,Name,Sex,BirthDate,Age,Equipment,Division,BodyweightKg,WeightClassKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Best3DeadliftKg,TotalKg,Event
 1,Jane Pollock,F,,44,Raw,F-M1,51.5,53,,,,90,,,,60,,,,117.5,267.5,SBD
 1,Amy Milas,F,,53,Raw,F-M3,51.5,53,62.5,,,62.5,,,,37.5,,,,75,175,SBD
-1,Juliet Fansler,F,,21,Raw,F-Jnr,53.2,55.5,,,,67.5,,,,68.5,,,,97.5,233,SBD
+1,Juliet Fansler,F,,21,Raw,F-Jr,53.2,55.5,,,,67.5,,,,68.5,,,,97.5,233,SBD
 1,Heidi Low,F,,16,Raw,F-T2,58,58.5,,,,122.5,,,,63,,,,128,313.5,SBD
 1,Karen Dalziel,F,,45,Raw,F-M2,63,63,,,,125,,,,85,,,,173,383,SBD
 2,Rebecca Hornsey,F,,30,Raw,F-O,62.9,63,,,,105,,,,65,,,,142.5,312.5,SBD
@@ -18,7 +18,7 @@ Place,Name,Sex,BirthDate,Age,Equipment,Division,BodyweightKg,WeightClassKg,Squat
 1,Robin Rogan,F,,44,Raw,F-M1,89.8,90,,,,110,,,,55,,,,147.5,312.5,SBD
 1,Polly Thompson,F,,51,Raw,F-M3,105.8,110,,,,160,,,,67.5,,,,201,428.5,SBD
 2,Jessika Halifax,F,,31,Raw,F-O,100.7,110,,,,160,,,,85,,,,180,425,SBD
-1,Corinna Myers,F,,20,Raw,F-Jnr,106.9,110,,,,152.5,,,,70,,,,182.5,405,SBD
+1,Corinna Myers,F,,20,Raw,F-Jr,106.9,110,,,,152.5,,,,70,,,,182.5,405,SBD
 4,Suzanne Lopez,F,,35,Raw,F-O,104.1,110,,,,142.5,,,,85,,,,175,402.5,SBD
 1,Sharri Margraves,F,,62,Raw,F-M5,95.5,110,,,,105,,,,80,,,,145,330,SBD
 1,Angela Cachia-Garrett,F,,41,Raw,F-M1,119.4,110+,,,,142.5,,,,85,,,,165,392.5,SBD
@@ -39,7 +39,7 @@ DQ,Rachel Mayes,F,,61,Raw,F-M5,135.1,110+,,,,,,,,60,,,,125,,SBD
 1,Tony Kohut,M,,76,Raw,M-M8,81,82.5,,,,97.5,,,,55,,,,150,302.5,SBD
 1,Liam Snusher,M,,39,Raw,M-O,89,90,,,,235,,,,165,,,,270,670,SBD
 1,Sean Muir,M,,54,Raw,M-M3,88.5,90,,,,195,,,,130,,,,230,555,SBD
-1,Tyler Reyes,M,,22,Raw,M-Jnr,87.5,90,,,,167.5,,,,130,,,,185,482.5,SBD
+1,Tyler Reyes,M,,22,Raw,M-Jr,87.5,90,,,,167.5,,,,130,,,,185,482.5,SBD
 1,Bob Edgin,M,,65,Raw,M-M6,88.2,90,,,,120,,,,97.5,,,,167.5,385,SBD
 1,Bailey Kellet,M,,24,Raw,M-O,97.7,100,,,,230,,,,172.5,,,,282.5,685,SBD
 2,Samuel Holmes,M,,28,Raw,M-O,99.2,100,,,,220,,,,145,,,,235,600,SBD
