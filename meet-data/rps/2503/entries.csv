@@ -1,4 +1,4 @@
-﻿Name,Country,State,Division,BodyweightLbs,WeightClassLbs,BirthDate,Age,Squat1Lbs,Squat2Lbs,Squat3Lbs,Best3SquatLbs,Bench1Lbs,Bench2Lbs,Bench3Lbs,Best3BenchLbs,Deadlift1Lbs,Deadlift2Lbs,Deadlift3Lbs,Best3DeadliftLbs,TotalLbs,Place,Event,Sex,Equipment
+Name,Country,State,Division,BodyweightLbs,WeightClassLbs,BirthDate,Age,Squat1Lbs,Squat2Lbs,Squat3Lbs,Best3SquatLbs,Bench1Lbs,Bench2Lbs,Bench3Lbs,Best3BenchLbs,Deadlift1Lbs,Deadlift2Lbs,Deadlift3Lbs,Best3DeadliftLbs,TotalLbs,Place,Event,Sex,Equipment
 Derek Januskis,USA,MA,Pro Open,216,220,,32,,,,500,,,,320,,,,575,1395,1,SBD,M,Wraps
 Alex Fantasia,USA,MA,Amateur Open,129.2,132,,28,,,,225,,,,125,,,,365,715,1,SBD,F,Wraps
 Emily Krumholz,USA,MA,Amateur Juniors 20-23,148,148,,21,,,,225,,,,135,,,,275,635,1,SBD,F,Wraps
@@ -14,7 +14,7 @@ Adam Smith,USA,MA,Pro Open,193.6,198,,23,,,,,,,,295,,,,585,880,1,BD,M,Raw
 Cordell Fontana,USA,MA,Amateur Open,193,198,,24,,,,515,,,,365,,,,465,1345,1,SBD,M,Wraps
 Elias Gleason,USA,MA,Amateur Teen 18-19,192.6,198,,19,,,,490,,,,270,,,,545,1305,1,SBD,M,Wraps
 Adam Fitzgerald,USA,MA,Amateur Masters 45-49,217.6,220,,45,,,,355,,,,285,,,,425,1065,1,SBD,M,Raw
-Robert Adams,USA,MA,Amateur Masters 55-59,219,220,,59,,,,500,,,,405,,,,550,1455,1,SBD,M,Wraps
+Robert Adams #8,USA,MA,Amateur Masters 55-59,219,220,,59,,,,500,,,,405,,,,550,1455,1,SBD,M,Wraps
 Avismael Mercado Martinez,USA,MA,Amateur Open,217,220,,38,,,,,,,,,,,,410,410,1,D,M,Raw
 MaxWell Cardin,USA,MA,Amateur Teen 18-19,218.6,220,,18,,,,225,,,,165,,,,390,780,1,SBD,M,Wraps
 Hunter Wolcott,USA,MA,Amateur Juniors 20-23,242,242,,22,,,,580,,,,355,,,,650,1585,1,SBD,M,Wraps
