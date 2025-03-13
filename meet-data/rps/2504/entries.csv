@@ -1,6 +1,6 @@
-﻿Name,Country,State,Division,BodyweightLbs,WeightClassLbs,BirthDate,Age,Squat1Lbs,Squat2Lbs,Squat3Lbs,Best3SquatLbs,Bench1Lbs,Bench2Lbs,Bench3Lbs,Bench4Lbs,Best3BenchLbs,Deadlift1Lbs,Deadlift2Lbs,Deadlift3Lbs,Best3DeadliftLbs,TotalLbs,Place,Event,Sex,Equipment
+Name,Country,State,Division,BodyweightLbs,WeightClassLbs,BirthDate,Age,Squat1Lbs,Squat2Lbs,Squat3Lbs,Best3SquatLbs,Bench1Lbs,Bench2Lbs,Bench3Lbs,Bench4Lbs,Best3BenchLbs,Deadlift1Lbs,Deadlift2Lbs,Deadlift3Lbs,Best3DeadliftLbs,TotalLbs,Place,Event,Sex,Equipment
 AJ DeAngelis,USA,PA,Amateur Teen 14-15,188,198,,15,,,,,,,,,220,,,,,220,1,B,M,Raw
-Anna Cantini,USA,PA,Submasters 33-39,147.4,148,,33,,,,,,,,,175,,,,,175,1,B,F,Raw
+Anna Cantini,USA,PA,Amateur Submasters 33-39,147.4,148,,33,,,,,,,,,175,,,,,175,1,B,F,Raw
 Anthony DeAngelis,USA,PA,Police Amateur Masters 55-59,192.4,198,,58,,,,,,,,,185,,,,,185,1,B,M,Raw
 Anthony Scarpato,USA,PA,Amateur Juniors 20-23,196.6,198,,23,,,,,,,,,320,,,,,320,1,B,M,Raw
 April Versace,USA,PA,Amateur Masters 45-49,129,132,,48,,,,,,,,,80,,,,,80,1,B,F,Raw
@@ -27,12 +27,12 @@ Jennifer Junio,USA,PA,Amateur Masters 45-49,186,198,,45,,,,,,,,,140,,,,,140,1,B,
 Johnathan Hall,USA,PA,Amateur Open,241,242,,31,,,,,,,,,375,,,,,375,1,B,M,Raw
 Karen O'Brien,USA,PA,Amateur Masters 65-69,174.6,181,,65,,,,,,,,140,135,,,,,135,1,B,F,Raw
 Lauri Rudach,USA,PA,Amateur Masters 60-64,145.4,148,,61,,,,,,,,,125,,,,,125,1,B,F,Raw
-Mark Williams,USA,PA,Amateur Masters 60-64,230.8,242,,62,,,,,,,,,410,,,,,410,1,B,M,Single-ply
+Mark Williams #3,USA,PA,Amateur Masters 60-64,230.8,242,,62,,,,,,,,,410,,,,,410,1,B,M,Single-ply
 Mike Cantrell,USA,PA,Pro Masters 65-69,250.6,275,,66,,,,,,,,575,550,,,,,550,1,B,M,Unlimited
 Nick Blundi,USA,PA,Pro Submasters 33-39,217.6,220,,37,,,,,,,,,705,,,,,705,1,B,M,Unlimited
 Pamela Roney,USA,PA,Amateur Masters 50-54,111.8,114,,52,,,,,,,,,120,,,,,120,1,B,F,Raw
 Rebecca Lyne,USA,PA,Amateur Masters 40-44,173.8,181,,43,,,,,,,,,270,,,,,270,1,B,F,Multi-ply
-Robert Evans,USA,PA,Amateur Submasters 33-39,217.4,220,,37,,,,,,,,,365,,,,,365,1,B,M,Raw
+Robert Evans #2,USA,PA,Amateur Submasters 33-39,217.4,220,,37,,,,,,,,,365,,,,,365,1,B,M,Raw
 Robert Kohl,USA,PA,Amateur Submasters 33-39,162,165,,34,,,,,,,,,345,,,,,345,1,B,M,Raw
 Ryan Schwartz,USA,PA,Amateur Submasters 33-39,229,242,,34,,,,,,,,,315,,,,,315,1,B,M,Raw
 Ryanne Mctamney,USA,PA,Amateur Open,127,132,,25,,,,,,,,,95,,,,,95,1,B,F,Raw
