@@ -1030,6 +1030,10 @@ pub enum Federation {
     #[strum(to_string = "NZPF", serialize = "nzpf")]
     NZPF,
 
+    /// New Zealand Powerlifting United, WPUnited
+    #[strum(to_string = "NZPU", serialize = "nzpu")]
+    NZPU,
+
     /// Unaffiliated meets held in NZ.
     #[serde(rename = "NZ-UA")]
     #[strum(to_string = "NZ-UA", serialize = "nz-ua")]
@@ -1336,6 +1340,11 @@ pub enum Federation {
     /// the Turkish IPF affiliate.
     #[strum(to_string = "TPSSF", serialize = "tpssf")]
     TPSSF,
+
+    /// Unaffiliated meets held in Turkey.
+    #[serde(rename = "Turkey-UA")]
+    #[strum(to_string = "Turkey-UA", serialize = "turkey-ua")]
+    TurkeyUA,
 
     /// United Arab Emirates Powerlifting Association, IPF.
     ///
@@ -2259,6 +2268,7 @@ impl Federation {
             Federation::NSF => FULLY_TESTED,
             Federation::NYFC => FULLY_TESTED,
             Federation::NZPF => FULLY_TESTED,
+            Federation::NZPU => false,
             Federation::NZAWLA => FULLY_TESTED,
             Federation::NZUA => false,
             Federation::OceaniaPF => FULLY_TESTED,
@@ -2341,6 +2351,7 @@ impl Federation {
             Federation::THSPA => FULLY_TESTED,
             Federation::THSWPA => FULLY_TESTED,
             Federation::TPSSF => FULLY_TESTED,
+            Federation::TurkeyUA => false,
             Federation::UAEPL => FULLY_TESTED,
             Federation::UAEUA => false,
             Federation::UDFPF => FULLY_TESTED,
@@ -2719,6 +2730,7 @@ impl Federation {
             Federation::NSF => Some(Country::Norway),
             Federation::NYFC => Some(Country::Nepal),
             Federation::NZPF => Some(Country::NewZealand),
+            Federation::NZPU => Some(Country::NewZealand),
             Federation::NZAWLA => Some(Country::NewZealand),
             Federation::NZUA => Some(Country::NewZealand),
             Federation::OceaniaPF => None,
@@ -2794,6 +2806,7 @@ impl Federation {
             Federation::THSPA => Some(Country::USA),
             Federation::THSWPA => Some(Country::USA),
             Federation::TPSSF => Some(Country::Turkey),
+            Federation::TurkeyUA => Some(Country::Turkey),
             Federation::UAEPL => Some(Country::UAE),
             Federation::UAEUA => Some(Country::UAE),
             Federation::UDFPF => Some(Country::Ukraine),
@@ -3246,6 +3259,7 @@ impl Federation {
             Federation::NSF => Some(Federation::IPF),
             Federation::NYFC => Some(Federation::WP),
             Federation::NZPF => Some(Federation::IPF),
+            Federation::NZPU => None,
             Federation::NZAWLA => Some(Federation::IPF),
             Federation::NZUA => None,
             Federation::OceaniaPF => {
@@ -3342,6 +3356,7 @@ impl Federation {
             Federation::THSPA => None,
             Federation::THSWPA => None,
             Federation::TPSSF => Some(Federation::IPF),
+            Federation::TurkeyUA => None,
             Federation::UAEPL => Some(Federation::IPF),
             Federation::UAEUA => None,
             Federation::UDFPF => Some(Federation::WDFPF),
@@ -3813,6 +3828,7 @@ impl Federation {
             Federation::NSF => Federation::ipf_rules_on(date),
             Federation::NYFC => Federation::wp_rules_on(date),
             Federation::NZPF => Federation::ipf_rules_on(date),
+            Federation::NZPU => PointsSystem::Dots,
             Federation::NZAWLA => Federation::ipf_rules_on(date),
             Federation::NZUA => PointsSystem::Wilks,
             Federation::OceaniaPF => Federation::wp_rules_on(date),
@@ -3909,6 +3925,7 @@ impl Federation {
             Federation::THSPA => PointsSystem::Wilks,
             Federation::THSWPA => PointsSystem::Wilks,
             Federation::TPSSF => Federation::ipf_rules_on(date),
+            Federation::TurkeyUA => Federation::ipf_rules_on(date),
             Federation::UAEPL => Federation::ipf_rules_on(date),
             Federation::UAEUA => PointsSystem::Dots,
             Federation::UDFPF => PointsSystem::Wilks,

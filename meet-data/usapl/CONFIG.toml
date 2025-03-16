@@ -118,6 +118,7 @@
     xrm7 = {name="XR-M7", min=99.5, max=999, sex="Mx", equipment="Raw"}
     xrg = {name="XR-G", min=0, max=999, sex="Mx", equipment="Raw", place="G"}
     xrjv = {name="XR-JV", min=0, max=999, sex="Mx", equipment="Raw"}
+    xrv = {name="XR-V", min=0, max=999, sex="Mx", equipment="Raw"}
 
     # Unofficial divisions, Wraps Men. (USAPL hasn't agreed on a code yet.)
     mwo = {name="MW-O", min=14, max=999, sex="M", equipment="Wraps"}
@@ -449,8 +450,19 @@
     ]
 
 [weightclasses.junior_F]
+    classes = ["44","48","52","56","60","65","70","75","82.5","90","100","100+"]
+    date_range=["2025-01-01","9999-01-01"]
+    sex = "F"
+    divisions = [
+        "FR-T", "FR-T1", "FR-T2", "FR-T3", "FR-TJ", "FR-Jr",
+        "F-T", "F-T1", "F-T2", "F-T3", "F-TJ", "F-Jr",
+    "FR-JV", "F-JV", "FR-V", "F-V", "FR-HS", "F-HS", "FR-C", "F-C"
+    ]
+
+
+[weightclasses.year2024_junior_F]
     classes = ["44","48","52","56","60","67.5","75","82.5","90","100","100+"]
-    date_range=["2022-01-01","9999-01-01"]
+    date_range=["2022-01-01","2024-12-31"]
     sex = "F"
     divisions = [
         "FR-T", "FR-T1", "FR-T2", "FR-T3", "FR-TJ", "FR-Jr",
@@ -495,8 +507,15 @@
     divisions = ["MR-Y", "MR-Y1", "MR-Y2", "MR-Y3", "M-Y", "M-Y1", "M-Y2", "M-Y3"]
 
 [weightclasses.youth_F]
+    classes = ["30","35","40","44","48","52","56","60","65","70","75","82.5","90","100","100+"]
+    date_range=["2025-01-01","9999-01-01"]
+    sex = "F"
+    divisions = ["FR-Y", "FR-Y1", "FR-Y2", "FR-Y3", "F-Y", "F-Y1", "F-Y2", "F-Y3"]
+
+
+[weightclasses.year2024_youth_F]
     classes = ["30","35","40","44","48","52","56","60","67.5","75","82.5","90","100","100+"]
-    date_range=["2022-01-01","9999-01-01"]
+    date_range=["2022-01-01","2024-12-31"]
     sex = "F"
     divisions = ["FR-Y", "FR-Y1", "FR-Y2", "FR-Y3", "F-Y", "F-Y1", "F-Y2", "F-Y3"]
 
@@ -695,6 +714,25 @@
     NJ-2024-10 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
     TX-2024-48 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
     PA-2024-10 = ["ExemptWeightClassConsistency"] # No weight classes reported.
+    TX-2024-56 = ["ExemptWeightClassConsistency"] # Pro Series Finals (scored by formula)
+    MA-2024-11 = ["ExemptWeightClassConsistency", "ExemptDivision"] # Carnage at the Coluseum (scored by formula)
+
+    # 2025 exemptions
+    PA-2025-06 = ["ExemptWeightClassConsistency"] # Looks to be scored by formula
+    PA-2025-07 = ["ExemptWeightClassConsistency","ExemptDivision"] # No weight classes reported
+    GA-2025-02 = ["ExemptWeightClassConsistency","ExemptDivision"] # No weight classes reported
+    LA-2025-01 = ["ExemptWeightClassConsistency"] # No weight classes reported
+    PA-2025-02 = ["ExemptWeightClassConsistency"] # No weight classes reported
+    KS-2025-01 = ["ExemptWeightClassConsistency"] # No weight classes reported
+    NY-2025-10 =  ["ExemptWeightClassConsistency"] # No weight classes reported - scored by formula
+    NS-2025-06-F = ["ExemptWeightClassConsistency"] # scored by formula
+    NS-2025-06-B = ["ExemptWeightClassConsistency"] # scored by formula
+    NS-2025-06-E = ["ExemptWeightClassConsistency"] # scored by formula
+    IL-2025-03 = ["ExemptWeightClassConsistency"] # scored by formula
+    NS-2025-06 = ["ExemptWeightClassConsistency"] # scored by formula
+    NS-2025-06-D = ["ExemptWeightClassConsistency"] # scored by formula
+    NS-2025-06-C = ["ExemptWeightClassConsistency"] # scored by formula
+
 
     # Miscellaneous exemptions.
     AK-2014-04 = ["ExemptWeightClassConsistency"] # Unknown bodyweights and classes.
@@ -808,3 +846,28 @@
     MI-2024-11 = ["ExemptDivision"]
     AUS-2024-22 = ["ExemptDivision"]
     TN-2024-03 = ["ExemptDivision"]
+    IA-2025-01 = ["ExemptDivision"]
+    NE-2025-01 = ["ExemptDivision"]
+    IL-2025-05 = ["ExemptDivision"]
+    SC-2025-01 = ["ExemptDivision"]
+    KOR-2025-01 = ["ExemptDivision"]
+    KS-2025-03 = ["ExemptDivision"]
+    GA-2025-01 = ["ExemptDivision"]
+    WA-2025-01 = ["ExemptDivision"]
+    AR-2025-01 = ["ExemptDivision"]
+    PA-2025-05 = ["ExemptDivision"]
+    WI-2025-01 = ["ExemptDivision"] 
+    MN-2025-02 = ["ExemptDivision"]
+    IN-2025-02 = ["ExemptDivision"]
+    TX-2025-01 = ["ExemptDivision"]
+    PA-2025-04 = ["ExemptDivision"]
+    CA-2025-02 = ["ExemptDivision"]
+    CO-2025-01 = ["ExemptDivision"]
+    NY-2025-04 = ["ExemptDivision"]
+    TX-2025-09 = ["ExemptDivision"]
+    VA-2025-17 = ["ExemptDivision"]
+    HI-2025-01 = ["ExemptDivision"]
+    NC-2025-01 = ["ExemptDivision"]
+
+
+
