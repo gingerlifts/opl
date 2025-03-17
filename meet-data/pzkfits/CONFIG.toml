@@ -98,6 +98,7 @@
     2201 = ["ExemptWeightClassConsistency"]  # Reduced weightclasses for Jrs & Masters
     2202 = ["ExemptWeightClassConsistency"]  # No 47kg womens
     2204 = ["ExemptWeightClassConsistency"]  # Reduced weightclasses
+    2205 = ["ExemptWeightClassConsistency"]  # Reduced weightclasses
     2304 = ["ExemptWeightClassConsistency"]  # Reduced weightclasses for Jrs & Masters
     2305 = ["ExemptWeightClassConsistency"]  # Reduced weightclasses for Jrs & Masters
     2307 = ["ExemptWeightClassConsistency"]  # Reduced weightclasses
