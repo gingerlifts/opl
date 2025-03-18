@@ -30,7 +30,7 @@ Place,Name,BirthDate,Sex,BirthYear,Age,Country,State,Equipment,Division,Bodyweig
 1,Nicole Kegeler,,F,,,,,Raw,Bench,70.6,,,,,,,130,140,142.5,142.5,,,,,,,142.5,B
 2,Svitlana Mednikova,,F,,,,,Raw,Bench,59.3,,,,,,,75,82.5,85,85,,,,,,,85,B
 1,Malte Huneke,,M,,,,,Wraps,League 1,124,,300,330,,330,,180,190,200,200,,320,350,-360,350,,880,SBD
-2,Jakub Dusek,,M,,,,,Wraps,League 1,76.4,,255,275,-285,275,,135,-142.5,142.5,142.5,,270,282.5,-290,282.5,,700,SBD
+2,Jakub Dušek,,M,,,,,Wraps,League 1,76.4,,255,275,-285,275,,135,-142.5,142.5,142.5,,270,282.5,-290,282.5,,700,SBD
 3,Nicholas Georgallides,,M,,,,,Wraps,League 1,107.4,,-290,-290,290,290,,180,190,-192.5,190,,305,325,332.5,332.5,,812.5,SBD
 4,Patrick Bedei,,M,,,,,Wraps,League 1,96.8,,280,292.5,300,300,,162.5,167.5,-172.5,167.5,,285,300,305,305,,772.5,SBD
 5,Nikita Galenko,,M,,,,,Wraps,League 1,124.4,,290,320,-340,320,,175,190,-200,190,,280,310,320,320,,830,SBD
@@ -84,7 +84,7 @@ DQ,Tobias Senning,,M,,,,,Wraps,League 3,95.6,,-150,-155,-165,,,90,100,105,105,,1
 4,Hakan Özkurt,,M,,,,,Wraps,Prime,81.2,,295,310,-317.5,310,,175,182.5,-187.5,182.5,,295,-312.5,,295,,787.5,SBD
 5,Csaba Bajczer,,M,,,Hungary,,Wraps,Prime,96.4,,285,305,-312.5,305,,185,192.5,195,195,,335,-350,,335,,835,SBD
 6,Marvin Engel,,M,,,,,Wraps,Prime,100.1,,230,260,280,280,,205,215,-220,215,,250,-270,-270,250,,745,SBD
-7,János Rajmund Nagy,,M,,,Hungary,,Wraps,Prime,123.9,,300,-315,-,300,,190,200,-205,200,,100,150,300,300,,800,SBD
+7,János Rajmund Nagy,,M,,,Hungary,,Wraps,Prime,123.9,,300,-315,,300,,190,200,-205,200,,100,150,300,300,,800,SBD
 DQ,Oleksii Melnyk,,M,,,Ukraine,,Wraps,Prime,88.6,,-345,,,,,-195,,,,,-310,,,,,,SBD
 DQ,Gergő Benes,,M,,,Hungary,,Wraps,Prime,147.1,,-370,-370,-370,,,-185,185,200,200,,340,370,385,385,,,SBD
 1,Keamo Schultheis,,M,,,,,Raw,Bench,156,,,,,,,250,260,270,270,,,,,,,270,B
