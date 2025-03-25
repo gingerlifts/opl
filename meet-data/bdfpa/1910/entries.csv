@@ -1,7 +1,7 @@
 Place,WeightClassKg,Name,Country,BirthDate,Age,Division,BodyweightKg,Best3SquatKg,Best3BenchKg,Best3DeadliftKg,TotalKg,Event,Sex,Equipment
 1,52,Owen Merriman,UK,,22,M-JR,51.2,107.5,65,120,292.5,SBD,M,Raw
 1,60,Ben Hamson,UK,,29,M-O,59.9,160,115,172.5,447.5,SBD,M,Raw
-1,60,Samuel Jones,UK,,15,M-T1,59.6,105,72.5,152.5,330,SBD,M,Raw
+1,60,Samuel Jones #2,UK,,15,M-T1,59.6,105,72.5,152.5,330,SBD,M,Raw
 1,67.5,David Watts,UK,,28,M-O,66.7,197.5,115,250,562.5,SBD,M,Raw
 2,67.5,Iain Clarke,UK,,29,M-O,67.3,190,110,220,520,SBD,M,Raw
 3,67.5,Jordan Wilson #2,UK,,25,M-O,66.6,182.5,110,207.5,500,SBD,M,Raw
@@ -49,7 +49,7 @@ Place,WeightClassKg,Name,Country,BirthDate,Age,Division,BodyweightKg,Best3SquatK
 2,100,Liam Snusher,UK,,33,M-O,94.1,242.5,142.5,280,665,SBD,M,Raw
 3,100,Jacek Szast,UK,,37,M-O,99,215,142.5,260,617.5,SBD,M,Raw
 1,100,Steve Congreve,UK,,52,M-M3,94.8,215,140,255,610,SBD,M,Raw
-4,100,Brandon Deal,UK,,32,M-O,99.2,207.5,147.5,255,610,SBD,M,Raw
+4,100,Brandon Deal #2,UK,,32,M-O,99.2,207.5,147.5,255,610,SBD,M,Raw
 1,100,Ryan Carlyn,,,21,M-JR,95.9,210,110,280,600,SBD,M,Raw
 5,100,Liam Archer,UK,,27,M-O,99.2,215,135,240,590,SBD,M,Raw
 6,100,David Shand,UK,,29,M-O,98.2,210,145,230,585,SBD,M,Raw
