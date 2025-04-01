@@ -1,4 +1,4 @@
-﻿Name,Country,State,Division,BodyweightLbs,WeightClassLbs,BirthDate,Age,Squat1Lbs,Squat2Lbs,Squat3Lbs,Best3SquatLbs,Bench1Lbs,Bench2Lbs,Bench3Lbs,Best3BenchLbs,Deadlift1Lbs,Deadlift2Lbs,Deadlift3Lbs,Best3DeadliftLbs,TotalLbs,Place,Event,Sex,Equipment
+Name,Country,State,Division,BodyweightLbs,WeightClassLbs,BirthDate,Age,Squat1Lbs,Squat2Lbs,Squat3Lbs,Best3SquatLbs,Bench1Lbs,Bench2Lbs,Bench3Lbs,Best3BenchLbs,Deadlift1Lbs,Deadlift2Lbs,Deadlift3Lbs,Best3DeadliftLbs,TotalLbs,Place,Event,Sex,Equipment
 Melanie Gumerman,USA,OH,Amateur Masters 70-74,129.4,132,,70,,,,203.9275905,,,,88.184904,,,,259.0431555,551.15565,1,SBD,F,Wraps
 Morgan Gereg,USA,OH,Amateur Open,165,165,,27,,,,236.9969295,,,,214.9507035,,,,297.624051,749.571684,1,SBD,F,Raw
 Calen Campbell,USA,OH,Amateur Open,161.4,165,,25,,,,264.554712,,,,132.277356,,,,314.1587205,710.9907885,1,SBD,F,Wraps
@@ -16,7 +16,7 @@ Levi Taylor,USA,OH,Pro Open,235.6,242,,34,,,,567.6903195,,,,352.739616,,,,407.85
 Jaden Bryant,USA,OH,Amateur Teen 18-19,256.2,275,,18,,,,391.3205115,,,,242.508486,,,,507.063198,1140.892196,1,SBD,M,Wraps
 Daniel Osborne,USA,OH,Amateur Open,318,308+,,34,,,,363.762729,,,,264.554712,,,,440.92452,1069.241961,1,SBD,M,Raw
 Brady Lucas,USA,OH,Amateur Teen 16-17,163.8,165,,16,,,,,,,,209.439147,,,,363.762729,573.201876,1,BD,M,Raw
-Kiera Jones,USA,OH,Amateur Juniors 20-23,261.2,242+,,23,,,,,,,,170.8582515,,,,330.69339,501.5516415,1,BD,M,Raw
+Kiera Jones,USA,OH,Amateur Juniors 20-23,261.2,242+,,23,,,,,,,,170.8582515,,,,330.69339,501.5516415,1,BD,F,Raw
 Dale Howard,USA,OH,Amateur Masters 65-69,183.8,198,,68,,,,,,,,115.7426865,,,,,115.7426865,1,B,M,Raw
 Tom Mullaney,USA,OH,Amateur Masters 65-69,247.2,275,,65,,,,,,,,418.878294,,,,,418.878294,1,B,M,Raw
 Trevor Silcox,USA,OH,Amateur Juniors 20-23,181.2,181,,20,,,,,,,,,,,,485.016972,485.016972,1,D,M,Raw
