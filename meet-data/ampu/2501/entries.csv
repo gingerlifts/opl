@@ -1,5 +1,5 @@
 Name,Age,Sex,BodyweightLbs,WeightClassLbs,Division,Equipment,Squat1Lbs,Squat2Lbs,Squat3Lbs,Best3SquatLbs,Bench1Lbs,Bench2Lbs,Bench3Lbs,Best3BenchLbs,Deadlift1Lbs,Deadlift2Lbs,Deadlift3Lbs,Best3DeadliftLbs,TotalLbs,Event,Place,BirthDate
-Tyler Tallent,34,M,246.8,275,S33-39,Wraps,600,630,650,650,390,-410,,390,675,700,-710,700,1740,SBD,1,
+Tyler Tallent,34,M,246.8,260,S33-39,Wraps,600,630,650,650,390,-410,,390,675,700,-710,700,1740,SBD,1,
 Chester Potter,40,M,274.2,275,M40-44,Wraps,475,500,515,515,-315,345,-375,345,495,525,545,545,1405,SBD,1,
 Scott Morris,39,M,239.6,242,S33-39,Raw,475,500,520,520,-345,345,365,365,515,-535,-535,515,1400,SBD,1,
 Liam Moore,21,M,215.6,220,J20-23,Raw,480,510,525,525,-270,285,-300,285,530,550,-560,550,1360,SBD,1,
@@ -22,9 +22,9 @@ Brittany Holliday,31,F,268.8,242+,Open,Raw,205,215,-225,215,115,125,-135,125,205
 Alex Calderera,34,M,453.6,308+,S33-39,Raw,,,,,,,,,515,570,-600,570,570,D,1,
 Kyla Speller,23,F,112.2,114,J20-23,Raw,175,200,215,215,75,95,105,105,175,190,200,200,520,SBD,1,
 Justin Small,36,M,220,220,S33-39,Raw,,,,,-475,-475,500,500,,,,,500,B,1,
-Anthony Lynn,45,M,258.6,275,M45-49,Raw,,,,,,,,,425,465,-500,465,465,D,1,
+Anthony Lynn,45,M,258.6,260,M45-49,Raw,,,,,,,,,425,465,-500,465,465,D,1,
 Alex Calderera,34,M,453.6,308+,S33-39,Unlimited,,,,,445,-475,-475,445,,,,,445,B,1,
-Anthony Lynn,45,M,258.6,275,M45-49,Unlimited,,,,,365,390,405,405,,,,,405,B,1,
+Anthony Lynn,45,M,258.6,260,M45-49,Unlimited,,,,,365,390,405,405,,,,,405,B,1,
 Jayden Ward,13,M,232.2,242,T13-15,Raw,,,,,100,125,-145,125,135,185,245,245,370,BD,1,
 Madilyn Perry,16,F,123,123,T16-17,Raw,135,145,165,165,65,75,-90,75,135,-185,-185,135,375,SBD,1,
 Eli Smith,21,M,193.6,198,Open,Raw,,,,,,,,,225,275,-315,275,275,D,1,
