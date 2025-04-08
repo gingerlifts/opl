@@ -219,6 +219,8 @@ pub enum MetaFederation {
     AllUKTested,
     #[strum(to_string = "all-ukraine")]
     AllUkraine,
+    #[strum(to_string = "all-uruguay")]
+    AllUruguay,
     #[strum(to_string = "all-venezuela")]
     AllVenezuela,
     #[strum(to_string = "all-vietnam")]
@@ -411,6 +413,10 @@ pub enum MetaFederation {
     #[strum(to_string = "frpl")]
     FRPL,
 
+    /// FULP, but with international results also.
+    #[strum(to_string = "fulp")]
+    FULP,
+
     /// GAPLF, but with international results also.
     #[strum(to_string = "gaplf")]
     GAPLF,
@@ -566,6 +572,10 @@ pub enum MetaFederation {
     /// NZPF, but with international results also.
     #[strum(to_string = "nzpf")]
     NZPF,
+
+    /// NZPU tested
+    #[strum(to_string = "nzpu-tested")]
+    NZPUTested,
 
     /// OCWP, but with international results also.
     #[strum(to_string = "ocwp")]
@@ -940,6 +950,7 @@ impl MetaFederation {
                 entry.tested && MetaFederation::AllUK.contains(entry, meets)
             }
             MetaFederation::AllUkraine => is_from(Country::Ukraine, entry, meet),
+            MetaFederation::AllUruguay => is_from(Country::Uruguay, entry, meet),
             MetaFederation::AllUSA => is_from(Country::USA, entry, meet),
             MetaFederation::AllUSATested => {
                 entry.tested && MetaFederation::AllUSA.contains(entry, meets)
@@ -984,6 +995,7 @@ impl MetaFederation {
             }
             MetaFederation::AusPLTested => meet.federation == Federation::AusPL && entry.tested,
             MetaFederation::UKPUTested => meet.federation == Federation::UKPU && entry.tested,
+            MetaFederation::NZPUTested => meet.federation == Federation::NZPU && entry.tested,
             MetaFederation::AWPC => meet.federation == Federation::WPC && entry.tested,
             MetaFederation::BelPF => affiliation!(meet, entry, BelPF, IPF, EPF),
             MetaFederation::BP => {
@@ -1067,7 +1079,8 @@ impl MetaFederation {
             MetaFederation::FPPR => affiliation!(meet, entry, FPPR, IPF, NAPF),
             MetaFederation::FPR => affiliation!(meet, entry, FPR, IPF, EPF, AsianPF),
             MetaFederation::FRPL => affiliation!(meet, entry, FRPL, IPF, EPF),
-            MetaFederation::GAPLF => affiliation!(meet, entry, GAPLF, IPF, FESUPO, NAPF),
+            MetaFederation::FULP => affiliation!(meet, entry, FULP, IPF, FESUPO, NAPF),
+            MetaFederation::GAPLF => affiliation!(meet, entry, GAPLF, IPF, FESUPO, NAPF, CommonwealthPF),
             MetaFederation::GPCAff => {
                 meet.federation.sanctioning_body(meet.date) == Some(Federation::GPC)
             }
@@ -1154,11 +1167,11 @@ impl MetaFederation {
             MetaFederation::PA => affiliation!(meet, entry, PA, WP),
             MetaFederation::PAP => affiliation!(meet, entry, PAP, IPF, AsianPF),
             MetaFederation::PFBD => affiliation!(meet, entry, PFBD, IPF, AsianPF),
-            MetaFederation::PI => affiliation!(meet, entry, PI, IPF, AsianPF),
+            MetaFederation::PI => affiliation!(meet, entry, PI, IPF, AsianPF, CommonwealthPF),
             MetaFederation::PLSS => affiliation!(meet, entry, PLSS, IPF, EPF),
             MetaFederation::PLZS => affiliation!(meet, entry, PLZS, IPF, EPF),
             MetaFederation::PNGPF => affiliation!(meet, entry, PNGPF, IPF, ORPF),
-            MetaFederation::POSK=> affiliation!(meet, entry, POSK, IPF, AsianPF),
+            MetaFederation::POSK => affiliation!(meet, entry, POSK, IPF, AsianPF),
             MetaFederation::PS => affiliation!(meet, entry, PS, IPF, AsianPF),
             MetaFederation::PWFL => affiliation!(meet, entry, PWFL, IPF, EPF),
             MetaFederation::PZKFiTS => affiliation!(meet, entry, PZKFiTS, IPF, EPF),
@@ -1167,7 +1180,7 @@ impl MetaFederation {
             MetaFederation::SAFP => affiliation!(meet, entry, SAFP, IPF, AsianPF),
             MetaFederation::SAPF => affiliation!(meet, entry, SAPF, IPF, AfricanPF, CommonwealthPF),
             MetaFederation::ScottishPL => affiliation!(meet, entry, ScottishPL, IPF, EPF, BP),
-            MetaFederation::SLPF => affiliation!(meet, entry, SLPF, IPF, AsianPF),
+            MetaFederation::SLPF => affiliation!(meet, entry, SLPF, IPF, AsianPF, CommonwealthPF),
             MetaFederation::SSAU => {
                 affiliation!(meet, entry, SSAU, WDFPF) && meet.date.year() >= 2024
             }
