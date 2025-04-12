@@ -1,5 +1,5 @@
 Place,Name,Sex,BirthDate,Equipment,Division,BodyweightKg,WeightClassKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Best3DeadliftKg,TotalKg,Event
-1,Paola Drexter,F,,Raw,FR-O,56.1,57,100,107.5,115,115,55,60,-65,60,122.5,135,140,140,315,SBD
+1,Paola Drexler,F,,Raw,FR-O,56.1,57,100,107.5,115,115,55,60,-65,60,122.5,135,142.5,142.5,317.5,SBD
 2,Zijun Chen,F,,Raw,FR-O,57,57,50,55,60,60,-80,82.5,85,85,100,105,110,110,255,SBD
 1,Emaya Spencer,F,,Raw,FR-O,60.4,63,72.5,80,-85,80,52.5,60,-62.5,60,82.5,87.5,95,95,235,SBD
 1,Sadie Blake,F,,Raw,FR-O,67.2,69,102.5,110,-115,110,47.5,50,-52.5,50,115,120,-127.5,120,280,SBD
@@ -7,7 +7,7 @@ Place,Name,Sex,BirthDate,Equipment,Division,BodyweightKg,WeightClassKg,Squat1Kg,
 2,Mateenah Alli,F,2009-07-28,Raw,FR-O,82.9,84,137.5,140,142.5,142.5,-50,55,-57.5,55,130,135,142.5,142.5,340,SBD
 3,Shaunni Clutterbuck,F,,Raw,FR-O,82.8,84,110,117.5,-125,117.5,60,65,-70,65,130,140,-145,140,322.5,SBD
 4,Maisie Weddell,F,,Raw,FR-O,80.4,84,80,85,-92.5,85,40,-47.5,-47.5,40,100,115,122.5,122.5,247.5,SBD
-1,Jessica Hughes,F,,Raw,FR-O,163.2,84+,150,160,162.5,162.5,75,-85,-85,75,160,170,177.5,177.5,415,SBD
+1,Jessica Hughes #1,F,,Raw,FR-O,163.2,84+,150,160,162.5,162.5,75,-85,-85,75,160,170,177.5,177.5,415,SBD
 2,Helen Newell,F,,Raw,FR-O,90.9,84+,115,125,130,130,67.5,72.5,-75,72.5,130,145,152.5,152.5,355,SBD
 1,Ildiko Zahorecz,F,,Raw,FR-O,45.5,47,60,-65,-65,60,30,32.5,-35,32.5,80,82.5,-85,82.5,175,SBD
 1,Rebecca Marsh,F,,Raw,FR-O,82.6,84,112.5,-122.5,125,125,67.5,72.5,-75,72.5,137.5,147.5,155,155,352.5,SBD

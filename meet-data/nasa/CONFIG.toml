@@ -241,7 +241,7 @@
     sex = "M"
 
 [weightclasses.default_F]
-    classes = ["44", "48", "52", "56", "60", "67.5", "75", "82.5", "90", "100", "110", "90+"]
+    classes = ["44", "48", "52", "56", "60", "67.5", "75", "82.5", "90", "100", "110", "90+", "110+"]
     date_range = ["2004-01-01", "9999-01-01"]
     sex = "F"
 
@@ -282,5 +282,8 @@
 [exemptions]
     0904 = ["ExemptDivision"]  # Non-standard divisions.
     1005 = ["ExemptDivision"]  # LW, HW
+    2404 = ["ExemptDivision"] 
     1813 = ["ExemptWeightClassConsistency"]  # old Youth weightclass used
     2307 = ["ExemptDivision"] # Non-standard divisions.
+    2321 = ["ExemptWeightClassConsistency"]  # uses some other weight classes for youth
+    2401 = ["ExemptDuplicates"]  # With rawironpl/2401, false positive for one lifter, I think.

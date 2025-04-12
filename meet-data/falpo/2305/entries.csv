@@ -7,7 +7,7 @@ Place,Name,Sex,BirthDate,Age,BirthYear,Equipment,Division,BodyweightKg,WeightCla
 2,Micaela Ukota,F,,,1998,Raw,Open,53.6,57,90,97.5,107.5,107.5,40,45,50,50,100,115,-120,115,272.5,SBD,Kratos Box
 3,Melina Murat,F,,,1997,Raw,Open,54.75,57,60,70,-82.5,70,37.5,42.5,47.5,47.5,95,105,112.5,112.5,230,SBD,Kratos box
 1,Yuliana Rodriguez,F,,,2005,Raw,Sub-Juniors,55.9,57,95,105,-110,105,45,52.5,60,60,105,115,122.5,122.5,287.5,SBD,La Cueva del Vikingo
-2,Jazmin Luna,F,,,2006,Raw,Sub-Juniors,55.1,57,70,75,80,80,35,37.5,40,40,87.5,95,100,100,220,SBD,SyC Coaches
+2,Jazmín Luna,F,,,2006,Raw,Sub-Juniors,55.1,57,70,75,80,80,35,37.5,40,40,87.5,95,100,100,220,SBD,SyC Coaches
 1,Gimena Funes,F,,,1999,Raw,Open,56.4,57,,,,,57.5,62.5,-70,62.5,,,,,62.5,B,La Cueva del Vikingo
 1,Kira Yashnyk,F,,,2004,Raw,Juniors,62.8,63,100,105,-110,105,55,57.5,-60,57.5,120,130,-137.5,130,292.5,SBD,SyC Coaches
 2,Rocio Montenegro,F,,,2001,Raw,Juniors,59.5,63,-90,90,-95,90,50,55,60,60,125,-140,-140,125,275,SBD,Kloster's Gym
@@ -64,7 +64,7 @@ DQ,Ezequiel Villalba,M,,,1998,Raw,Open,82.5,83,165,-172.5,180,180,-100,,,,-200,,
 1,Roman Visca,M,,,,Raw,Masters 2,82.5,83,,,,,125,,,125,,,,,125,B,Iron Word
 1,Emanuel Rojas,M,,,,Raw,Open,77,83,,,,,105,112.5,-115,112.5,,,,,112.5,B,Toro Competición
 2,Maximiliano Rey,M,,,1989,Raw,Open,77.2,83,,,,,95,105,-110,105,,,,,105,B,La Cueva Del Vikingo
-DQ,Ulises Rodríguez,M,,,2005,Raw,Sub-Juniors,85,93,130,140,-145,140,-85,-85,-85,,-140,140,-155,140,,SBD,Kloster’s Gym
+DQ,Ulises Rodríguez #2,M,,,2005,Raw,Sub-Juniors,85,93,130,140,-145,140,-85,-85,-85,,-140,140,-155,140,,SBD,Kloster’s Gym
 1,Liam Alfonzo,M,,,2006,Raw,Sub-Juniors,88.7,93,150,165,175,175,110,120,122.5,122.5,155,175,190,190,487.5,SBD,Raido Team
 2,Novoa Federico,M,,,2005,Raw,Sub-Juniors,91.1,93,150,155,160,160,115,120,-125,120,165,185,195,195,475,SBD,PRG
 1,Diego El Hilon,M,,,2002,Raw,Juniors,91.2,93,170,-185,185,185,130,145,150,150,180,200,215,215,550,SBD,Toro Competición

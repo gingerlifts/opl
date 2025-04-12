@@ -1,5 +1,8 @@
 # Configuration for WPC-Poland.
 
+[options]
+    require_manual_disambiguation = true
+
 [divisions]
     open = {name="Open", min=0, max=999}
 
@@ -65,3 +68,7 @@
     2302 = ["ExemptWeightClassConsistency", "ExemptDivision"] #Divisions and weightclasses are all over the show
     2303 = ["ExemptWeightClassConsistency", "ExemptDivision"] #Went by placings
     2304 = ["ExemptWeightClassConsistency", "ExemptDivision"] #Went by placings
+    2401 = ["ExemptWeightClassConsistency", "ExemptDivision"] #Went by placings
+    2402 = ["ExemptWeightClassConsistency", "ExemptDivision"] #Went by placings
+    2403 = ["ExemptWeightClassConsistency", "ExemptDivision"] #Went by placings
+    2404 = ["ExemptWeightClassConsistency", "ExemptDivision"] #Went by placings

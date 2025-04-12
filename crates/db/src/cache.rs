@@ -200,22 +200,40 @@ pub struct StaticCache {
 
     /// Precalculated map of Lifter Username to Lifter ID.
     pub username_map: FxHashMap<CompactString, u32>,
+
+    /// Precalculated table of EntryIDs sorted by their underlying MeetID.
+    ///
+    /// This facilitates a quick binary search lookup for all entries under a given MeetID.
+    pub entry_ids_sorted_by_meet_id: Vec<u32>,
 }
 
 impl StaticCache {
     pub fn new(lifters: &[Lifter], meets: &[Meet], entries: &[Entry]) -> StaticCache {
+        // Calculate the map from Username to ID.
         let mut username_map = FxHashMap::with_hasher(FxBuildHasher::default());
         for (i, lifter) in lifters.iter().enumerate() {
             let cloned = CompactString::from(lifter.username.as_str());
             username_map.insert(cloned, i as u32);
         }
+        username_map.shrink_to_fit();
 
+        // Calculate Entry IDs sorted by Meet ID, for quick entries-in-meet lookup.
+        let mut entry_ids_sorted_by_meet_id: Vec<u32> = Vec::with_capacity(entries.len());
+        for i in 0..entries.len() {
+            entry_ids_sorted_by_meet_id.push(i as u32);
+        }
+        entry_ids_sorted_by_meet_id
+            .sort_unstable_by_key(|entry_id| entries[*entry_id as usize].meet_id);
+        entry_ids_sorted_by_meet_id.shrink_to_fit();
+
+        // Calculate the rankings and records caches.
         let loglin = LogLinearTimeCache::new(meets, entries);
 
         StaticCache {
             constant_time: ConstantTimeCache::new(&loglin, meets, entries),
             log_linear_time: loglin,
             username_map,
+            entry_ids_sorted_by_meet_id,
         }
     }
 }
@@ -318,6 +336,7 @@ pub struct LogLinearTimeCache {
     /// List of all non-DQ Female entry indices by LifterID.
     pub female: NonSortedNonUnique,
 
+    pub year2025: NonSortedNonUnique,
     pub year2024: NonSortedNonUnique,
     pub year2023: NonSortedNonUnique,
     pub year2022: NonSortedNonUnique,
@@ -365,6 +384,9 @@ impl LogLinearTimeCache {
             male: Self::filter_entries(entries, meets, |e| e.sex == Sex::M),
             female: Self::filter_entries(entries, meets, |e| e.sex == Sex::F),
 
+            year2025: Self::filter_entries(entries, meets, |e| {
+                meets[e.meet_id as usize].date.year() == 2025
+            }),
             year2024: Self::filter_entries(entries, meets, |e| {
                 meets[e.meet_id as usize].date.year() == 2024
             }),
@@ -401,6 +423,7 @@ impl LogLinearTimeCache {
     /// Looks up a year cache by integer.
     pub fn year_cache(&self, year: u32) -> Option<&NonSortedNonUnique> {
         match year {
+            2025 => Some(&self.year2025),
             2024 => Some(&self.year2024),
             2023 => Some(&self.year2023),
             2022 => Some(&self.year2022),

@@ -16,7 +16,7 @@ Place,Name,Division,Equipment,Event,BirthDate,BirthYear,Sex,BodyweightKg,WeightC
 1,Thomas Houpert,Seniors,Raw,B,,1990,M,85.2,93,180,192.5,-197.5,192.5,192.5
 2,Sébastien Guerin,Seniors,Raw,B,,1987,M,88.7,93,150,157.5,-162.5,157.5,157.5
 3,Alexandre Saingery,Seniors,Raw,B,,1988,M,92.95,93,135,140,-145,140,140
-1,Théophile Lé,Seniors,Raw,B,,1991,M,96.35,105,185,,,185,185
+1,Théophile Lê,Seniors,Raw,B,,1991,M,96.35,105,185,,,185,185
 1,Eric Daoud,Masters 1,Raw,B,,1977,M,73.4,74,125,135,145,145,145
 2,Michel Anclin,Masters 1,Raw,B,,1974,M,83.1,93,110,120,-130,120,120
 3,Nicolas Fricker,Masters 1,Raw,B,,1981,M,89.25,93,-102.5,102.5,105,105,105
@@ -24,7 +24,7 @@ Place,Name,Division,Equipment,Event,BirthDate,BirthYear,Sex,BodyweightKg,WeightC
 2,Philippe Paquin,Masters 1,Raw,B,,1980,M,102.6,105,172.5,177.5,185,185,185
 1,Grégory Thomas,Masters 1,Raw,B,,1979,M,104.5,105,177.5,185,187.5,187.5,187.5
 1,Laurent Legardeur,Masters 1,Raw,B,,1980,M,114.5,120,150,157.5,160,160,160
-1,David Hernandez,Masters 1,Raw,B,,1981,M,144.3,120+,200,,,200,200
+1,David Hernandez #1,Masters 1,Raw,B,,1981,M,144.3,120+,200,,,200,200
 1,Thierry Graff,Masters 2,Raw,B,,1965,M,64.85,66,95,-97.5,97.5,97.5,97.5
 1,Alphonse Cucuzella,Masters 2,Raw,B,,1966,M,73.1,74,110,120,130,130,130
 DQ,Jean-Jacques Martial Micro,Masters 2,Raw,B,,1968,M,82.35,83,-115,-115,,,

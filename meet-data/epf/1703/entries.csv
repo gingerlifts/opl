@@ -52,7 +52,7 @@ DQ,Martin Lange,1987,Germany,104.8,-350,-350,-360,,,,,,,,,,,105,Open,Single-ply,
 4,Viktor Samúelsson,1993,Iceland,119.66,365,375,-385,375,-305,-305,305,305,305,317.5,-327.5,317.5,997.5,120,Open,Single-ply,M,SBD
 5,Dominik Pahl,1992,Germany,117.52,-360,372.5,380,380,260,265,-270,265,290,302.5,-320,302.5,947.5,120,Open,Single-ply,M,SBD
 6,Sorin Cazacu,1973,Romania,119,355,370,-375,370,270,282.5,-290,282.5,255,-265,,255,907.5,120,Open,Single-ply,M,SBD
-7,Jack Cook,1989,UK,106.4,-300,-300,300,300,215,222.5,-227.5,222.5,300,320,-325,320,842.5,120,Open,Single-ply,M,SBD
+7,Jack Cook #1,1989,UK,106.4,-300,-300,300,300,215,222.5,-227.5,222.5,300,320,-325,320,842.5,120,Open,Single-ply,M,SBD
 DQ,Ryszard Szymoniak,1983,Poland,119.98,-365,-365,-365,,-270,-275,-280,,300,-317.5,-317.5,300,,120,Open,Single-ply,M,SBD
 1,Volodymyr Svistunov,1987,Ukraine,167.26,425,445,-460,445,345,355,362.5,362.5,320,340,-352.5,340,1147.5,120+,Open,Single-ply,M,SBD
 2,Hans Magne Bårtvedt,1983,Norway,169.25,-400,-400,400,400,-330,-330,330,330,330,340,345,345,1075,120+,Open,Single-ply,M,SBD
@@ -60,7 +60,7 @@ DQ,Ryszard Szymoniak,1983,Poland,119.98,-365,-365,-365,,-270,-275,-280,,300,-317
 4,Kenneth Sandvik,1975,Finland,140.07,370,385,392.5,392.5,332.5,345,355,355,275,290,297.5,297.5,1045,120+,Open,Single-ply,M,SBD
 5,Róbert Valach,1992,Slovakia,140.8,400,-410,,400,275,285,290,290,330,350,-367.5,350,1040,120+,Open,Single-ply,M,SBD
 DQ,Ranbir Singh Sahota,1983,UK,128.34,-360,-360,-360,,210,220,-235,220,290,310,-330,310,,120+,Open,Single-ply,M,SBD
-DQ,Florin Lupas Ionut,1989,Romania,131.12,-355,-375,-375,,282.5,300,-312.5,300,-300,-300,,,,120+,Open,Single-ply,M,SBD
+DQ,Ionuț Florin Lupas,1989,Romania,131.12,-355,-375,-375,,282.5,300,-312.5,300,-300,-300,,,,120+,Open,Single-ply,M,SBD
 DQ,Júlían J.K. Jóhannsson,1993,Iceland,167.51,385,-402.5,402.5,402.5,-305,-305,-305,,340,-375,-375,340,,120+,Open,Single-ply,M,SBD
 1,Valeriy Prokopyev,2001,Russia,52.89,150,170,185,185,100,-105,110,110,150,-170,-177.5,150,445,53,Sub-Juniors,Single-ply,M,SBD
 1,Jakub Jędrzejewski,2001,Poland,58.7,-140,-140,140,140,115,130,135,135,150,-160,-162.5,150,425,59,Sub-Juniors,Single-ply,M,SBD
@@ -95,7 +95,7 @@ DQ,Júlían J.K. Jóhannsson,1993,Iceland,167.51,385,-402.5,402.5,402.5,-305,-30
 3,Dmitry Chubarov,1996,Russia,66,242.5,-247.5,-247.5,242.5,150,157.5,-160,157.5,240,-252.5,-262.5,240,640,66,Juniors,Single-ply,M,SBD
 4,Gheorghe Moise,1995,Romania,64.15,245,-252.5,-252.5,245,140,-147.5,152.5,152.5,210,217.5,,217.5,615,66,Juniors,Single-ply,M,SBD
 5,Tautvydas Variakojis,1998,Lithuania,65.3,180,-185,,180,130,137.5,-147.5,137.5,210,222.5,232.5,232.5,550,66,Juniors,Single-ply,M,SBD
-1,Alexander Eriksson,1994,Sweden,73.78,290,-305,305,305,-215,215,-225,215,265,280,-292.5,280,800,74,Juniors,Single-ply,M,SBD
+1,Alexander Eriksson #1,1994,Sweden,73.78,290,-305,305,305,-215,215,-225,215,265,280,-292.5,280,800,74,Juniors,Single-ply,M,SBD
 2,Vladislav Leontyev,1994,Russia,73.7,285,-295,300,300,182.5,190,-197.5,190,255,265,-280,265,755,74,Juniors,Single-ply,M,SBD
 3,Vladislav Chornyi,1997,Ukraine,73.64,285,-305,-305,285,157.5,162.5,165,165,255,270,-285,270,720,74,Juniors,Single-ply,M,SBD
 4,Laurentiu Avram,1995,Romania,73.62,220,-232.5,232.5,232.5,167.5,-177.5,-182.5,167.5,215,227.5,235,235,635,74,Juniors,Single-ply,M,SBD
@@ -121,7 +121,7 @@ DQ,Júlían J.K. Jóhannsson,1993,Iceland,167.51,385,-402.5,402.5,402.5,-305,-30
 4,Denis Kildeev,1995,Russia,104.04,310,320,330,330,-240,240,245,245,-270,282.5,-302.5,282.5,857.5,105,Juniors,Single-ply,M,SBD
 5,Alexandru Cazacu,1997,Romania,102.13,250,275,-285,275,165,175,180,180,200,220,235,235,690,105,Juniors,Single-ply,M,SBD
 1,Oleksandr Tytarenko,1995,Ukraine,117.43,365,375,382.5,382.5,235,245,252.5,252.5,285,300,-312.5,300,935,120,Juniors,Single-ply,M,SBD
-2,Jack Johnson,1998,UK,119.11,300,315,327.5,327.5,250,-260,260,260,292.5,312.5,320,320,907.5,120,Juniors,Single-ply,M,SBD
+2,Jack Johnson #1,1998,UK,119.11,300,315,327.5,327.5,250,-260,260,260,292.5,312.5,320,320,907.5,120,Juniors,Single-ply,M,SBD
 3,Julian Sagøy,1997,Norway,119.3,305,317.5,327.5,327.5,-237.5,237.5,-242.5,237.5,-310,310,320,320,885,120,Juniors,Single-ply,M,SBD
 4,Lukas Skrib,1994,Slovakia,111.58,280,305,317.5,317.5,-275,275,-290,275,250,265,-282.5,265,857.5,120,Juniors,Single-ply,M,SBD
 5,Henrik Jensvold,1994,Norway,117.78,330,-342.5,-342.5,330,-242.5,-242.5,242.5,242.5,270,282.5,-312.5,282.5,855,120,Juniors,Single-ply,M,SBD

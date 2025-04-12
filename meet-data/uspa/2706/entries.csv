@@ -14,10 +14,10 @@ Place,Name,State,WeightClassKg,BodyweightKg,BirthDate,Age,Squat1Kg,Squat2Kg,Squa
 1,Nefertiti Borders,MA,90,89.9,,38,107.5,120,130,130,57.5,65,70,70,130,137.5,147.5,147.5,347.5,,SBD,Raw,F,Submasters 35-39,Yes
 1,Deborah Lebl,MA,75,72.7,,40,122.5,125,127.5,127.5,57.5,-60,60,60,135,137.5,138,138,325.5,,SBD,Raw,F,Masters 40-44,Yes
 2,Shay Donald,MA,75,69.8,,41,97.5,105,-110,105,60,65,67.5,67.5,122.5,132.5,137.5,137.5,310,,SBD,Raw,F,Masters 40-44,Yes
-1,Linda Russo,MA,75,71.5,,74,62.5,65,70,70,32.5,-37.5,-37.5,32.5,95,-100,-100,95,197.5,,SBD,Wraps,F,Open,Yes
+1,Linda Russo #1,MA,75,71.5,,74,62.5,65,70,70,32.5,-37.5,-37.5,32.5,95,-100,-100,95,197.5,,SBD,Wraps,F,Open,Yes
 1,Monique Meeks,MA,110+,117.8,,31,120,-130,130,130,52.5,57.5,65,65,125,132.5,-142.5,132.5,327.5,,SBD,Wraps,F,Open,Yes
 1,Jelissa Aponte,MA,110,110,,37,112.5,120,125,125,55,60,-67.5,60,127.5,137.5,147.5,147.5,332.5,,SBD,Wraps,F,Submasters 35-39,Yes
-1,Linda Russo,MA,75,71.5,,74,62.5,65,70,70,32.5,-37.5,-37.5,32.5,95,-100,-100,95,197.5,,SBD,Wraps,F,Masters 70-74,Yes
+1,Linda Russo #1,MA,75,71.5,,74,62.5,65,70,70,32.5,-37.5,-37.5,32.5,95,-100,-100,95,197.5,,SBD,Wraps,F,Masters 70-74,Yes
 1,Zenaida Desiderio,MA,90,87,,42,-97.5,97.5,105,105,57.5,62.5,-70,62.5,115,-130,130,130,297.5,,SBD,Wraps,F,Masters 40-44,Yes
 1,Deborah Lebl,MA,75,72.7,,40,,,,,57.5,-60,60,60,,,,,60,,B,Raw,F,Open,Yes
 1,Deborah Lebl,MA,75,72.7,,40,,,,,57.5,-60,60,60,,,,,60,,B,Raw,F,Masters 40-44,Yes
@@ -32,7 +32,7 @@ Place,Name,State,WeightClassKg,BodyweightKg,BirthDate,Age,Squat1Kg,Squat2Kg,Squa
 1,Francesco Agostino,MA,82.5,79.8,,19,130,147.5,155,155,-67.5,75,85,85,165,182.5,192.5,192.5,432.5,165,SBD,Raw,M,Juniors 18-19,Yes
 1,Keith Ricci,MA,90,89.5,,17,210,227.5,-237.5,227.5,140,147.5,-157.5,147.5,245,262.5,-275,262.5,637.5,,SBD,Raw,M,Juniors 16-17,Yes
 2,Grant Jones,MA,90,89.1,,17,235,-250,,235,135,140,-145,140,-242.5,247.5,260,260,635,,SBD,Raw,M,Juniors 16-17,Yes
-1,Christian Lewis,MA,90,87.5,,19,165,185,192.5,192.5,115,125,-132.5,125,180,200,210,210,527.5,200,SBD,Raw,M,Juniors 18-19,Yes
+1,Christian Lewis #1,MA,90,87.5,,19,165,185,192.5,192.5,115,125,-132.5,125,180,200,210,210,527.5,200,SBD,Raw,M,Juniors 18-19,Yes
 1,Zachary St Hilaire,NH,90,86,,21,207.5,217.5,220,220,107.5,122.5,127.5,127.5,255,272.5,282.5,282.5,630,,SBD,Raw,M,Juniors 20-23,Yes
 2,Johnpaul Caburian,CT,90,84.9,,23,195,202.5,207.5,207.5,115,-120,120,120,237.5,245,250,250,577.5,,SBD,Raw,M,Juniors 20-23,Yes
 1,Mike Delmore,NH,100,93.7,,21,170,190,200,200,122.5,132.5,-137.5,132.5,192.5,212.5,227.5,227.5,560,,SBD,Raw,M,Juniors 20-23,Yes

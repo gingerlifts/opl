@@ -27,7 +27,7 @@ Place,Name,Sex,BirthDate,BirthYear,Equipment,Division,Country,BodyweightKg,Weigh
 9,Stijn Schoonhoff,M,,1999,Raw,Juniors,Netherlands,81.58,83,192.5,202.5,210,210,120,127.5,-130,127.5,222.5,232.5,240,240,577.5,SBD
 10,Twan Damhuis,M,,1999,Raw,Juniors,Netherlands,80.24,83,180,190,195,195,107.5,115,120,120,-220,220,232.5,232.5,547.5,SBD
 11,Kevin Duijkers,M,,2002,Raw,Juniors,Netherlands,80.14,83,185,200,-207.5,200,107.5,112.5,115,115,195,207.5,220,220,535,SBD
-12,Bram Verhagen,M,,2001,Raw,Juniors,Netherlands,81.64,83,175,-185,-185,175,120,125,-130,125,-235,-235,235,235,535,SBD
+12,Bram Verhagen #1,M,,2001,Raw,Juniors,Netherlands,81.64,83,175,-185,-185,175,120,125,-130,125,-235,-235,235,235,535,SBD
 13,Julius van Hulst,M,,2001,Raw,Juniors,Netherlands,80.8,83,160,170,175,175,100,105,-110,105,225,-240,250,250,530,SBD
 14,Roy Brouwer,M,,2003,Raw,Juniors,Netherlands,80.86,83,155,165,175,175,110,-117.5,125,125,195,207.5,220,220,520,SBD
 15,Jesse ten Voorde,M,,2002,Raw,Juniors,Netherlands,81.54,83,190,192.5,-210,192.5,85,92.5,-95,92.5,225,232.5,-235,232.5,517.5,SBD
@@ -45,7 +45,7 @@ Place,Name,Sex,BirthDate,BirthYear,Equipment,Division,Country,BodyweightKg,Weigh
 1,John Wortel,M,,2000,Raw,Juniors,Netherlands,91.90,93,247.5,260,-265,260,167.5,175,177.5,177.5,275,285,292.5,292.5,730,SBD
 2,Job Lucas,M,,1999,Raw,Juniors,Netherlands,91.52,93,235,250,260,260,155,165,-175,165,255,265,275,275,700,SBD
 3,Nuri Hagen,M,,2001,Raw,Juniors,Netherlands,89.90,93,210,220,227.5,227.5,145,152.5,155,155,290,308,-317.5,308,690.5,SBD
-4,Philip Merino,M,,2001,Raw,Juniors,Netherlands,90.16,93,220,232.5,240,240,152.5,162.5,-172.5,162.5,245,260,270,270,672.5,SBD
+4,Philip Merino Sanchez,M,,2001,Raw,Juniors,Netherlands,90.16,93,220,232.5,240,240,152.5,162.5,-172.5,162.5,245,260,270,270,672.5,SBD
 5,Wensley Gajadien,M,,2000,Raw,Juniors,Netherlands,88.72,93,230,242.5,247.5,247.5,132.5,137.5,140,140,260,270,-285,270,657.5,SBD
 6,Peter Zuiderhof,M,,2000,Raw,Juniors,Netherlands,90.42,93,205,212.5,215,215,155,160,-167.5,160,225,240,255,255,630,SBD
 7,Niek Bronsvoort,M,,1999,Raw,Juniors,Netherlands,91.36,93,202.5,207.5,215,215,140,145,147.5,147.5,245,257.5,267.5,267.5,630,SBD

@@ -12,7 +12,7 @@ Place,Name,BirthYear,Country,BodyweightKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchK
 6,Aaron Gideon,1980,UK,59.1,137.5,142.5,-147.5,142.5,142.5,60,Open,B,M,Single-ply
 7,P. Abraham Binu,1966,India,56.4,80,-87.5,,80,80,60,Open,B,M,Single-ply
 1,Toshihiko Noda,1979,Japan,66.6,-215,215,,215,215,67.5,Open,B,M,Single-ply
-2,Joseph Smith,1976,USA,67.2,205,207.5,-217.5,207.5,207.5,67.5,Open,B,M,Single-ply
+2,Joseph Smith #2,1976,USA,67.2,205,207.5,-217.5,207.5,207.5,67.5,Open,B,M,Single-ply
 3,Oleg Butenko,1983,Kazakhstan,66.4,190,-205,-215,190,190,67.5,Open,B,M,Single-ply
 4,Ashok Chaktavorty,1961,India,64.4,-115,115,-125,115,115,67.5,Open,B,M,Single-ply
 1,Michael Hara,1960,USA,74.6,-232.5,232.5,-257.5,232.5,232.5,75,Open,B,M,Single-ply
@@ -75,7 +75,7 @@ DQ,Markus Karner,1970,Austria,117.6,-290,-290,-290,,,125,Open,B,M,Single-ply
 7,Daisuke Midote,1972,Japan,137.9,300,-310,-312.5,300,300,125+,Open,B,M,Single-ply
 8,Alastair McColl,1981,Norway,136.4,-297.5,297.5,-307.5,297.5,297.5,125+,Open,B,M,Single-ply
 9,Daniel Gaudreau,1960,USA,162.1,-297.5,297.5,-317.5,297.5,297.5,125+,Open,B,M,Single-ply
-10,Nathan Baxter,1977,Australia,167.5,290,-305,-317.5,290,290,125+,Open,B,M,Single-ply
+10,Nathan Baxter #1,1977,Australia,167.5,290,-305,-317.5,290,290,125+,Open,B,M,Single-ply
 11,Frank Janse van Rensburg,1980,South Africa,130,-220,220,235,235,235,125+,Open,B,M,Single-ply
 DQ,Jacob Stegelman,1980,Denmark,138,-310,-310,-312.5,,,125+,Open,B,M,Single-ply
 1,Justyna Kozdryk,1980,Poland,45.8,115,120,130,130,130,48,Open,B,F,Single-ply

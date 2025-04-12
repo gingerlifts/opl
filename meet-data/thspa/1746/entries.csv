@@ -1,5 +1,5 @@
 Division,WeightClassKg,Place,Name,Team,BodyweightKg,Best3SquatKg,Best3BenchKg,Best3DeadliftKg,TotalKg,Equipment,Event,Sex
-Boys,51.71,1,Carlos Reynoso,McKinney Boyd,51.12,124.74,68.04,142.88,335.66,Single-ply,SBD,M
+Boys,51.71,1,Carlos Reynoso #1,McKinney Boyd,51.12,124.74,68.04,142.88,335.66,Single-ply,SBD,M
 Boys,51.71,2,Dru Benn,Little Elm,51.62,113.4,65.77,111.13,290.3,Single-ply,SBD,M
 Boys,51.71,3,Ricky Lopez,Frisco Centennial,46.08,108.86,56.7,117.93,283.5,Single-ply,SBD,M
 Boys,51.71,4,Matt Howard #2,Celina,43.36,65.77,34.02,83.91,183.7,Single-ply,SBD,M
@@ -14,7 +14,7 @@ Boys,59.87,1,Erik Torres,Celina,59.51,161.03,106.59,167.83,435.45,Single-ply,SBD
 Boys,67.13,2,Grant Carter,Sanger,60.1,158.76,97.52,163.29,419.57,Single-ply,SBD,M
 Boys,59.87,3,Kolby Dodson,Frisco Centennial,57.79,111.13,88.45,140.61,340.19,Single-ply,SBD,M
 Boys,59.87,4,Michael Brown #8,Lancaster,57.83,129.27,70.31,133.81,333.39,Single-ply,SBD,M
-Boys,67.13,5,Theo Serrano,Quinlan Ford,60.06,113.4,68.04,142.88,324.32,Single-ply,SBD,M
+Boys,67.13,5,Theo Serrano #2,Quinlan Ford,60.06,113.4,68.04,142.88,324.32,Single-ply,SBD,M
 Boys,59.87,6,Carl Harvey,Frisco Centennial,57.88,97.52,74.84,138.35,310.71,Single-ply,SBD,M
 Boys,59.87,7,Kole Bickerstaff,Sherman,57.88,90.72,49.9,113.4,254.01,Single-ply,SBD,M
 Boys,59.87,8,Alex Cueva,Prosper,58.97,83.91,65.77,99.79,249.48,Single-ply,SBD,M
@@ -112,7 +112,7 @@ Boys,89.81,14,A Heath,Commerce,84.01,142.88,104.33,163.29,410.5,Single-ply,SBD,M
 Boys,99.79,15,Nick Barona,Frisco Centennial,89.99,158.76,102.06,136.08,396.89,Single-ply,SBD,M
 Boys,99.79,16,Ian Mauldin,Leonard,89.99,145.15,90.72,158.76,394.63,Single-ply,SBD,M
 Boys,89.81,17,John Polus,McKinney Boyd,87.91,158.76,90.72,136.08,385.55,Single-ply,SBD,M
-Boys,89.81,18,Devin Gardner,Carrollton Ranchview,87.54,142.88,61.23,167.83,371.95,Single-ply,SBD,M
+Boys,89.81,18,Devin Gardner #1,Carrollton Ranchview,87.54,142.88,61.23,167.83,371.95,Single-ply,SBD,M
 Boys,89.81,19,Billy Harokopus,McKinney Boyd,84.46,136.08,83.91,149.69,369.68,Single-ply,SBD,M
 Boys,99.79,20,Billy Pritchett,Quinlan Ford,90.04,142.88,68.04,151.95,362.87,Single-ply,SBD,M
 Boys,89.81,21,Micheal Carpin,Frisco Heritage,89.72,127.01,97.52,124.74,349.27,Single-ply,SBD,M
@@ -141,7 +141,7 @@ Boys,99.79,14,D Mauldin,Commerce,96.34,161.03,113.4,181.44,455.86,Single-ply,SBD
 Boys,99.79,15,Grayson Briney,Sanger,93.89,188.24,92.99,165.56,446.79,Single-ply,SBD,M
 Boys,99.79,16,Alec Comerford,Lucas Lovejoy,98.88,172.37,106.59,149.69,428.64,Single-ply,SBD,M
 Boys,99.79,17,Wade Lewis,Northwest Nelson,91.44,158.76,104.33,158.76,421.84,Single-ply,SBD,M
-Boys,99.79,18,Juan Martinez,Leonard,90.36,158.76,99.79,151.95,410.5,Single-ply,SBD,M
+Boys,99.79,18,Juan Martinez #21,Leonard,90.36,158.76,99.79,151.95,410.5,Single-ply,SBD,M
 Boys,99.79,19,Cole Downing,Lucas Lovejoy,91.17,158.76,95.25,149.69,403.7,Single-ply,SBD,M
 Boys,99.79,20,Davis Shatto,Frisco Heritage,98.97,140.61,104.33,156.49,401.43,Single-ply,SBD,M
 Boys,99.79,21,Davies,Carrollton Creekview,98.25,147.42,83.91,165.56,396.89,Single-ply,SBD,M
@@ -149,7 +149,7 @@ Boys,99.79,22,Austin Bertschi,Frisco Heritage,95.53,140.61,83.91,163.29,387.82,S
 Boys,99.79,23,Cj Armijo,Celina,94.53,124.74,102.06,145.15,371.95,Single-ply,SBD,M
 Boys,99.79,24,Andrew Taylor,Caddo Mills,93.53,117.93,92.99,136.08,347,Single-ply,SBD,M
 Boys,99.79,25,Carlos Montoya,Whitesboro,90.54,122.47,68.04,115.67,306.17,Single-ply,SBD,M
-Boys,99.79,26,Daniel Sánchez,Quinlan Ford,95.44,102.06,61.23,131.54,294.84,Single-ply,SBD,M
+Boys,99.79,26,Daniel Sánchez #6,Quinlan Ford,95.44,102.06,61.23,131.54,294.84,Single-ply,SBD,M
 Boys,99.79,27,Parker Parker,Carrollton Creekview,93.62,102.06,65.77,124.74,292.57,Single-ply,SBD,M
 Boys,99.79,28,Ky'Lon Counts,Carrollton Ranchview,99.79,120.2,81.65,,201.85,Single-ply,SB,M
 Boys,99.79,DQ,Austin Kocian,Terrell,93.8,174.63,102.06,183.7,,Single-ply,SBD,M

@@ -12,7 +12,7 @@ Place,Name,BirthYear,WeightClassKg,BodyweightKg,Country,Bench1Kg,Bench2Kg,Bench3
 3,Susi Cunat,1959,60,59.6,Austria,-67.5,67.5,72.5,72.5,72.5,F,Masters 1,B,Single-ply
 1,Christian DiPrata,1957,67.5,61.7,France,82.5,85,87.5,87.5,87.5,F,Masters 1,B,Single-ply
 2,Gisela Witte,1958,67.5,65.4,Germany,75,80,87.5,87.5,87.5,F,Masters 1,B,Single-ply
-3,Marie-Christine Liege,1955,67.5,63.2,France,70,75,77.5,77.5,77.5,F,Masters 1,B,Single-ply
+3,Marie-Christine Liège,1955,67.5,63.2,France,70,75,77.5,77.5,77.5,F,Masters 1,B,Single-ply
 4,Tonia Strik,1950,67.5,61.2,Netherlands,70,75,-80,75,75,F,Masters 1,B,Single-ply
 1,Mariet Spronk,1955,75,68.5,Netherlands,90,95,-97.5,95,95,F,Masters 1,B,Single-ply
 2,Ingeborg Hagge,1952,75,72.4,Germany,-85,85,-90,85,85,F,Masters 1,B,Single-ply
@@ -46,7 +46,7 @@ Place,Name,BirthYear,WeightClassKg,BodyweightKg,Country,Bench1Kg,Bench2Kg,Bench3
 DQ,Daniel DiPrima,1958,67.5,67.1,France,-140,-145,-145,,,M,Masters 1,B,Single-ply
 1,Didier Compain,1959,75,74.7,France,190,195,-200,195,195,M,Masters 1,B,Single-ply
 2,Raymond Fixemer,1958,75,71.5,Luxembourg,130,-135,135,135,135,M,Masters 1,B,Single-ply
-3,Dr.Jozsef Kapor,1951,75,70.4,Hungary,130,-140,-140,130,130,M,Masters 1,B,Single-ply
+3,József Kapor,1951,75,70.4,Hungary,130,-140,-140,130,130,M,Masters 1,B,Single-ply
 1,Arthur Hirner,1957,82.5,81.8,Germany,187.5,192.5,-200,192.5,192.5,M,Masters 1,B,Single-ply
 2,Peter Sundmann,1956,82.5,80.8,Finland,-185,190,-197.5,190,190,M,Masters 1,B,Single-ply
 3,Paul Smith #10,1956,82.5,79.4,Netherlands,185,-190,-190,185,185,M,Masters 1,B,Single-ply

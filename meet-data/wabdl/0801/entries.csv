@@ -47,7 +47,7 @@ Pradeep Tandan,M,B,Open,110,Single-ply,,India,220,,,,220,9
 Carlton James,M,B,Open,110,Single-ply,TX,USA,210,,,,210,10
 Scott Hoekstra,M,B,Open,117.5,Single-ply,CA,USA,262.5,,,,262.5,1
 Joey Murphy,M,B,Open,117.5,Single-ply,GA,USA,257.5,,,,257.5,2
-Joshua Carter,M,B,Open,117.5,Single-ply,MT,USA,240,,,,240,3
+Joshua Carter #1,M,B,Open,117.5,Single-ply,MT,USA,240,,,,240,3
 Colin Keohuloa,M,B,Open,117.5,Single-ply,HI,USA,165,,,,165,4
 Daniel Reeves,M,B,Open,117.5,Single-ply,AZ,USA,,,,,,DQ
 Jussi Tuomainen,M,B,Open,117.5,Single-ply,,Finland,,,,,,DQ
@@ -70,9 +70,9 @@ Jeff Peshek,M,B,Open,140,Single-ply,OH,USA,,,,,,DQ
 Jani Murtomäki,M,B,Open,140+,Single-ply,,Finland,365,,,,365,1
 Scott Wesley Jordan,M,B,Open,140+,Single-ply,AZ,USA,320,,,,320,2
 Jeffrey Place,M,B,Open,140+,Single-ply,OR,USA,295,,,,295,3
-James Greene,M,B,Open,140+,Single-ply,MT,USA,200,,,,200,4
+James Greene #1,M,B,Open,140+,Single-ply,MT,USA,200,,,,200,4
 Chane Cline,M,B,Open,140+,Single-ply,OH,USA,,,,,,DQ
-Dave O' Neill,M,B,Open,140+,Single-ply,WA,USA,,,,,,DQ
+Dave O'Neill,M,B,Open,140+,Single-ply,WA,USA,,,,,,DQ
 Nick Lenhart,M,B,Class 1,67.5,Single-ply,UT,USA,170,,,,170,1
 Michael DeSimone,M,B,Class 1,67.5,Single-ply,NY,USA,170,,,,170,2
 Eric Nahorniak,M,B,Class 1,67.5,Single-ply,WA,USA,162.5,,,,162.5,3
@@ -271,7 +271,7 @@ Scott Hoekstra,M,B,Masters 40-46,117.5,Single-ply,CA,USA,262.5,,,,262.5,2
 Tajinder Singh,M,B,Masters 40-46,117.5,Single-ply,,India,170,,,,170,3
 Eric Doublin,M,B,Masters 40-46,125,Single-ply,TX,USA,307.5,,,,307.5,1
 Patrick Holloway,M,B,Masters 40-46,125,Single-ply,AZ,USA,305,,,,305,2
-Robert Lincoln,M,B,Masters 40-46,125,Single-ply,CA,USA,305,,,,305,3
+Robert Lincoln #1,M,B,Masters 40-46,125,Single-ply,CA,USA,305,,,,305,3
 Gary Gulseth,M,B,Masters 40-46,125,Single-ply,WI,USA,272.5,,,,272.5,4
 Göran Rosén,M,B,Masters 40-46,125,Single-ply,,Sweden,270,,,,270,5
 Eddie Stockbridge,M,B,Masters 40-46,125,Single-ply,CA,USA,267.5,,,,267.5,6
@@ -298,7 +298,7 @@ David Brekke,M,B,Masters 47-53,82.5,Single-ply,CA,USA,135,,,,135,8
 Dale Smith #2,M,B,Masters 47-53,82.5,Single-ply,WI,USA,90,,,,90,10
 Mike Berteaux,M,B,Masters 47-53,90,Single-ply,CO,USA,215,,,,215,1
 Fil Dena III,M,B,Masters 47-53,90,Single-ply,NV,USA,205,,,,205,2
-William Stirling,M,B,Masters 47-53,90,Single-ply,,Canada,167.5,175,,,167.5,4
+William Kevin Stirling,M,B,Masters 47-53,90,Single-ply,,Canada,167.5,175,,,167.5,4
 Reid Solar,M,B,Masters 47-53,90,Single-ply,AZ,USA,165,,,,165,5
 Rocky McCullough,M,B,Masters 47-53,90,Single-ply,TX,USA,160,,,,160,6
 Darrell Horn,M,B,Masters 47-53,90,Single-ply,MI,USA,155,,,,155,7
@@ -375,7 +375,7 @@ Antonio Suhuba-Baruti,M,B,Masters 61-67,100,Single-ply,MI,USA,142.5,,,,142.5,3
 Bob Evans #3,M,B,Masters 61-67,110,Single-ply,CA,USA,197.5,,,,197.5,1
 Daniel Smith III,M,B,Masters 61-67,110,Single-ply,CA,USA,187.5,,,,187.5,2
 Howard Garris,M,B,Masters 61-67,110,Single-ply,CA,USA,140,,,,140,3
-Robert Lincoln,M,B,Masters 61-67,117.5,Single-ply,CA,USA,220,,,,220,1
+Robert Lincoln #2,M,B,Masters 61-67,117.5,Single-ply,CA,USA,220,,,,220,1
 Ron Hood,M,B,Masters 61-67,125,Single-ply,OK,USA,230,,,,230,1
 Ed Acey,M,B,Masters 61-67,125,Single-ply,UT,USA,,,,,,DQ
 Robert O. Smith,M,B,Masters 61-67,140,Single-ply,,Canada,245,,,,245,1
@@ -428,7 +428,7 @@ David Fischer,M,B,Law-Fire 40-47,110,Single-ply,GA,USA,250,,,,250,3
 Chris Russo,M,B,Law-Fire 40-47,110,Single-ply,NJ,USA,212.5,,,,212.5,4
 Paul Herrmann,M,B,Law-Fire 40-47,110,Single-ply,AZ,USA,177.5,,,,177.5,5
 JC Tolle,M,B,Law-Fire 40-47,117.5,Single-ply,CA,USA,252.5,,,,252.5,1
-Robert Lincoln,M,B,Law-Fire 40-47,125,Single-ply,CA,USA,317.5,,,,317.5,1
+Robert Lincoln #1,M,B,Law-Fire 40-47,125,Single-ply,CA,USA,317.5,,,,317.5,1
 Wayne Watts,M,B,Law-Fire 40-47,140+,Single-ply,GA,USA,325,,,,325,1
 Carl Nishida,M,B,Law-Fire 48-55,82.5,Single-ply,HI,USA,167.5,172.5,,,167.5,1
 Mike Berteaux,M,B,Law-Fire 48-55,90,Single-ply,CO,USA,215,,,,215,1
@@ -442,7 +442,7 @@ Lee Lichtle,M,B,Law-Fire 56+,75,Single-ply,FL,USA,142.5,,,,142.5,1
 James Rouse,M,B,Law-Fire 56+,90,Single-ply,IL,USA,145,,,,145,1
 Daniel Smith III,M,B,Law-Fire 56+,110,Single-ply,CA,USA,182.5,,,,182.5,1
 Ken Tawzer,M,B,Law-Fire 56+,110,Single-ply,CA,USA,182.5,,,,182.5,2
-Robert Lincoln,M,B,Law-Fire 56+,117.5,Single-ply,CA,USA,220,,,,220,1
+Robert Lincoln #2,M,B,Law-Fire 56+,117.5,Single-ply,CA,USA,220,,,,220,1
 Betty Lafferty,F,B,Open,48,Single-ply,AL,USA,70,,,,70,1
 Ita Pantilat,F,B,Open,52,Single-ply,WA,USA,97.5,,,,97.5,1
 Yu-Xin Hao,F,B,Open,52,Single-ply,OH,USA,67.5,,,,67.5,2
@@ -567,7 +567,7 @@ Jussi Tuomainen,M,D,Open,117.5,Single-ply,,Finland,,,325,,325,1
 Bobby Driskill,M,D,Open,117.5,Single-ply,AL,USA,,,305,,305,2
 Terry Putman,M,D,Open,117.5,Single-ply,OK,USA,,,295,,295,3
 Colin Keohuloa,M,D,Open,117.5,Single-ply,HI,USA,,,282.5,,282.5,4
-Joshua Carter,M,D,Open,117.5,Single-ply,MT,USA,,,267.5,,267.5,5
+Joshua Carter #1,M,D,Open,117.5,Single-ply,MT,USA,,,267.5,,267.5,5
 Daniel Reeves,M,D,Open,117.5,Single-ply,AZ,USA,,,250,,250,6
 Patrick Holloway,M,D,Open,125,Single-ply,AZ,USA,,,347.5,,347.5,1
 Göran Rosén,M,D,Open,125,Single-ply,,Sweden,,,325,,325,2
@@ -579,7 +579,7 @@ Dave Forstner,M,D,Open,140,Single-ply,MI,USA,,,295,,295,5
 Andy Medak,M,D,Open,140,Single-ply,WA,USA,,,292.5,,292.5,6
 Joe Mickelson,M,D,Open,140,Single-ply,WA,USA,,,245,,245,7
 Jani Murtomäki,M,D,Open,140+,Single-ply,,Finland,,,345,,345,1
-James Greene,M,D,Open,140+,Single-ply,MT,USA,,,295,,295,2
+James Greene #1,M,D,Open,140+,Single-ply,MT,USA,,,295,,295,2
 Jacob Crabtree,M,D,Class 1,60,Single-ply,CA,USA,,,150,,150,1
 Ray Segura,M,D,Class 1,67.5,Single-ply,WA,USA,,,185,,185,1
 Michael DeSimone,M,D,Class 1,67.5,Single-ply,NY,USA,,,,,,DQ
@@ -761,7 +761,7 @@ Flavio Da Costa Baptista,M,D,Masters 54-60,82.5,Single-ply,,Brazil,,,170,,170,1
 Rudy Kadlub,M,D,Masters 54-60,90,Single-ply,OR,USA,,,230,,230,1
 Kenneth Kirk,M,D,Masters 54-60,90,Single-ply,CA,USA,,,162.5,,162.5,2
 Jon Wolbers,M,D,Masters 54-60,100,Single-ply,,Canada,,,252.5,,252.5,1
-Peter Murphy,M,D,Masters 54-60,100,Single-ply,CA,USA,,,242.5,,242.5,2
+Peter Murphy #1,M,D,Masters 54-60,100,Single-ply,CA,USA,,,242.5,,242.5,2
 John Phillips,M,D,Masters 54-60,100,Single-ply,OH,USA,,,230,,230,3
 Marvin Hollan,M,D,Masters 54-60,110,Single-ply,TX,USA,,,242.5,,242.5,1
 David Wolf,M,D,Masters 54-60,110,Single-ply,WY,USA,,,235,,235,2

@@ -18,7 +18,7 @@ Place,BodyweightKg,Name,BirthYear,Team,Best3BenchKg,Division,Sex,WeightClassKg,E
 3,73.5,Morten Rasmussen,1978,Tårnby SK,180,Open,M,74,Single-ply,180,B
 6,73.4,Louis Preuthun,1980,Hvidovre SF,160,Open,M,74,Single-ply,160,B
 9,69.8,David Asrian,1982,Art of power,130,Open,M,74,Single-ply,130,B
-2,82.6,Art Asrian,1979,Art of power,182.5,Open,M,83,Single-ply,182.5,B
+2,82.6,Artak Asrian,1979,Art of power,182.5,Open,M,83,Single-ply,182.5,B
 3,82.9,Kasper Egebo,1986,Sportshøjskolen,180,Open,M,83,Single-ply,180,B
 6,79.9,Magnus Gradin,1978,Södertalje AK,140,Open,M,83,Single-ply,140,B
 DQ,81.9,Johan Forsman,1982,Bollnäs Styrkeklubb,,Open,M,83,Single-ply,,B
@@ -82,7 +82,7 @@ DQ,91.6,Henrik Skov Nielsen,1984,Sportshøjskolen,,Open,M,93,Single-ply,,B
 4,86.1,Erik Rasmussen,1962,ER Powerlifting,190,Masters 1,M,93,Single-ply,190,B
 5,89.5,Torgeir Trondsen,1970,SKA-Fræna,187.5,Masters 1,M,93,Single-ply,187.5,B
 6,91.7,Steen Hansen,1970,Aarhus AK,180,Masters 1,M,93,Single-ply,180,B
-7,91.8,Gerrit van Hansewyck,1971,Human Nature Sports,175,Masters 1,M,93,Single-ply,175,B
+7,91.8,Gerrit Van Hansewyck,1971,Human Nature Sports,175,Masters 1,M,93,Single-ply,175,B
 8,90.2,Bo Jensen,1967,Aarhus AK,160,Masters 1,M,93,Single-ply,160,B
 9,90.7,Peter Petersen,1962,Aarhus AK,135,Masters 1,M,93,Single-ply,135,B
 1,102.7,Peter H Eriksen,1970,Rødby M,225,Masters 1,M,105,Single-ply,225,B

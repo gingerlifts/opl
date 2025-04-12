@@ -27,6 +27,9 @@ struct Args {
     /// Whether the usage information should be printed.
     help: bool,
 
+    /// Sets the path to the project root (containing `meet-data/`).
+    project_root: Option<String>,
+
     /// Prints debug info for a single lifter's Age.
     debug_age_username: Option<String>,
 
@@ -45,6 +48,12 @@ struct Args {
     /// Whether the database should be compiled for humans.
     compile_onefile: bool,
 
+    /// Whether Windows-style CRLF line endings should be allowed, default disallowed.
+    ///
+    /// This is useful to pass in CI, which has an explicit, separate phase for checking
+    /// line endings.
+    allow_crlf: bool,
+
     /// Any remaining unrecognized arguments.
     free: Vec<OsString>,
 }
@@ -57,6 +66,8 @@ fn is_meetdir(entry: &DirEntry) -> bool {
 }
 
 /// Determines the project root from the binary path.
+///
+/// Users can override this logic by passing a `--project-root` argument.
 fn project_root() -> Result<PathBuf, Box<dyn Error>> {
     const ERR: &str = "project_root() ran out of parent directories";
     Ok(env::current_exe()? // root/target/release/binary
@@ -254,10 +265,12 @@ FLAGS:
     -h, --help               Prints this help information
 
 OPTIONS:
+        --project-root <path>   Sets the path to the project root (containing meet-data/)
         --age <username>        Prints age debug info for the given username
         --age-group <username>  Prints disambugation age debug info for the given username
         --country <username>    Prints country debug info for the given username
         --timing                Prints timing information for compiler phases
+        --allow-crlf            Allows Windows-style CRLF line endings in CSV files
 
 ARGS:
     <PATH>    Optionally restricts processing to just this parent directory
@@ -273,12 +286,14 @@ fn main() -> Result<(), Box<dyn Error>> {
     // Parse the arguments.
     let args = Args {
         help: args.contains(["-h", "--help"]),
+        project_root: args.opt_value_from_str("--project-root")?,
         debug_age_username: args.opt_value_from_str("--age")?,
         debug_age_group_username: args.opt_value_from_str("--age-group")?,
         debug_country_username: args.opt_value_from_str("--country")?,
         debug_timing: args.contains("--timing"),
         compile: args.contains(["-c", "--compile"]),
         compile_onefile: args.contains(["-1", "--compile-onefile"]),
+        allow_crlf: args.contains("--allow-crlf"),
         free: args.finish(),
     };
 
@@ -291,7 +306,12 @@ fn main() -> Result<(), Box<dyn Error>> {
     let program_start = instant_if(args.debug_timing);
 
     // Get handles to various parts of the project.
-    let project_root = project_root()?;
+    let project_root = if let Some(path_str) = args.project_root {
+        PathBuf::try_from(path_str)?
+    } else {
+        project_root()?
+    };
+
     let meet_data_root = project_root.join("meet-data");
     if !meet_data_root.exists() {
         panic!("Path '{}' does not exist", meet_data_root.to_str().unwrap());
@@ -339,7 +359,7 @@ fn main() -> Result<(), Box<dyn Error>> {
 
     // Compile the CSV parser early.
     // Doing this just once significantly increases performance.
-    let reader: csv::ReaderBuilder = checker::checklib::compile_csv_reader();
+    let reader: csv::ReaderBuilder = checker::checklib::compile_csv_reader(args.allow_crlf);
 
     // Check the lifter-data/ files.
     let timing = instant_if(args.debug_timing);

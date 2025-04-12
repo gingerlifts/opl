@@ -304,14 +304,14 @@ Tony Conyers,60,M,SBD,Raw,FL,USA,74.3,Open,75,,,,235,,,,175,,,,277.5,687.5,1
 Remi Fredericks,33,M,SBD,Raw,,South Africa,72,Open,75,,,,200,,,,125,,,,280.5,605.5,2
 Alex Saretsky,29,M,SBD,Raw,,Canada,68.1,Open,75,,,,200,,,,137.5,,,,215,552.5,3
 Rich Smith,25,M,SBD,Raw,PA,USA,72.6,Open,75,,,,182.5,,,,122.5,,,,240,545,4
-Devin Coleman,22,M,SBD,Raw,AZ,USA,71.8,Open,75,,,,160,,,,130,,,,210,500,5
+Devin Coleman #1,22,M,SBD,Raw,AZ,USA,71.8,Open,75,,,,160,,,,130,,,,210,500,5
 Alex Smale,34,M,SBD,Raw,,Ireland,73.8,Open,75,,,,147.5,,,,120,,,,222.5,490,6
 Mark Dutton,16,M,SBD,Raw,NC,USA,75,Open,75,,,,167.5,,,,80,,,,230,477.5,7
 Tristan Jacobs,35,M,SBD,Raw,,Ireland,72.7,Open,75,,,,145,,,,110,,,,202.5,457.5,8
 Michael Frey,59,M,SBD,Raw,NY,USA,73.8,Open,75,,,,140,,,,115,,,,150,405,9
 Mark Dutton,16,M,SBD,Raw,NC,USA,75,Teen 16-17,75,,,,167.5,,,,80,,,,230,477.5,1
 James Lewis,19,M,SBD,Raw,PA,USA,75,Teen 18-19,75,,,,145,,,,120,,,,227.5,492.5,1
-Devin Coleman,22,M,SBD,Raw,AZ,USA,71.8,Juniors 20-24,75,,,,160,,,,130,,,,210,500,1
+Devin Coleman #1,22,M,SBD,Raw,AZ,USA,71.8,Juniors 20-24,75,,,,160,,,,130,,,,210,500,1
 Tristan Jacobs,35,M,SBD,Raw,,Ireland,72.7,Submasters 35-39,75,,,,145,,,,110,,,,202.5,457.5,1
 Justin Schlossberg,35,M,SBD,Raw,NC,USA,72.1,Submasters 35-39,75,,,,137.5,,,,110,,,,150,397.5,2
 Michael Frey,59,M,SBD,Raw,NY,USA,73.8,Masters 55-59,75,,,,140,,,,115,,,,150,405,1
@@ -358,7 +358,7 @@ Fabrizio Marini,43,M,SBD,Raw,,Ireland,89.2,Masters 40-44,90,,,,195,,,,132.5,,,,2
 Aaron Pickrell,49,M,SBD,Raw,NC,USA,86.7,Masters 45-49,90,,,,185,,,,135,,,,242.5,562.5,1
 Patrick Huntley,52,M,SBD,Raw,PA,USA,89.4,Masters 50-54,90,,,,190,,,,120,,,,207.5,517.5,1
 David Zavadil,54,M,SBD,Raw,VA,USA,88.4,Masters 50-54,90,,,,170,,,,80,,,,200,450,2
-Kevin Stirling,63,M,SBD,Raw,,Canada,88.4,Masters 60-64,90,,,,150,,,,130,,,,185,465,1
+William Kevin Stirling,63,M,SBD,Raw,,Canada,88.4,Masters 60-64,90,,,,150,,,,130,,,,185,465,1
 Willie Sickert,62,M,SBD,Raw,PA,USA,85.3,Masters 60-64,90,,,,105,,,,82.5,,,,142.5,330,2
 Jim McKenna,70,M,SBD,Raw,PA,USA,89.4,Masters 70-74,90,,,,65,,,,125,,,,110,300,1
 Bruce Knox,31,M,SBD,Raw,MD,USA,99.1,Open,100,,,,260,,,,175,,,,292.5,727.5,3
@@ -393,7 +393,7 @@ Ray Berry,58,M,SBD,Raw,NC,USA,108.6,Masters 55-59,110,,,,182.5,,,,155,,,,200,537
 Frank Ferchland,51,M,SBD,Raw,VA,USA,106.1,Law/Fire/Military,110,,,,160,,,,140,,,,170,470,1
 Isaac Whistler,18,M,SBD,Raw,PA,USA,123.8,Open,125,,,,257.5,,,,177.5,,,,260,695,2
 Brian Germanoski,45,M,SBD,Raw,PA,USA,123.9,Open,125,,,,247.5,,,,160,,,,288,695.5,3
-Taylor Matthews,30,M,SBD,Raw,NC,USA,120.8,Open,125,,,,257.5,,,,170,,,,262.5,690,4
+Taylor Matthews #1,30,M,SBD,Raw,NC,USA,120.8,Open,125,,,,257.5,,,,170,,,,262.5,690,4
 Shawn Fante,33,M,SBD,Raw,KY,USA,113,Open,125,,,,242.5,,,,175,,,,250,667.5,5
 Austin Poff,24,M,SBD,Raw,NC,USA,123.6,Open,125,,,,227.5,,,,142.5,,,,267.5,637.5,6
 Robert Dillingham,38,M,SBD,Raw,VA,USA,116,Open,125,,,,200,,,,197.5,,,,237.5,635,7
@@ -405,7 +405,7 @@ Robert Dillingham,38,M,SBD,Raw,VA,USA,116,Submasters 35-39,125,,,,200,,,,197.5,,
 Brian Germanoski,45,M,SBD,Raw,PA,USA,123.9,Masters 45-49,125,,,,247.5,,,,160,,,,288,695.5,1
 Jeff Lawson #3,54,M,SBD,Raw,PA,USA,122.2,Masters 50-54,125,,,,247.5,,,,102.5,,,,250,600,1
 Gene Berry,60,M,SBD,Raw,NC,USA,113.4,Masters 60-64,125,,,,202.5,,,,155,,,,212.5,570,1
-Taylor Matthews,30,M,SBD,Raw,NC,USA,120.8,Law/Fire/Military,125,,,,257.5,,,,170,,,,262.5,690,1
+Taylor Matthews #1,30,M,SBD,Raw,NC,USA,120.8,Law/Fire/Military,125,,,,257.5,,,,170,,,,262.5,690,1
 Matthew Rice,31,M,SBD,Raw,NC,USA,131,Open,140,,,,295,,,,152.5,,,,287.5,735,1
 Daniel Corridean,42,M,SBD,Raw,NC,USA,132.4,Open,140,,,,262.5,,,,180,,,,267.5,710,2
 Nate Daniels,25,M,SBD,Raw,NC,USA,131.8,Open,140,,,,245,,,,160,,,,230,635,3

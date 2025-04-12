@@ -64,7 +64,7 @@ WeightClassKg,Name,State,Age,BodyweightKg,Division,Best3SquatKg,Squat4Kg,Best3Be
 60,Larry Christ,MD,58,59.42,RM 55-59,,,87.5,,,,87.5,B,Raw,M,1
 67.5,David Wilson #13,VA,48,65.32,RLM 45-49,,,137.5,,,,137.5,B,Raw,M,1
 67.5,Joseph Singleton,MD,51,65.77,RLM 50-54,,,120,,,,120,B,Raw,M,1
-67.5,William Turner,VA,62,67.13,RLM 60-64,,,110,,,,110,B,Raw,M,1
+67.5,William Turner #1,VA,62,67.13,RLM 60-64,,,110,,,,110,B,Raw,M,1
 67.5,David Wilson #13,VA,48,65.32,R Life,,,137.5,,,,137.5,B,Raw,M,1
 67.5,Joseph Singleton,MD,51,65.77,R Life,,,120,,,,120,B,Raw,M,2
 67.5,David Wilson #13,VA,48,65.32,RM 45-49,,,137.5,,,,137.5,B,Raw,M,1
@@ -188,10 +188,10 @@ WeightClassKg,Name,State,Age,BodyweightKg,Division,Best3SquatKg,Squat4Kg,Best3Be
 90,Wayne Pennell,NC,36,87.09,R Sub,210,,167.5,,245,,622.5,SBD,Raw,M,1
 100,Marshall Peck,MD,48,93.89,RLM 45-49,220,,182.5,,195,,597.5,SBD,Raw,M,1
 100,James Michael,NC,61,99.34,RLM 60-64,142.5,,100,,150,,392.5,SBD,Raw,M,1
-100,Daniel Smith,NC,26,98.88,R Life,250,,142.5,,242.5,,635,SBD,Raw,M,1
+100,Daniel Smith #3,NC,26,98.88,R Life,250,,142.5,,242.5,,635,SBD,Raw,M,1
 100,Russell Becht,CT,48,99.79,RM 45-49,142.5,,92.5,,195,,430,SBD,Raw,M,1
-100,Daniel Smith,NC,26,98.88,R Open,250,,142.5,,242.5,,635,SBD,Raw,M,1
-100,James Fuller,ME,34,98.88,R Open,125,,100,,205,,430,SBD,Raw,M,2
+100,Daniel Smith #3,NC,26,98.88,R Open,250,,142.5,,242.5,,635,SBD,Raw,M,1
+100,James Fuller #4,ME,34,98.88,R Open,125,,100,,205,,430,SBD,Raw,M,2
 100,Nate Jamison,MD,35,99.79,R Sub,170,,147.5,,205,,522.5,SBD,Raw,M,1
 110,Bryan Bowens,CA,21,108.86,R JR,205,,147.5,,205,,557.5,SBD,Raw,M,1
 110,Gregory Crotts,NC,40,105.23,RLM 40-44,255,,167.5,,280,,702.5,SBD,Raw,M,1

@@ -1,5 +1,5 @@
 Place,Name,Sex,BirthDate,Age,Division,BodyweightKg,WeightClassKg,Best3SquatKg,Best3BenchKg,Best3DeadliftKg,TotalKg,Squat1Kg,Squat2Kg,Squat3Kg,Bench1Kg,Bench2Kg,Bench3Kg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Event,Equipment
-1,Jana Kamberi,F,,28,Open,62.4,63,147.5,70,160,377.5,137.5,147.5,-155,60,65,70,140,152.5,160,SBD,Raw
+1,Jana Wolf,F,,28,Open,62.4,63,147.5,70,160,377.5,137.5,147.5,-155,60,65,70,140,152.5,160,SBD,Raw
 2,Marte Natali Martinez,F,,31,Open,62.3,63,120,75,155,350,115,120,-125,70,75,-77.5,130,145,155,SBD,Raw
 3,Claire F Weizenegger,F,,24,Open,62.7,63,127.5,83,140,350.5,115,122.5,127.5,75,80.5,83,125,132.5,140,SBD,Raw
 4,Anna Henzi,F,,26,Open,57,63,120,81,135,336,110,115,120,75.5,80,81,122.5,130,135,SBD,Raw
@@ -27,7 +27,7 @@ NS,Sarah Collins Kaufmann,F,,23,Open,,63,,,,,,,,,,,,,,SBD,Raw
 7,Killian Scharding,M,,22,Junior,72.7,83,167.5,120,185,472.5,157.5,167.5,-175,110,115,120,167.5,177.5,185,SBD,Raw
 8,Reto Huwiler,M,,22,Junior,70.7,83,157.5,102.5,202.5,462.5,142.5,150,157.5,97.5,102.5,-107.5,187.5,195,202.5,SBD,Raw
 9,Nico Laubi,M,,22,Junior,80.9,83,155,115,190,460,145,155,-160,115,-122.5,-122.5,185,190,-200,SBD,Raw
-1,Kevin Mendes,M,,21,Junior,104.5,83+,232.5,155,270,657.5,210,222.5,232.5,145,150,155,270,-290,-290,SBD,Raw
+1,Kevin Mendes Rodrigues,M,,21,Junior,104.5,83+,232.5,155,270,657.5,210,222.5,232.5,145,150,155,270,-290,-290,SBD,Raw
 2,Andreas Rederer,M,,21,Junior,97.7,83+,225,155,260,640,210,220,225,147.5,155,-162.5,235,250,260,SBD,Raw
 3,Andri Baumann,M,,23,Junior,117.7,83+,245,150,230,625,220,230,245,140,150,-160,220,230,-245,SBD,Raw
 4,Gioele Montalbetti,M,,22,Junior,101.4,83+,225,145,225,595,205,215,225,145,-155,-160,210,220,225,SBD,Raw
