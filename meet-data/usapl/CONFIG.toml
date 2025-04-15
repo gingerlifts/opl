@@ -353,10 +353,13 @@
     # Collegiate.
     mrc = {name="MR-C", min=0, max=999, sex="M", equipment="Raw"}
     frc = {name="FR-C", min=0, max=999, sex="F", equipment="Raw"}
+    xrc = {name="XR-C", min=0, max=999, sex="Mx", equipment="Raw"}
     mc = {name="M-C", min=0, max=999, sex="M", equipment="Single-ply"}
     fc = {name="F-C", min=0, max=999, sex="F", equipment="Single-ply"}
+    xc = {name="X-C", min=0, max=999, sex="Mx", equipment="Single-ply"}
     mwc = {name="MW-C", min=0, max=999, sex="M", equipment="Wraps"}
     fwc = {name="FW-C", min=0, max=999, sex="F", equipment="Wraps"}
+    xwc = {name="XW-C", min=0, max=999, sex="Mx", equipment="Wraps"}
 
     # Military.
     mrmo = {name="MR-MO", min=0, max=999, sex="M", equipment="Raw"}
@@ -735,6 +738,8 @@
     PA-2025-09 = ["ExemptWeightClassConsistency"] # scored by formula
     NY-2025-17 = ["ExemptWeightClassConsistency"] # scored by formula
     WI-2025-14 = ["ExemptWeightClassConsistency"]
+    ME-2025-01 = ["ExemptWeightClassConsistency","ExemptDivision"]
+    PA-2025-21 = ["ExemptWeightClassConsistency"]
 
 
     # Miscellaneous exemptions.
@@ -875,6 +880,13 @@
     FL-2025-09 = ["ExemptDivision"]
     NY-2025-01 = ["ExemptDivision"]
     IL-2025-06 = ["ExemptDivision"]
+    CA-2025-04 = ["ExemptDivision"]
+    MO-2025-01 = ["ExemptDivision"]
+    MI-2025-02 = ["ExemptDivision"]
+    KOR-2025-04 = ["ExemptDivision"]
+    NY-2025-11 = ["ExemptDivision"]
+    UT-2025-02 = ["ExemptDivision"]
+    FL-2025-10 = ["ExemptDivision"]
 
 
 

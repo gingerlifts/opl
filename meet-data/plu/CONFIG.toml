@@ -5,6 +5,7 @@ require_manual_disambiguation = true
 
 [divisions]
 	open = {name="Open", min=0, max=999}
+    guest = {name="Guest", min=0, max=999}
 
 	# OpenLifter-style divisions.
 	j13_15 = {name="J13-15", min=13, max=15}
@@ -120,3 +121,4 @@ require_manual_disambiguation = true
 [exemptions]
 
     2511 = ["ExemptLiftOrder"] # misloaded bench results updated with corrected attempts
+    2528 = ["ExemptLiftOrder"] # misloaded 3rd attempt squat for athlete took same weight twice
