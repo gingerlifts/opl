@@ -1,4 +1,4 @@
-Place,Sex,Name,BodyweightKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Best3DeadliftKg,TotalKg,WeightClassKg,Event,Equipment,DivisiOpenn,BirthDate
+Place,Sex,Name,BodyweightKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Best3DeadliftKg,TotalKg,WeightClassKg,Event,Equipment,Division,BirthDate
 1,F,Jurga Aldosiniene,73.46,90,-97.5,-97.5,90,45,47.5,50,50,75,80,90,90,230,75,SBD,Raw,Masters 50-59,1974-05-29
 1,F,Ernesta Bliujūte,55.9,110,-115,-120.5,110,-57.5,57.5,-60,57.5,135,146,-150,146,313.5,56,SBD,Raw,Open,1999-05-15
 1,F,Igné Umbrasaite,66.56,105,112.5,117.5,117.5,65,67.5,-70,67.5,140,147.5,-152.5,147.5,332.5,67.5,SBD,Raw,Open,1997-10-20
