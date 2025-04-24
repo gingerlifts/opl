@@ -1,6 +1,6 @@
 ﻿Place,Name,Sex,Event,Division,WeightClassKg,Equipment,Squat3Kg,Squat4Kg,Best3SquatKg,Bench3Kg,Bench4Lbs,Best3BenchLbs,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Deadlift4Lbs,Best3DeadliftLbs,TotalLbs
 1,P. Robinson,F,B,masters5460,44,Multi-ply,,,,,135,132,,,,,,132
-1,J. Villegas,F,B,masters4046,52,Multi-ply,,,,,,72,,,,,,72
+1,J. Villegas,F,B,Masters 40-46,52,Multi-ply,,,,,,72,,,,,,72
 1,R. Dunbar,F,B,masters5460,52,Multi-ply,,,,,,66,,,,,,66
 1,M. Sutton,F,B,juniors2025,60,Multi-ply,,,,,,132,,,,,,132
 1,B. Hanson,F,B,masters4753,60,Multi-ply,,,,,,133,,,,,,133
@@ -8,26 +8,26 @@
 1,L. Ford,F,B,masters6167,60,Multi-ply,,,,,,45,,,,,,45
 1,D. Garcia,F,B,open,60,Multi-ply,,,,,,94,,,,,,94
 1,A. Pecktol,F,B,teen1415,60,Multi-ply,,,,,,123,,,,,,123
-1,B. Fuchs,F,B,masters4046,67,Multi-ply,,,,,,116,,,,,,116
+1,B. Fuchs,F,B,Masters 40-46,67,Multi-ply,,,,,,116,,,,,,116
 1,P. Presley,F,B,masters4753,67,Multi-ply,,,,,,176,,,,,,176
 2,K. Soskin,F,B,masters4753,67,Multi-ply,,,,,,99,,,,,,99
 3,J. Monson,F,B,masters4753,67,Multi-ply,,,,,,83,,,,,,83
 1,P. Presley,F,B,open,67,Multi-ply,,,,,,176,,,,,,176
 1,A. Carlson,F,B,masters4753,75,Multi-ply,,,,,,105,,,,,,105
 ,N. Cartwright,F,B,teen1415,75,Multi-ply,,,,,,,,,,,,
-1,S. Smith,F,B,masters4046,82,Multi-ply,,,,,,110,,,,,,110
-1,G. Shupe,F,B,masters6874,82,Multi-ply,,,,,,138,,,,,,138
-2,B. Meraz,F,B,open,82,Multi-ply,,,,,,74,,,,,,74
-1,L. Barlow,F,B,submasters3339,82,Multi-ply,,,,,,149,,,,,,149
+1,S. Smith,F,B,Masters 40-46,82.5,Multi-ply,,,,,,110,,,,,,110
+1,G. Shupe,F,B,masters6874,82.5,Multi-ply,,,,,,138,,,,,,138
+2,B. Meraz,F,B,open,82.5,Multi-ply,,,,,,74,,,,,,74
+1,L. Barlow,F,B,submasters3339,82.5,Multi-ply,,,,,,149,,,,,,149
 1,N. Fang,F,B,masters6167,90,Multi-ply,,,,,107,105,,,,,,105
 ,M. Tawzer,F,B,masters4753,90+,Multi-ply,,,,,,,,,,,,
 1,C. Watts,M,B,teen1213,52,Multi-ply,,,,,152,149,,,,,,149
 2,K. Rothe Jr.,M,B,teen1213,52,Multi-ply,,,,,,121,,,,,,121
 1,M. Pina,M,B,teen1617,60,Multi-ply,,,,,,215,,,,,,215
 2,S. Tisdale,M,B,teen1617,60,Multi-ply,,,,,,198,,,,,,198
-1,J. Arnold,M,B,class1 ,67,Multi-ply,,,,,,314,,,,,,314
+1,J. Arnold,M,B,class1,67,Multi-ply,,,,,,314,,,,,,314
 1,J. Arnold,M,B,open,67,Multi-ply,,,,,,314,,,,,,314
-1,J. Clower,M,B,class1 ,75,Multi-ply,,,,,,231,,,,,,231
+1,J. Clower,M,B,class1,75,Multi-ply,,,,,,231,,,,,,231
 1,D. Veiga,M,B,Disabled,75,Multi-ply,,,,,292,281,,,,,,281
 1,D. Veiga,M,B,masters4753,75,Multi-ply,,,,,292,281,,,,,,281
 1,I. Gentolizo,M,B,masters6167,75,Multi-ply,,,,,,226,,,,,,226
@@ -36,18 +36,18 @@
 1,H. Pina,M,B,teen1617,75,Multi-ply,,,,,,204,,,,,,204
 1,S. Johnson,M,B,teen1819,75,Multi-ply,,,,,,243,,,,,,243
 2,A. Urdiales,M,B,teen1819,75,Multi-ply,,,,,,197,,,,,,197
-1,F. Dena III,M,B,class1 ,82,Multi-ply,,,,,,386,,,,,,386
-2,C. Cox,M,B,class1 ,82,Multi-ply,,,,,,380,,,,,,380
-,B. Alvarez,M,B,class1 ,82,Multi-ply,,,,,,,,,,,,
-1,K. Daniels,M,B,masters4046,82,Multi-ply,,,,,,513,,,,,,513
-2,K . Rothe,M,B,masters4046,82,Multi-ply,,,,,,309,,,,,,309
-1,F. Dena III,M,B,masters4753,82,Multi-ply,,,,,,386,,,,,,386
-1,D. Cain,M,B,masters5460,82,Multi-ply,,,,,,265,,,,,,265
-1,L. Joiner,M,B,masters6874,82,Multi-ply,,,,,,209,,,,,,209
-1,G. Choi,M,B,masters7579,82,Multi-ply,,,,,,121,,,,,,121
-1,D. Dejean ,M,B,open,82,Multi-ply,,,,,,325,,,,,,325
-1,A. Pina,M,B,submasters3339,82,Multi-ply,,,,,,347,,,,,,347
-1,B. Butka,M,B,class1 ,90,Multi-ply,,,,,,292,,,,,,292
+1,F. Dena III,M,B,class1,82.5,Multi-ply,,,,,,386,,,,,,386
+2,C. Cox,M,B,class1,82.5,Multi-ply,,,,,,380,,,,,,380
+,B. Alvarez,M,B,class1,82.5,Multi-ply,,,,,,,,,,,,
+1,K. Daniels,M,B,Masters 40-46,82.5,Multi-ply,,,,,,513,,,,,,513
+2,K . Rothe,M,B,Masters 40-46,82.5,Multi-ply,,,,,,309,,,,,,309
+1,F. Dena III,M,B,masters4753,82.5,Multi-ply,,,,,,386,,,,,,386
+1,D. Cain,M,B,masters5460,82.5,Multi-ply,,,,,,265,,,,,,265
+1,L. Joiner,M,B,masters6874,82.5,Multi-ply,,,,,,209,,,,,,209
+1,G. Choi,M,B,masters7579,82.5,Multi-ply,,,,,,121,,,,,,121
+1,D. Dejean ,M,B,open,82.5,Multi-ply,,,,,,325,,,,,,325
+1,A. Pina,M,B,submasters3339,82.5,Multi-ply,,,,,,347,,,,,,347
+1,B. Butka,M,B,class1,90,Multi-ply,,,,,,292,,,,,,292
 1,R. Garcia,M,B,juniors2025,90,Multi-ply,,,,,,292,,,,,,292
 1,M. Basayne,M,B,masters4753,90,Multi-ply,,,,,,320,,,,,,320
 1,B. Murphy,M,B,masters5460,90,Multi-ply,,,,,,265,,,,,,265
@@ -69,10 +69,10 @@
 ,T. Campbell,M,B,open,100,Multi-ply,,,,,,,,,,,,
 1,J. Houston,M,B,submasters3339,100,Multi-ply,,,,,,518,,,,,,518
 1,C. Gaytan,M,B,teen1617,100,Multi-ply,,,,,,243,,,,,,243
-1,S. Munoz,M,B,class1 ,110,Multi-ply,,,,,,518,,,,,,518
-2,L. Birdsong,M,B,class1 ,110,Multi-ply,,,,,,491,,,,,,491
+1,S. Munoz,M,B,class1,110,Multi-ply,,,,,,518,,,,,,518
+2,L. Birdsong,M,B,class1,110,Multi-ply,,,,,,491,,,,,,491
 1,G. McFarland,M,B,lawfire4047,110,Multi-ply,,,,,,485,,,,,,485
-1,R. Exum,M,B,masters4046,110,Multi-ply,,,,,,435,,,,,,435
+1,R. Exum,M,B,Masters 40-46,110,Multi-ply,,,,,,435,,,,,,435
 1,D. Peterson,M,B,masters4753,110,Multi-ply,,,,,,430,,,,,,430
 2,D. Strong,M,B,masters4753,110,Multi-ply,,,,,,369,,,,,,369
 3,K. Engelman,M,B,masters4753,110,Multi-ply,,,,,,358,,,,,,358
@@ -91,7 +91,7 @@
 1,R. Carbo,M,B,masters5460,125,Multi-ply,,,,,,513,,,,,,513
 ,K. Tawzer,M,B,masters5460,125,Multi-ply,,,,,,,,,,,,
 1,S. Wong,M,B,eliteopen,140,Multi-ply,,,,,,805,,,,,,805
-1,C. Tawzer,M,B,class1 ,140+,Multi-ply,,,,,,441,,,,,,441
+1,C. Tawzer,M,B,class1,140+,Multi-ply,,,,,,441,,,,,,441
 1,A. Milusa,M,B,Disabled,140+,Multi-ply,,,,,148,143,,,,,,143
 1,C. Tawzer,M,B,open,140+,Multi-ply,,,,,,441,,,,,,441
 1,M. Graydon,F,D,masters5460,56,Multi-ply,,,,,,,,,,,231,231
@@ -102,18 +102,18 @@
 1,D. Garcia,F,D,open,60,Multi-ply,,,,,,,,,,,254,254
 2,M. Klundby,F,D,open,60,Multi-ply,,,,,,,,,,,254,254
 1,A. Pecktol,F,D,teen1415,60,Multi-ply,,,,,,,,,,,254,254
-1,K. Soskin,F,D,masters4753,68,Multi-ply,,,,,,,,,,,187,187
+1,K. Soskin,F,D,masters4753,67.5,Multi-ply,,,,,,,,,,,187,187
 1,G. McHale,F,D,masters4753,75,Multi-ply,,,,,,,,,,,226,226
 1,N. Cartwright,F,D,teen1415,75,Multi-ply,,,,,,,,,,,348,348
-1,G. Shupe,F,D,masters6874,83,Multi-ply,,,,,,,,,,259,255,255
+1,G. Shupe,F,D,masters6874,82.5,Multi-ply,,,,,,,,,,259,255,255
 1,N. Fang,F,D,masters6167,90,Multi-ply,,,,,,,,,,199,193,193
 1,J. Wickens,F,D,teen1415,90,Multi-ply,,,,,,,,,,365,365,365
 1,M. Tawzer,F,D,masters4753,90+,Multi-ply,,,,,,,,,,,304,304
 1,M. Pina,M,D,teen1617,60,Multi-ply,,,,,,,,,,,325,325
 2,S. Tisdale,M,D,teen1617,60,Multi-ply,,,,,,,,,,,314,314
-1,M. Lauricella,M,D,juniors2025,68,Multi-ply,,,,,,,,,,,353,353
-1,J. Arnold,M,D,open,68,Multi-ply,,,,,,,,,,,424,424
-1,J. Clower,M,D,class1 ,75,Multi-ply,,,,,,,,,,,402,402
+1,M. Lauricella,M,D,juniors2025,67.5,Multi-ply,,,,,,,,,,,353,353
+1,J. Arnold,M,D,open,67.5,Multi-ply,,,,,,,,,,,424,424
+1,J. Clower,M,D,class1,75,Multi-ply,,,,,,,,,,,402,402
 1,R. Cirigliano,M,D,masters5460,75,Multi-ply,,,,,,,,,,,603,603
 1,C. Tennant,M,D,masters6167,75,Multi-ply,,,,,,,,,,,402,402
 1,T. English,M,D,masters6874,75,Multi-ply,,,,,,,,,,,243,243
@@ -121,35 +121,35 @@
 1,H. Pina,M,D,teen1819,75,Multi-ply,,,,,,,,,,,325,325
 1,S. Johnson,M,D,teen1819,75,Multi-ply,,,,,,,,,,,502,502
 2,A. Urdiales,M,D,teen1819,75,Multi-ply,,,,,,,,,,,358,358
-1,K. Rothe,M,D,class1 ,82.5,Multi-ply,,,,,,,,,,,563,563
-1,K. Rothe,M,D,masters4046,82.5,Multi-ply,,,,,,,,,,,563,563
+1,K. Rothe,M,D,class1,82.5,Multi-ply,,,,,,,,,,,563,563
+1,K. Rothe,M,D,Masters 40-46,82.5,Multi-ply,,,,,,,,,,,563,563
 1,G. Chol,M,D,masters7579,82.5,Multi-ply,,,,,,,,,,,149,149
 1,D. Dejean,M,D,open,82.5,Multi-ply,,,,,,,,,,,463,463
 2,H. Singh,M,D,submasters3339,82.5,Multi-ply,,,,,,,,,,,419,419
 1,A. Pina,M,D,submasters3339,82.5,Multi-ply,,,,,,,,,,,502,502
-1,D. Avanslno,M,D,class1 ,90,Multi-ply,,,,,,,,,,,535,535
+1,D. Avanslno,M,D,class1,90,Multi-ply,,,,,,,,,,,535,535
 1,R. Garcia,M,D,juniors2025,90,Multi-ply,,,,,,,,,,,386,386
 1,D. Dilenelt,M,D,masters6167,90,Multi-ply,,,,,,,,,,,502,502
 1,D. Knapp,M,D,masters6874,90,Multi-ply,,,,,,,,,,,320,320
 1,S. Graves,M,D,teen1617,90,Multi-ply,,,,,,,,,,,457,457
 1,G. Alves,M,D,lawfire4855,100,Multi-ply,,,,,,,,,,,491,491
-1,A. Tortorelli,M,D,masters4046,100,Multi-ply,,,,,,,,,,,601,601
+1,A. Tortorelli,M,D,Masters 40-46,100,Multi-ply,,,,,,,,,,,601,601
 1,G. Phipps,M,D,masters4753,100,Multi-ply,,,,,,,,,,,507,507
 2,S. Gaytan,M,D,masters4753,100,Multi-ply,,,,,,,,,,,485,485
 1,R. Ford,M,D,masters6874,100,Multi-ply,,,,,,,,,,,204,204
 1,C. Gaytan,M,D,teen1617,100,Multi-ply,,,,,,,,,,,452,452
-1,R. Stafford,M,D,class1 ,110,Multi-ply,,,,,,,,,,,584,584
-2,J. Crow,M,D,class1 ,110,Multi-ply,,,,,,,,,,,551,551
+1,R. Stafford,M,D,class1,110,Multi-ply,,,,,,,,,,,584,584
+2,J. Crow,M,D,class1,110,Multi-ply,,,,,,,,,,,551,551
 1,S. Graves III,M,D,disabled,110,Multi-ply,,,,,,,,,,,408,408
 1,R. Stafford,M,D,juniors2025,110,Multi-ply,,,,,,,,,,,584,584
-1,R. Exum,M,D,masters4046,110,Multi-ply,,,,,,,,,,,634,634
-2,P. Beck,M,D,masters4046,110,Multi-ply,,,,,,,,,,,595,595
+1,R. Exum,M,D,Masters 40-46,110,Multi-ply,,,,,,,,,,,634,634
+2,P. Beck,M,D,Masters 40-46,110,Multi-ply,,,,,,,,,,,595,595
 1,K. Engelman,M,D,masters4753,110,Multi-ply,,,,,,,,,,,463,463
 2,D. Strong,M,D,masters4753,110,Multi-ply,,,,,,,,,,,402,402
 1,P. Murphy,M,D,masters5460,110,Multi-ply,,,,,,,,,,,524,524
 1,P. Beck,M,D,open,110,Multi-ply,,,,,,,,,,,595,595
 1,J. Perez,M,D,teen1617,110,Multi-ply,,,,,,,,,,,430,430
-1,E. Chernoff,M,D,submasters3339,118,Multi-ply,,,,,,,,,,,563,563
-1,W. Bronaugh,M,D,teen1415,118,Multi-ply,,,,,,,,,,,403,403
+1,E. Chernoff,M,D,submasters3339,117.5,Multi-ply,,,,,,,,,,,563,563
+1,W. Bronaugh,M,D,teen1415,117.5,Multi-ply,,,,,,,,,,,403,403
 1,T. Klundby,M,D,lawfireopen,140,Multi-ply,,,,,,,,,,,623,623
 1,A. Mijuso,M,D,disabled,140+,Multi-ply,,,,,,,,,,,226,226
