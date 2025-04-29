@@ -24,9 +24,9 @@ Place,Name,BirthDate,Sex,BirthYear,Age,Country,State,Equipment,Division,Bodyweig
 6,Marcin Gierczak,,M,,,PL,,Classic_raw,CLASH OF TITANS,144,All,375,395,-405,395,,220,230,-235,230,,355,377.5,-390,377.5,,1002.5,SBD
 7,Karl Wedel,,M,,,DE,,Classic_raw,CLASH OF TITANS,124,All,325,350,370,370,,202.5,217.5,232.5,232.5,,355,380,397.5,397.5,,1000,SBD
 8,John Haack,,M,,,US,,Classic_raw,CLASH OF TITANS,96.1,All,-330,350,-370,350,,220,240,245,245,,365,395,-410,395,,990,SBD
-9,Tómas Darri Þorsteinsson,,M,,,IS,,Classic_raw,CLASH OF TITANS,125,All,340,370,385,385,,215,227.5,235,235,,330,360,-380,360,,980,SBD
+9,Tï¿½mas Darri ï¿½orsteinsson,,M,,,IS,,Classic_raw,CLASH OF TITANS,125,All,340,370,385,385,,215,227.5,235,235,,330,360,-380,360,,980,SBD
 10,Konrad Blew?zka,,M,,,PL,,Classic_raw,CLASH OF TITANS,120.2,All,385,402.5,-412.5,402.5,,210,215,-220,215,,345,-365,-365,345,,962.5,SBD
-11,Tomáš Komjaty,,M,,,SK,,Classic_raw,CLASH OF TITANS,169.5,All,350,367.5,385,385,,215,-230,235,235,,310,340,-370,340,,960,SBD
+11,Tomï¿½ Komjaty,,M,,,SK,,Classic_raw,CLASH OF TITANS,169.5,All,350,367.5,385,385,,215,-230,235,235,,310,340,-370,340,,960,SBD
 12,Andy Huang,,M,,,US,,Classic_raw,CLASH OF TITANS,123.1,All,370,-390,-390,370,,210,215,220,220,,300,320,330,330,,920,SBD
 1,Louis Jacquet,,M,,,FR,,Classic_raw,Division 1 Male,78.1,All,225,240,-250,240,,152.5,162.5,-167.5,162.5,,230,250,-262.5,250,,652.5,SBD
 2,Josh Smith,,M,,,IE,,Classic_raw,Division 1 Male,137.9,All,300,320,335,335,,150,162.5,175,175,,260,280,290,290,,800,SBD
@@ -44,7 +44,7 @@ DQ,Mathis Albessard,,M,,,FR,,Classic_raw,Division 1 Male,108.9,All,240,250,-260,
 1,Christopher Kissane,,M,,,,,Classic_raw,Division 2 Male,78.9,All,185,195,205,205,,130,140,145,145,,215,230,240,240,,590,SBD
 2,Ivan Mitkov,,M,,,,,Classic_raw,Division 2 Male,113.3,All,227.5,237.5,245,245,,160,170,175,175,,245,260,275,275,,695,SBD
 3,Colm Callan,,M,,,,,Classic_raw,Division 2 Male,99.1,All,190,205,210,210,,145,155,160,160,,250,270,277.5,277.5,,647.5,SBD
-4,Oisín Bergin,,M,,,,,Classic_raw,Division 2 Male,76.7,All,175,185,190,190,,135,142.5,-145,142.5,,212.5,225,-235,225,,557.5,SBD
+4,Oisï¿½n Bergin,,M,,,,,Classic_raw,Division 2 Male,76.7,All,175,185,190,190,,135,142.5,-145,142.5,,212.5,225,-235,225,,557.5,SBD
 5,Nate Fleming,,M,,,,,Classic_raw,Division 2 Male,106.8,All,210,225,240,240,,130,140,-145,140,,255,275,-290,275,,655,SBD
 6,Cillian Duffy,,M,,,,,Classic_raw,Division 2 Male,81.3,All,175,185,-195,185,,137.5,145,-147.5,145,,205,220,235,235,,565,SBD
 7,Lebogang K Tafangombe,,M,,,,,Classic_raw,Division 2 Male,91.8,All,205,220,-230,220,,115,122.5,125,125,,245,-265,-265,245,,590,SBD
@@ -82,4 +82,4 @@ DQ,Mathis Albessard,,M,,,FR,,Classic_raw,Division 1 Male,108.9,All,240,250,-260,
 11,Kevin McDermott,,M,,,IE,,Classic_raw,PRO - AM Male,104.7,All,252.5,270,280,280,,160,167.5,172.5,172.5,,282.5,302.5,317.5,317.5,,770,SBD
 12,Shane Storey,,M,,,IE,,Classic_raw,PRO - AM Male,95.9,All,265,-285,-300,265,,152.5,160,-162.5,160,,275,292.5,-305,292.5,,717.5,SBD
 DQ,Christian Maat,,M,,,,,Classic_raw,PRO - AM Male,96.2,All,-280,-280,-280,,,180,187.5,192.5,192.5,,300,-330,-330,300,,,SBD
-DQ,Matéo Constant,,M,,,FR,,Classic_raw,PRO - AM Male,102,All,-310,-310,-310,,,195,-212.5,212.5,212.5,,320,345,-360,345,,,SBD
+DQ,Matï¿½o Constant,,M,,,FR,,Classic_raw,PRO - AM Male,102,All,-310,-310,-310,,,195,-212.5,212.5,212.5,,320,345,-360,345,,,SBD
