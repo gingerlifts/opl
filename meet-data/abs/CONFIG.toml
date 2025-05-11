@@ -60,4 +60,4 @@
     2410 = ["ExemptWeightClassConsistency"]
     2501 = ["ExemptWeightClassConsistency"]
     2502 = ["ExemptWeightClassConsistency"]
-
+    2504 = ["ExemptWeightClassConsistency","ExemptDivision"]
