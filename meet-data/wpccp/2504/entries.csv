@@ -1,7 +1,7 @@
 Place,Name,Sex,BirthDate,Age,Equipment,Division,BodyweightKg,WeightClassKg,Squat1Kg,Squat2Kg,Squat3Kg,Squat4Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Bench4Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Deadlift4Kg,Best3DeadliftKg,TotalKg,Event
 1,Patience Muldoe,F,2004-04-27,20,Bare,F-JR-A,84.8,90,100,110,120,,120,52.5,60,65,,65,140,155,162.5,,162.5,347.5,SBD
 1,Nicole Pressey,F,1975-09-19,49,Bare,F-M2R-A,67.5,67.5,25,-35,35,,35,32.5,35,37.5,,37.5,50,57.5,62.5,,62.5,135,SBD
-1,Priya Hamel,F,2013-07-23,11,Bare,F-T1R,36.4,44,-45,-52.5,52.5,,52.5,20,-25,-25,,20,60,70,72.5,,72.5,145,SBD
+1,Priya Hamel,F,,,Bare,F-T1R,36.4,44,-45,-52.5,52.5,,52.5,20,-25,-25,,20,60,70,72.5,,72.5,145,SBD
 1,Tia Braithwaite,F,1985-03-18,40,Wraps,F-M1CR,72,75,165,177.5,185,192.5,185,105,115,120.5,122.5,120.5,172.5,192.5,200,,200,505.5,SBD
 1,Amanda Gallo,F,1993-12-31,31,Wraps,F-OCR,64.8,67.5,135,142.5,-150,,142.5,-85,-85,85,,85,147.5,160,-167.5,,160,387.5,SBD
 1,Shirleen Kovar,F,1987-08-10,37,Wraps,F-OCR-A,73.9,75,132.5,140,147.5,,147.5,65,70,-72.5,,70,162.5,175,-182.5,,175,392.5,SBD
@@ -23,7 +23,7 @@ DQ,Karl Johnson,M,1967-12-21,57,Wraps,M-M4CR,90,90,-200,,,,,,,,,,,,,,,,SBD
 1,Colby Casteur,M,2000-01-07,25,Wraps,M-OCR,118.8,125,230,255,272.5,,272.5,172.5,182.5,,,182.5,182.5,205,-227.5,,205,660,SBD
 1,Mayank Gujral,M,1999-10-06,25,Wraps,M-OCR-A,79.4,82.5,160,-172.5,180,,180,100,107.5,-112.5,,107.5,175,187.5,-200,,187.5,475,SBD
 1,Chad Gifford,M,1996-11-13,28,Wraps,M-OCR-A,88.4,90,190,210,220,,220,-122.5,122.5,130,,130,190,210,220,,220,570,SBD
-DQ,Nicholas Chapman,M,1994-05-25,30,Wraps,M-OE,135.1,140,-432.5,-432.5,,,,,,,,,,,,,,,SBD
+DQ,Nicholas Chapman,M,1994-05-25,30,Multi-ply,M-OE,135.1,140,-432.5,-432.5,,,,,,,,,,,,,,,SBD
 1,Grady Harrison,M,2008-09-23,16,Wraps,M-T2CR,86.2,90,165,177.5,187.5,,187.5,110,120,127.5,,127.5,170,180,-187.5,,180,495,SBD
 1,Paxten Therrien,M,2008-12-11,16,Wraps,M-T2CR-A,58.9,60,77.5,82.5,90,,90,70,75,77.5,,77.5,107.5,122.5,137.5,,137.5,305,SBD
 1,Logan Achtemichuk,M,2008-05-27,16,Wraps,M-T2CR-A,70.8,75,142.5,155,165,,165,95,102.5,-110,,102.5,200,215,225,,225,492.5,SBD
