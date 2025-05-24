@@ -713,7 +713,7 @@ pub enum Federation {
     IBSA,
 
     /// International Drug Free Powerlifting Association.
-    #[serde(rename = "IntDFPA")]
+    #[serde(rename = "INTDFPA")]
     #[strum(to_string = "IntDFPA", serialize = "intdfpa")]
     IntDFPA,
 
