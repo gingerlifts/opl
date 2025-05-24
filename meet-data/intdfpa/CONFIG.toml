@@ -1,9 +1,4 @@
-# Configuration for the USAPL.
-
-# The USAPL is in such a bad state that it makes sense to partially-configure it.
-[options]
-    valid_since = "2017-07-01"
-    require_manual_disambiguation = true
+# Configuration for the IndDFPA.
 
 [divisions]
     # Official division names are as described in an email from the USAPL
@@ -409,42 +404,22 @@
 
 [weightclasses.default_M]
     classes = ["52","56","60","67.5","75","82.5","90","100","110","125","140","140+"]
-    date_range=["2022-01-01","9999-01-01"]
+    date_range=["2025-05-10","9999-01-01"]
     sex = "M"
 
 [weightclasses.default_F]
     classes = ["44","48","52","56","60","65","70","75","82.5","90","100","100+"]
-    date_range=["2025-01-01","9999-01-01"]
-    sex = "F"
-
-[weightclasses.year2024_F]
-    classes = ["44","48","52","56","60","67.5","75","82.5","90","100","100+"]
-    date_range=["2022-01-01","2024-12-31"]
-    sex = "F"
-
-[weightclasses.year2021_M]
-    classes = ["59","66","74","83","93","105","120","120+"]
-    date_range=["2015-01-01","2021-12-31"]
-    sex = "M"
-
-[weightclasses.year2021_F]
-    classes = ["47","52","57","63","69","76","84","84+"]
-    date_range=["2021-01-01","2021-12-31"]
+    date_range=["2025-05-10","9999-01-01"]
     sex = "F"
 
 [weightclasses.default_Mx]
     classes = ["44","48","52","56","60","67.5","75","82.5","90","100","110","125","140","140+"]
-    date_range=["2021-01-01","9999-01-01"]
+    date_range=["2025-05-10","9999-01-01"]
     sex = "Mx"
-
-[weightclasses.year2020_F]
-    classes = ["47","52","57","63","72","84","84+"]
-    date_range=["2015-01-01","2020-12-31"]
-    sex = "F"
 
 [weightclasses.junior_M]
     classes = ["52","56","60","67.5","75","82.5","90","100","110","125","140","140+"]
-    date_range=["2022-01-01","9999-01-01"]
+    date_range=["2025-05-10","9999-01-01"]
     sex = "M"
     divisions = [
         "MR-T", "MR-T1", "MR-T2", "MR-T3", "MR-TJ", "MR-Jr",
@@ -454,466 +429,25 @@
 
 [weightclasses.junior_F]
     classes = ["44","48","52","56","60","65","70","75","82.5","90","100","100+"]
-    date_range=["2025-01-01","9999-01-01"]
+    date_range=["2025-05-10","9999-01-01"]
     sex = "F"
     divisions = [
         "FR-T", "FR-T1", "FR-T2", "FR-T3", "FR-TJ", "FR-Jr",
         "F-T", "F-T1", "F-T2", "F-T3", "F-TJ", "F-Jr",
     "FR-JV", "F-JV", "FR-V", "F-V", "FR-HS", "F-HS", "FR-C", "F-C"
-    ]
-
-
-[weightclasses.year2024_junior_F]
-    classes = ["44","48","52","56","60","67.5","75","82.5","90","100","100+"]
-    date_range=["2022-01-01","2024-12-31"]
-    sex = "F"
-    divisions = [
-        "FR-T", "FR-T1", "FR-T2", "FR-T3", "FR-TJ", "FR-Jr",
-        "F-T", "F-T1", "F-T2", "F-T3", "F-TJ", "F-Jr",
-    "FR-JV", "F-JV", "FR-V", "F-V", "FR-HS", "F-HS", "FR-C", "F-C"
-    ]
-
-[weightclasses.year2021_junior_M]
-    classes = ["53","59","66","74","83","93","105","120","120+"]
-    date_range=["2015-01-01","2021-12-31"]
-    sex = "M"
-    divisions = [
-        "MR-T", "MR-T1", "MR-T2", "MR-T3", "MR-TJ", "MR-Jr",
-        "M-T", "M-T1", "M-T2", "M-T3", "M-TJ", "M-Jr",
-	"MR-JV", "M-JV", "MR-V", "M-V", "MR-HS", "M-HS", "MR-C", "M-C"
-    ]
-
-[weightclasses.year2021_junior_F]
-    classes = ["43","47","52","57","63","69","76","84","84+"]
-    date_range=["2021-01-01","2021-12-31"]
-    sex = "F"
-    divisions = [
-        "FR-T", "FR-T1", "FR-T2", "FR-T3", "FR-TJ", "FR-Jr",
-        "F-T", "F-T1", "F-T2", "F-T3", "F-TJ", "F-Jr",
-	"FR-JV", "F-JV", "FR-V", "F-V", "FR-HS", "F-HS", "FR-C", "F-C"
-    ]
-
-[weightclasses.year2020_junior_F]
-    classes = ["43","47","52","57","63","72","84","84+"]
-    date_range=["2015-01-01","2020-12-31"]
-    sex = "F"
-    divisions = [
-        "FR-T", "FR-T1", "FR-T2", "FR-T3", "FR-TJ", "FR-Jr",
-        "F-T", "F-T1", "F-T2", "F-T3", "F-TJ", "F-Jr",
-	"FR-JV", "F-JV", "FR-V", "F-V", "FR-HS", "F-HS", "FR-C", "F-C"
     ]
 
 [weightclasses.youth_M]
     classes = ["30","35","40","44","48","52","56","60","67.5","75","82.5","90","100","110","125","140","140+"]
-    date_range=["2022-01-01","9999-01-01"]
+    date_range=["2025-05-10","9999-01-01"]
     sex = "M"
     divisions = ["MR-Y", "MR-Y1", "MR-Y2", "MR-Y3", "M-Y", "M-Y1", "M-Y2", "M-Y3"]
 
 [weightclasses.youth_F]
     classes = ["30","35","40","44","48","52","56","60","65","70","75","82.5","90","100","100+"]
-    date_range=["2025-01-01","9999-01-01"]
+    date_range=["2025-05-10","9999-01-01"]
     sex = "F"
     divisions = ["FR-Y", "FR-Y1", "FR-Y2", "FR-Y3", "F-Y", "F-Y1", "F-Y2", "F-Y3"]
-
-
-[weightclasses.year2024_youth_F]
-    classes = ["30","35","40","44","48","52","56","60","67.5","75","82.5","90","100","100+"]
-    date_range=["2022-01-01","2024-12-31"]
-    sex = "F"
-    divisions = ["FR-Y", "FR-Y1", "FR-Y2", "FR-Y3", "F-Y", "F-Y1", "F-Y2", "F-Y3"]
-
-[weightclasses.year2021_youth_M]
-    classes = ["30","35","40","44","48","53","59","66","74","83","93","105","120","120+"]
-    date_range=["2015-01-01","2021-12-31"]
-    sex = "M"
-    divisions = ["MR-Y", "MR-Y1", "MR-Y2", "MR-Y3", "M-Y", "M-Y1", "M-Y2", "M-Y3"]
-
-[weightclasses.year2021_youth_F]
-    classes = ["30","35","40","43","47","52","57","63","69","76","84","84+"]
-    date_range=["2021-01-01","2021-12-31"]
-    sex = "F"
-    divisions = ["FR-Y", "FR-Y1", "FR-Y2", "FR-Y3", "F-Y", "F-Y1", "F-Y2", "F-Y3"]
-
-[weightclasses.year2020_youth_F]
-    classes = ["30","35","40","43","47","52","57","63","72","84","84+"]
-    date_range=["2015-01-01","2020-12-31"]
-    sex = "F"
-    divisions = ["FR-Y", "FR-Y1", "FR-Y2", "FR-Y3", "F-Y", "F-Y1", "F-Y2", "F-Y3"]
-
-[weightclasses.old_M]
-    classes = ["52","56","60","67.5","75","82.5","90","100","110","125","125+"]
-    date_range = ["0000-01-01","2014-12-31"]
-    sex = "M"
-
-[weightclasses.old_F]
-    classes = ["44","48","52","56","60","67.5","75","82.5","90","90+"]
-    date_range = ["0000-01-01","2014-12-31"]
-    sex = "F"
 
 [exemptions]
-    # 2012 IPF Weight Classes (not widely adopted until 2015).
-    2012-08-03 = ["ExemptWeightClassConsistency"]
-
-    # 2013 IPF Weight Classes (not widely adopted until 2015).
-    NS-2013-01 = ["ExemptWeightClassConsistency", "ExemptDivision"]
-    NS-2013-03 = ["ExemptWeightClassConsistency"]
-
-    # 2014 IPF Weight Classes (not widely adopted until 2015).
-    AZ-2014-01 = ["ExemptWeightClassConsistency"]
-    NS-2014-01 = ["ExemptWeightClassConsistency"]
-    NS-2014-02 = ["ExemptWeightClassConsistency"]
-    NS-2014-03 = ["ExemptWeightClassConsistency"]
-    NS-2014-04 = ["ExemptWeightClassConsistency"]
-    NS-2014-05 = ["ExemptWeightClassConsistency"]
-    NS-2014-06 = ["ExemptWeightClassConsistency"]
-    NS-2014-07 = ["ExemptWeightClassConsistency"]
-    NS-2014-08 = ["ExemptWeightClassConsistency"]
-    NS-2014-09 = ["ExemptWeightClassConsistency"]
-    USAPL-2014-01 = ["ExemptWeightClassConsistency"]
-
-    # 2016 Traditional Weight Classes.
-    IA-2016-01 = ["ExemptWeightClassConsistency"]
-    LA-2016-03 = ["ExemptWeightClassConsistency"]
-    NS-2016-02 = ["ExemptWeightClassConsistency"]
-    NS-2016-09 = ["ExemptWeightClassConsistency"]
-    OH-2016-03 = ["ExemptWeightClassConsistency"]
-    PA-2016-10 = ["ExemptWeightClassConsistency"]
-    SD-2016-02 = ["ExemptWeightClassConsistency"]
-    WI-2016-03 = ["ExemptWeightClassConsistency"]
-    WI-2016-13 = ["ExemptWeightClassConsistency"]
-    WI-2016-08 = ["ExemptWeightClassConsistency"]
-    NS-2016-07 = ["ExemptDuplicates"] # With RG-2016-06.
-    RG-2016-06 = ["ExemptDuplicates"] # With NS-2016-07.
-
-    # 2017 Traditional Weight Classes.
-    GA-2017-01 = ["ExemptWeightClassConsistency"]
-    IA-2017-04 = ["ExemptWeightClassConsistency"]
-    LA-2017-07 = ["ExemptWeightClassConsistency"]
-    NS-2017-05 = ["ExemptWeightClassConsistency"]
-    MI-2017-07 = ["ExemptWeightClassConsistency"]
-    MN-2017-02 = ["ExemptWeightClassConsistency"]
-    SD-2017-02 = ["ExemptWeightClassConsistency"]
-    WI-2017-01 = ["ExemptWeightClassConsistency"]
-    WI-2017-07 = ["ExemptWeightClassConsistency"]
-    WI-2017-17 = ["ExemptWeightClassConsistency"]
-
-    # 2018 Traditional Weight Classes.
-    WI-2018-01 = ["ExemptWeightClassConsistency"]
-    WI-2018-09 = ["ExemptWeightClassConsistency"]
-
-    # 2020 exemptions.
-    USAPL-2020-02 = ["ExemptWeightClassConsistency"] # No weight classes used.
-    USAPL-2020-04 = ["ExemptWeightClassConsistency"] # No weight classes used.
-    USAPL-2020-06 = ["ExemptWeightClassConsistency"] # No weight classes used.
-
-	# 2021 exemptions.
-	WI-2021-07 = ["ExemptWeightClassConsistency"] # Used an incorrect women's class.
-    VA-2021-05 = ["ExemptDivision"] # Lifter under 14 in the Open division.
-    AL-2021-03 = ["ExemptDivision"] # Lifter under 14 in the Open division.
-    NJ-2021-02 = ["ExemptDivision"] # Lifter under 14 in the Open division.
-    WI-2021-04 = ["ExemptDivision"] # Lifter under 14 in the Open division.
-    SC-2021-04 = ["ExemptDivision"] # Lifter under 14 in the Open division.
-    VA-2021-09 = ["ExemptWeightClassConsistency"] # No weight classes used.
-    LA-2021-10 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    MA-2021-13 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    WI-2021-18 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    FL-2021-14 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    WI-2021-17 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    NS-2021-07 = ["ExemptDuplicates"] # With NS-2021-07-B.
-    NS-2021-07-B = ["ExemptDuplicates"] # With NS-2021-07.
-
-    # 2022 exemptions.
-    WI-2022-15 = ["ExemptDivision"] # Lifter under 14 in the Open division.
-    NS-2022-01 = ["ExemptWeightClassConsistency"] # No weight classes used.
-    NS-2022-01-B = ["ExemptWeightClassConsistency"] # No weight classes used.
-    NS-2022-01-C = ["ExemptWeightClassConsistency"] # No weight classes used.
-    NS-2022-01-D = ["ExemptWeightClassConsistency"] # No weight classes used.
-    NS-2022-01-E = ["ExemptWeightClassConsistency"] # No weight classes used.
-    NS-2022-01-F = ["ExemptWeightClassConsistency"] # No weight classes used.
-    NS-2022-01-H = ["ExemptWeightClassConsistency", "ExemptDivision"] # No weight classes used + several Raw lifters in Single-ply
-    MN-2022-01 = ["ExemptWeightClassConsistency"] # No weight classes used for Open lifters.
-    LA-2022-04 = ["ExemptWeightClassConsistency", "ExemptDivision"] # Weight classes were combined and scored by formula
-    WI-2022-04 = ["ExemptWeightClassConsistency"] # No weight classes used.
-    LA-2022-08 = ["ExemptWeightClassConsistency", "ExemptDivision"] # Weight classes were combined and scored by formula
-    WI-2022-10 = ["ExemptDivision"] # Lifter under 14 in the Open division.
-    WI-2022-10-B = ["ExemptDivision"] # Lifter under 14 in the Open division.
-    LA-2022-07 = ["ExemptWeightClassConsistency"] # No weight classes used.
-    LA-2022-06 = ["ExemptWeightClassConsistency", "ExemptDivision"] # Some weight classes were combined and scored by formula
-    LA-2022-01 = ["ExemptDivision"] # Lifter under 14 in the Open division.
-    MN-2022-10 = ["ExemptWeightClassConsistency"] # No weight classes used.
-    MA-2022-04 = ["ExemptWeightClassConsistency", "ExemptDivision"] # Some weight classes were combined and scored by formula
-    LA-2022-09 = ["ExemptWeightClassConsistency", "ExemptDivision"] # Some weight classes were combined and scored by formula
-    NH-2022-03 = ["ExemptWeightClassConsistency", "ExemptDivision"] # Some weight classes were combined and scored by formula
-    PA-2022-19 = ["ExemptDivision"] # Out-of-state (guest) lifters competed for placing.
-    MO-2022-07 = ["ExemptWeightClassConsistency", "ExemptDivision"] # Weight classes were combined and scored by formula
-    WI-2022-16 = ["ExemptWeightClassConsistency"] # No weight classes used.
-    NE-2022-06 = ["ExemptWeightClassConsistency"] # No weight classes used.
-    MN-2022-12 = ["ExemptWeightClassConsistency"] # No weight classes used.
-    PA-2022-12 = ["ExemptWeightClassConsistency"] # No weight classes used.
-    IL-2022-05 = ["ExemptDivision"] # Lifter under 14 in the Open division.
-    LA-2022-11 = ["ExemptWeightClassConsistency", "ExemptDivision"] # Some weight classes were combined and scored by formula
-    MA-2022-12 = ["ExemptWeightClassConsistency", "ExemptDivision"] # Weight classes were combined and scored by formula
-    GA-2022-12 = ["ExemptWeightClassConsistency"] # No weight classes used.
-    LA-2022-12 = ["ExemptWeightClassConsistency"] # Weight classes were combined and scored by formula
-    SC-2022-09 = ["ExemptWeightClassConsistency"] # No weight classes used.
-    NH-2022-04 = ["ExemptWeightClassConsistency", "ExemptDivision"] # Weight classes were combined and scored by formula
-    MN-2022-09 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
-    PA-2022-14 = ["ExemptWeightClassConsistency"] # Meet results sorted by formula.
-    PA-2023-09 = ["ExemptWeightClassConsistency"] # No weight classes reported
-
-    # 2023 exemptions.
-    NY-2023-07 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
-    LA-2023-01 = ["ExemptWeightClassConsistency", "ExemptDivision"] # Weight classes were combined and scored by formula
-    IL-2023-01 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
-    PA-2023-08 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
-    LA-2023-04 = ["ExemptWeightClassConsistency", "ExemptDivision"] # Weight classes were combined and scored by formula
-    MO-2023-02 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
-    NS-2023-03 = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2023-03-B = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2023-03-C = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2023-03-D = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2023-03-E = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2023-03-F = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2023-03-G = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2023-03-H = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2023-03-I = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2023-03-J = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    MN-2023-03 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
-    CO-2023-03 = ["ExemptWeightClassConsistency"] # Day 1 (primetime) was scored by formula.
-    IL-2023-07 = ["ExemptWeightClassConsistency"] # Weight classes were combined and scored by formula
-    SC-2023-03 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
-    WI-2023-10 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
-    TX-2023-37 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
-    PA-2023-18 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    AUS-2023-25 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    NS-2023-09 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
-    NS-2023-09-B = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
-    WI-2023-19 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    PA-2023-10 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    MO-2023-09 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    WI-2023-20 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    CA-2023-33 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-
-    # 2024 exemptions.
-    NS-2024-03 = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2024-03-B = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2024-03-C = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2024-03-D = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2024-03-E = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2024-03-F = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2024-03-G = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2024-03-H = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2024-03-I = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    NS-2024-03-J = ["ExemptWeightClassConsistency"] # Arnold (scored by formula)
-    LA-2024-06 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    PA-2024-14 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    LA-2024-02 = ["ExemptWeightClassConsistency", "ExemptDivision"] # Weight classes were combined and scored by formula
-    NE-2024-04 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    WI-2024-13 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    FL-2024-01 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
-    VA-2024-06 = ["ExemptLiftOrder"] # See issue #20902
-    NY-2024-13 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
-    IL-2024-12 = ["ExemptWeightClassConsistency"] # Weight classes were combined and scored by formula
-    NJ-2024-10 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
-    TX-2024-48 = ["ExemptWeightClassConsistency"] # Meet was scored by formula.
-    PA-2024-10 = ["ExemptWeightClassConsistency"] # No weight classes reported.
-    TX-2024-56 = ["ExemptWeightClassConsistency"] # Pro Series Finals (scored by formula)
-    MA-2024-11 = ["ExemptWeightClassConsistency", "ExemptDivision"] # Carnage at the Coluseum (scored by formula)
-
-    # 2025 exemptions
-    PA-2025-06 = ["ExemptWeightClassConsistency"] # Looks to be scored by formula
-    PA-2025-07 = ["ExemptWeightClassConsistency","ExemptDivision"] # No weight classes reported
-    GA-2025-02 = ["ExemptWeightClassConsistency","ExemptDivision"] # No weight classes reported
-    LA-2025-01 = ["ExemptWeightClassConsistency"] # No weight classes reported
-    PA-2025-02 = ["ExemptWeightClassConsistency"] # No weight classes reported
-    KS-2025-01 = ["ExemptWeightClassConsistency"] # No weight classes reported
-    NY-2025-10 =  ["ExemptWeightClassConsistency"] # No weight classes reported - scored by formula
-    NS-2025-06-F = ["ExemptWeightClassConsistency"] # scored by formula
-    NS-2025-06-B = ["ExemptWeightClassConsistency"] # scored by formula
-    NS-2025-06-E = ["ExemptWeightClassConsistency"] # scored by formula
-    IL-2025-03 = ["ExemptWeightClassConsistency"] # scored by formula
-    NS-2025-06 = ["ExemptWeightClassConsistency"] # scored by formula
-    NS-2025-06-D = ["ExemptWeightClassConsistency"] # scored by formula
-    NS-2025-06-C = ["ExemptWeightClassConsistency"] # scored by formula
-    PA-2025-09 = ["ExemptWeightClassConsistency"] # scored by formula
-    NY-2025-17 = ["ExemptWeightClassConsistency"] # scored by formula
-    WI-2025-14 = ["ExemptWeightClassConsistency"]
-    ME-2025-01 = ["ExemptWeightClassConsistency","ExemptDivision"]
-    PA-2025-21 = ["ExemptWeightClassConsistency"]
-    HKG-2025-01 = ["ExemptWeightClassConsistency"]
-    NE-2025-05 = ["ExemptWeightClassConsistency"]
-    MN-2025-01 = ["ExemptWeightClassConsistency"]
-    PA-2025-03 = ["ExemptWeightClassConsistency"]
-    WA-2025-06 = ["ExemptWeightClassConsistency"]
-    PA-2025-22 = ["ExemptWeightClassConsistency"]
-
-
-
-    # Miscellaneous exemptions.
-    AK-2014-04 = ["ExemptWeightClassConsistency"] # Unknown bodyweights and classes.
-    IA-2014-01 = ["ExemptWeightClassConsistency"] # Unknown bodyweights and classes.
-    IA-2015-02 = ["ExemptWeightClassConsistency"] # Unknown bodyweights and classes.
-    NS-2015-04 = ["ExemptWeightClassConsistency"] # Unknown bodyweights and classes.
-    NS-2017-04 = ["ExemptDivision"] # USAPL let a 38.5 lifter compete M1 (39.5-48.5).
-    NS-2018-01 = ["ExemptDivision"] # Ashton Rouska wore Wraps in Single-ply.
-    2019-03-03 = ["ExemptDivision"] # Amanda Lawrence was Raw in Single-ply.
-    GA-2019-05 = ["ExemptDivision"] # Heavyweight/Lightweight.
-    NS-2019-02 = ["ExemptDivision"] # Jennifer Thompson benched Raw in Single-ply.
-    WI-2018-24 = ["ExemptDivision"] # Brett Gildenzoph wore Wraps in Single-ply.
-    NS-2022-03-A = ["ExemptDivision"] # Pirro Prifti was Raw in Single-ply.
-
-    # Temporary exemptions because Masters divisions are based on Age as of 2024-01-01
-    VA-2024-09 = ["ExemptDivision"]
-    LA-2024-01 = ["ExemptDivision"]
-    IN-2024-02 = ["ExemptDivision"]
-    OH-2024-01 = ["ExemptDivision"]
-    UT-2024-01 = ["ExemptDivision"]
-    CA-2024-02 = ["ExemptDivision"]
-    MD-2024-01 = ["ExemptDivision"]
-    WY-2024-01 = ["ExemptDivision"]
-    TX-2024-03 = ["ExemptDivision"]
-    NE-2024-03 = ["ExemptDivision"]
-    OH-2024-03 = ["ExemptDivision"]
-    PA-2024-12 = ["ExemptDivision"]
-    NY-2024-10 = ["ExemptDivision"]
-    KS-2024-01 = ["ExemptDivision"]
-    TX-2024-08 = ["ExemptDivision"]
-    WA-2024-03 = ["ExemptDivision"]
-    PA-2024-13 = ["ExemptDivision"]
-    KS-2024-02 = ["ExemptDivision"]
-    DE-2024-01 = ["ExemptDivision"]
-    NC-2024-01 = ["ExemptDivision"]
-    WA-2024-04 = ["ExemptDivision"]
-    CO-2024-01 = ["ExemptDivision"]
-    FL-2024-04 = ["ExemptDivision"]
-    NY-2024-16 = ["ExemptDivision"]
-    OR-2024-01 = ["ExemptDivision"]
-    NY-2024-02 = ["ExemptDivision"]
-    NS-2024-06 = ["ExemptDivision"]
-    VA-2024-07 = ["ExemptDivision"]
-    MI-2024-02 = ["ExemptDivision"]
-    CO-2024-02 = ["ExemptDivision"]
-    NY-2024-01 = ["ExemptDivision"]
-    MO-2024-01 = ["ExemptDivision"]
-    TX-2024-02 = ["ExemptDivision"]
-    WI-2024-09 = ["ExemptDivision"]
-    WV-2024-01 = ["ExemptDivision"]
-    NV-2024-03 = ["ExemptDivision"]
-    IN-2024-01 = ["ExemptDivision"]
-    IN-2024-07 = ["ExemptDivision"]
-    NJ-2024-04 = ["ExemptDivision"]
-    TX-2024-38 = ["ExemptDivision"]
-    NY-2024-12 = ["ExemptDivision"]
-    NC-2024-05 = ["ExemptDivision"]
-    AK-2024-01 = ["ExemptDivision"]
-    FL-2024-13 = ["ExemptDivision"]
-    WA-2024-01 = ["ExemptDivision"]
-    MA-2024-07 = ["ExemptDivision"]
-    WI-2024-12 = ["ExemptDivision"]
-    TX-2024-01 = ["ExemptDivision"]
-    NLD-2024-01 = ["ExemptDivision"]
-    HI-2024-02 = ["ExemptDivision"]
-    MI-2024-08 = ["ExemptDivision"]
-    TX-2024-17 = ["ExemptDivision"]
-    MD-2024-05 = ["ExemptDivision"]
-    PA-2024-20 = ["ExemptDivision"]
-    NY-2024-26 = ["ExemptDivision"]
-    CT-2024-03 = ["ExemptDivision"]
-    INT-2024-01 = ["ExemptDivision"]
-    ENG-2024-01 = ["ExemptDivision"]
-    AUS-2024-15 = ["ExemptDivision"]
-    CO-2024-03 = ["ExemptDivision"]
-    WY-2024-03 = ["ExemptDivision"]
-    MD-2024-07 = ["ExemptDivision"]
-    IL-2024-09 = ["ExemptDivision"]
-    MO-2024-05 = ["ExemptDivision"]
-    PA-2024-03 = ["ExemptDivision"]
-    REG-2024-06 = ["ExemptDivision"]
-    REG-2024-07-B = ["ExemptDivision"]
-    REG-2024-01 = ["ExemptDivision"]
-    IN-2024-08 = ["ExemptDivision"]
-    TX-2024-41 = ["ExemptDivision"]
-    PA-2024-21 = ["ExemptDivision"]
-    OH-2024-07 = ["ExemptDivision"]
-    NS-2024-04-B = ["ExemptDivision"]
-    REG-2024-03 = ["ExemptDivision"]
-    VA-2024-03 = ["ExemptDivision"]
-    CA-2024-28 = ["ExemptDivision"]
-    MD-2024-06 = ["ExemptDivision"]
-    NM-2024-02 = ["ExemptDivision"]
-    MI-2024-05 = ["ExemptDivision"]
-    AZ-2024-02 = ["ExemptDivision"]
-    ENG-2024-04 = ["ExemptDivision"]
-    NS-2024-05 = ["ExemptDivision"]
-    WA-2024-07 = ["ExemptDivision"]
-    AUS-2024-21 = ["ExemptDivision"]
-    MI-2024-09 = ["ExemptDivision"]
-    PA-2024-11 = ["ExemptDivision"]
-    AUS-2024-12 = ["ExemptDivision"]
-    TX-2024-42 = ["ExemptDivision"]
-    TX-2024-59 = ["ExemptDivision"]
-    OR-2024-02 = ["ExemptDivision"]
-    ENG-2024-02 = ["ExemptDivision"]
-    WI-2024-28 = ["ExemptDivision"]
-    CO-2024-07 = ["ExemptDivision"]
-    GA-2024-14 = ["ExemptDivision"]
-    VA-2024-26 = ["ExemptDivision"]
-    MI-2024-11 = ["ExemptDivision"]
-    AUS-2024-22 = ["ExemptDivision"]
-    TN-2024-03 = ["ExemptDivision"]
-    IA-2025-01 = ["ExemptDivision"]
-    NE-2025-01 = ["ExemptDivision"]
-    IL-2025-05 = ["ExemptDivision"]
-    SC-2025-01 = ["ExemptDivision"]
-    KOR-2025-01 = ["ExemptDivision"]
-    KS-2025-03 = ["ExemptDivision"]
-    GA-2025-01 = ["ExemptDivision"]
-    WA-2025-01 = ["ExemptDivision"]
-    AR-2025-01 = ["ExemptDivision"]
-    PA-2025-05 = ["ExemptDivision"]
-    WI-2025-01 = ["ExemptDivision"] 
-    MN-2025-02 = ["ExemptDivision"]
-    IN-2025-02 = ["ExemptDivision"]
-    TX-2025-01 = ["ExemptDivision"]
-    PA-2025-04 = ["ExemptDivision"]
-    CA-2025-02 = ["ExemptDivision"]
-    CO-2025-01 = ["ExemptDivision"]
-    NY-2025-04 = ["ExemptDivision"]
-    TX-2025-09 = ["ExemptDivision"]
-    VA-2025-17 = ["ExemptDivision"]
-    HI-2025-01 = ["ExemptDivision"]
-    NC-2025-01 = ["ExemptDivision"]
-    SC-2025-03 = ["ExemptDivision"]
-    FL-2025-09 = ["ExemptDivision"]
-    NY-2025-01 = ["ExemptDivision"]
-    IL-2025-06 = ["ExemptDivision"]
-    CA-2025-04 = ["ExemptDivision"]
-    MO-2025-01 = ["ExemptDivision"]
-    MI-2025-02 = ["ExemptDivision"]
-    KOR-2025-04 = ["ExemptDivision"]
-    NY-2025-11 = ["ExemptDivision"]
-    UT-2025-02 = ["ExemptDivision"]
-    FL-2025-10 = ["ExemptDivision"]
-    MD-2025-01 = ["ExemptDivision"]
-    WA-2025-03 = ["ExemptDivision"]
-    TX-2025-29 = ["ExemptDivision"]
-    HI-2025-02 = ["ExemptDivision"]
-    FL-2025-13 = ["ExemptDivision"]
-    PA-2025-11 = ["ExemptDivision"]
-    MO-2025-02 = ["ExemptDivision"]
-    MD-2025-05 = ["ExemptDivision"]
-    GA-2025-03 = ["ExemptDivision"]
-    WY-2025-04 = ["ExemptDivision"]
-    TX-2025-05 = ["ExemptDivision"]
-    CO-2025-02 = ["ExemptDivision"]
-    WA-2025-07 = ["ExemptDivision"]
-    IN-2025-04 = ["ExemptDivision"]
-    TN-2025-01 = ["ExemptDivision"]
-    NC-2025-05 = ["ExemptDivision"]
-    KS-2025-02 = ["ExemptDivision"]
-    VA-2025-03 = ["ExemptDivision"]
-    NY-2025-02 = ["ExemptDivision"]
-    TX-2025-12 = ["ExemptDivision"]
-
-
-
+   
