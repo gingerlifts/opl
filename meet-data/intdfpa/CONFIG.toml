@@ -1,4 +1,4 @@
-# Configuration for the IndDFPA.
+# Configuration for the IntDFPA.
 
 [divisions]
     # Official division names are as described in an email from the USAPL
@@ -449,5 +449,8 @@
     sex = "F"
     divisions = ["FR-Y", "FR-Y1", "FR-Y2", "FR-Y3", "F-Y", "F-Y1", "F-Y2", "F-Y3"]
 
+
 [exemptions]
-   
+
+
+
