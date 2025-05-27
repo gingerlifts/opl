@@ -1,6 +1,6 @@
 Place,Sex,WeightClassKg,BodyweightKg,Name,Team,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,TotalKg,Division,Equipment,BirthYear,BirthDate,Event
 1,M,59,56.35,Tiko Virtanen,TVN,70,77.5,80,80.0,80,Under 18,Raw,2007,,B
-1,M,74,67.30,Petri Niemi,TVN,75,,-75,75.0,75,Over 50,Raw,1971,,B
+1,M,74,67.30,Petri Niemi,TVN,75,,,75.0,75,Over 50,Raw,1971,,B
 1,M,93,92.95,Eelis Hannuksela,TVN,170,-175,,170.0,170,Open,Raw,1994,,B
 1,M,105,103.95,Asko Lähteenmaa,TVN,140,150,-155,150.0,150,Over 50,Raw,1974,,B
 1,M,105,104.05,Heikki Ikonen,TVN,102.5,107.5,110,110.0,110,Over 60,Raw,1961,,B
