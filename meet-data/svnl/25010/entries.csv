@@ -1,6 +1,6 @@
 Place,Sex,WeightClassKg,BodyweightKg,Name,Team,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Best3DeadliftKg,TotalKg,Division,Equipment,BirthYear,BirthDate,Event
 1,F,57,56.85,Alina Mattsén,ÅKK,125,-130,130,130,75,77.5,-80,77.5,147.5,155,165,165,372.5,Open,Raw,1999,,SBD
-1,F,63,63,Erika Gadzová,ÅKK,75,80,-85,80,52.5,57.5,-60,57.5,110,120,122.5,122.5,260,Open,Raw,1990,,SBD
+1,F,63,63,Erika Gadžová,ÅKK,75,80,-85,80,52.5,57.5,-60,57.5,110,120,122.5,122.5,260,Open,Raw,1990,,SBD
 1,F,69,65.15,Vanessa Rosbäck,ÅKK,100,-105,-105,100,55,57.5,-60,57.5,115,120,125,125,282.5,Open,Raw,2005,,SBD
 1,F,76,73.20,Paulina Lindblad,ÅKK,125,130,135,135,77.5,82.5,-85,82.5,155,162.5,167.5,167.5,385,Open,Raw,1989,,SBD
 1,M,74,69.75,Elis Norrgård,ÅKK,140,150,155,155,100,105,-107.5,105,180,190,200,200,460,Open,Raw,2006,,SBD
