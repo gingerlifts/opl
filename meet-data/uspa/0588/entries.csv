@@ -1,5 +1,5 @@
 Place,Name,State,WeightClassKg,BodyweightKg,Age,Best3SquatKg,Best3BenchKg,Best3DeadliftKg,TotalKg,Sex,Division,Equipment,Bench4Kg,Event
-1,Parker Nelson,NV,56,54.4,14,55,45,65,165,F,Juniors 13-15,Raw,,SBD
+1,Parker Nelson #2,NV,56,54.4,14,55,45,65,165,F,Juniors 13-15,Raw,,SBD
 2,Lindsay Wendl,NV,56,54.1,14,42.5,30,50,122.5,F,Juniors 13-15,Raw,,SBD
 1,Johanna Mendez,NV,60,58,19,125,55,142.5,322.5,F,Juniors 18-19,Raw,,SBD
 2,Samantha Hendriks,NV,60,59.2,18,92.5,47.5,97.5,237.5,F,Juniors 18-19,Raw,,SBD
@@ -21,7 +21,7 @@ DQ,Leigh Estrada,NV,67.5,67.4,47,100,-55,135,,F,Masters 45-49,Raw,,SBD
 1,Hai Le,NV,82.5,82,19,205,132.5,242.5,580,M,Juniors 18-19,Raw,,SBD
 2,Christian Aquino #1,NV,82.5,79.5,19,200,120,232.5,552.5,M,Juniors 18-19,Raw,,SBD
 1,Karlo Samiling,NV,82.5,81.5,20,232.5,145,255,632.5,M,Juniors 20-23,Raw,,SBD
-2,Adrian Bernardo,NV,82.5,82.1,22,205,117.5,232.5,555,M,Juniors 20-23,Raw,,SBD
+2,Adrian Bernardo #1,NV,82.5,82.1,22,205,117.5,232.5,555,M,Juniors 20-23,Raw,,SBD
 3,Michael Bemis,NV,82.5,81.1,23,137.5,117.5,230,485,M,Juniors 20-23,Raw,,SBD
 4,Justin Sorge,NV,82.5,80.9,21,145,115,192.5,452.5,M,Juniors 20-23,Raw,,SBD
 5,Jeremiah Alejandro,NV,82.5,80.9,22,135,112.5,175,422.5,M,Juniors 20-23,Raw,,SBD

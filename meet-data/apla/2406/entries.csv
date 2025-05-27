@@ -1,5 +1,5 @@
 Place,Name,BirthDate,Sex,BirthYear,Age,Country,State,Equipment,Division,BodyweightKg,WeightClassKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Best3DeadliftKg,TotalKg,Event
-G,Trinity Ellacott,,F,2000,23,,,Raw,Open,73.8,76,125,132.5,140,140,75,80,85,85,175,185,195,195,420,SBD
+G,Trinity Rushton,,F,2000,23,,,Raw,Open,73.8,76,125,132.5,140,140,75,80,85,85,175,185,195,195,420,SBD
 1,Praveena Thurairajasingam-Mukunthan,,F,2002,21,,,Raw,Junior,41.4,43,-97.5,-97.5,97.5,97.5,47.5,50,-52.5,50,120,125,130,130,277.5,SBD
 1,Jessica Le #1,,F,2003,20,,,Raw,Junior,46.55,47,97.5,105,108,108,52.5,57.5,60,60,126.5,134,140.5,140.5,308.5,SBD
 1,Lisa Vo,,F,2001,22,,,Raw,Junior,50.85,52,115,122.5,127.5,127.5,65,-70,70,70,145,152.5,158,158,355.5,SBD
@@ -108,7 +108,7 @@ DQ,Clayton Johannesen,,M,2004,20,,,Raw,Junior,58.45,59,150,160,167.5,167.5,-102.
 3,Liam Johnston,,M,2001,22,,,Raw,Junior,102.95,105,230,240,250,250,160,170,180,180,275,300,-312.5,300,730,SBD
 4,Mikha Everingham,,M,2002,21,,,Raw,Junior,103.95,105,230,255,268,268,160,170,-175.5,170,260,285,-295,285,723,SBD
 5,Fletcher Masters,,M,2001,22,,,Raw,Junior,101.55,105,240,255,265,265,157.5,165,-170,165,265,280,-300,280,710,SBD
-6,Jack Solomon,,M,2001,22,,,Raw,Junior,104.05,105,222.5,237.5,250,250,140,150,160,160,260,280,292.5,292.5,702.5,SBD
+6,Jack Solomon #2,,M,2001,22,,,Raw,Junior,104.05,105,222.5,237.5,250,250,140,150,160,160,260,280,292.5,292.5,702.5,SBD
 7,Brendan Chand,,M,2004,19,,,Raw,Junior,103.3,105,-245,252.5,-255,252.5,152.5,157.5,160,160,250,262.5,275,275,687.5,SBD
 8,Benjamin Duursma,,M,2003,21,,,Raw,Junior,104.6,105,217.5,235,250,250,130,140,150,150,255,-275,-285,255,655,SBD
 9,Marcho Dube,,M,,,,,Raw,Junior,102.75,105,215,232.5,240,240,140,155,-160,155,220,230,-242.5,230,625,SBD

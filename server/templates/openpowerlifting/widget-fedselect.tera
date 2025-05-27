@@ -46,6 +46,7 @@
   <option value="afpf" {% if selection.federation == "AFPF" %}selected{% endif %}>AFPF - American Frantz Powerlifting Federation</option>
   <option value="americansa" {% if selection.federation == "AmericanSA" %}selected{% endif %}>AmericanSA - American Strength Association</option>
   <option value="amp" {% if selection.federation == "AMP" %}selected{% endif %}>AMP - Powerlifting America [IPF]</option>
+  <option value="ampu" {% if selection.federation == "AmPU" %}selected{% endif %}>AmPU - American Powerlifting Union</option>
   <option value="apa" {% if selection.federation == "APA" %}selected{% endif %}>APA - American Powerlifting Association [WPA]</option>
   <option value="apc" {% if selection.federation == "APC" %}selected{% endif %}>APC - American Powerlifting Committee [GPA/IPO]</option>
   <option value="apf" {% if selection.federation == "APF" %}selected{% endif %}>APF - American Powerlifting Federation [WPC]</option>
@@ -275,6 +276,7 @@
 <optgroup label="{{strings.country.ecuador}}">
   <option value="all-ecuador" {% if selection.federation == "AllEcuador" %}selected{% endif %}>{{strings.selectors.fed.all_ecuador}}</option>
   <option value="feficulp" {% if selection.federation == "FEFICULP" %}selected{% endif %}>FEFICULP - Federación Ecuatoriana de Fisicoculturismo y Potencia [IPF]</option>
+  <option value="wrpf-ecuador" {% if selection.federation == "WRPF-Ecuador" %}selected{% endif %}>WRPF Ecuador</option>
 </optgroup>
 <optgroup label="{{strings.country.egypt}}">
   <option value="all-egypt" {% if selection.federation == "AllEgypt" %}selected{% endif %}>All Egyptian Lifters</option>
@@ -487,6 +489,8 @@
   <option value="gpc-nz" {% if selection.federation == "GPC-NZ" %}selected{% endif %}>GPC-NZ - GPC New Zealand [GPC]</option>
   <option value="ipl-nz" {% if selection.federation == "IPL-NZ" %}selected{% endif %}>IPL-NZ - IPL New Zealand [IPL]</option>
   <option value="nzpf" {% if selection.federation == "NZPF" %}selected{% endif %}>NZPF - New Zealand Powerlifting Federation [IPF]</option>
+  <option value="nzpu" {% if selection.federation == "NZPU" %}selected{% endif %}>NZPU - New Zealand Powerlifting United</option>
+  <option value="nzpu-tested" {% if selection.federation == "NZPUTested" %}selected{% endif %}>NZPU Tested</option>
   <option value="wp-nz" {% if selection.federation == "WP-NZ" %}selected{% endif %}>WP-NZ - World Powerlifting NZ [WP]</option>
 </optgroup>
 <optgroup label="{{strings.country.nicaragua}}">
@@ -645,6 +649,7 @@
 <optgroup label="{{strings.country.turkey}}">
   <option value="all-turkey" {% if selection.federation == "AllTurkey" %}selected{% endif %}>{{strings.selectors.fed.all_turkey}}</option>
   <option value="tpssf" {% if selection.federation == "TPSSF" %}selected{% endif %}>TPSSF [IPF]</option>
+  <option value="turkey-ua" {% if selection.federation == "Turkey-UA" %}selected{% endif %}>Turkey-UA [Unaffiliated]</option>
 </optgroup>
 <optgroup label="{{strings.country.uae}}">
   <option value="all-uae" {% if selection.federation == "AllUAE" %}selected{% endif %}>All UAE Lifters</option>
@@ -676,7 +681,7 @@
   <option value="wppl-ukraine" {% if selection.federation == "WPPL-Ukraine" %}selected{% endif %}>WPPL Ukraine</option>
 </optgroup>
 <optgroup label="{{strings.country.uruguay}}">
-  <option value="all-uruguay" {% if selection.federation == "AllUruguay" %}selected{% endif %}>{{strings.selectors.fed.all_Uruguay}}</option>
+  <option value="all-uruguay" {% if selection.federation == "AllUruguay" %}selected{% endif %}>{{strings.selectors.fed.all_uruguay}}</option>
   <option value="fulp" {% if selection.federation == "FULP" %}selected{% endif %}>FULP - Federación Uruguaya de Levantamiento de Potencia [IPF]</option>
 </optgroup>
 <optgroup label="{{strings.country.usvirginislands}}">
@@ -686,6 +691,7 @@
 <optgroup label="{{strings.country.venezuela}}">
   <option value="all-venezuela" {% if selection.federation == "AllVenezuela" %}selected{% endif %}>{{strings.selectors.fed.all_venezuela}}</option>
   <option value="fevepo" {% if selection.federation == "FEVEPO" %}selected{% endif %}>FEVEPO - Federación Venezolana de Potencia [IPF]</option>
+  <option value="wrpf-venezuela" {% if selection.federation == "WRPF-Venezuela" %}selected{% endif %}>WRPF Venezuela</option>
 </optgroup>
 <optgroup label="{{strings.country.vietnam}}">
   <option value="all-vietnam" {% if selection.federation == "AllVietnam" %}selected{% endif %}>{{strings.selectors.fed.all_vietnam}}</option>

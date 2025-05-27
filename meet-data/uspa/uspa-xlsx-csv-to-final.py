@@ -43,7 +43,6 @@ FIELDNAME_MAP = {
 
 
 def fixup_fieldnames(csv):
-    global FIELDNAME_MAP
     for (i, field) in enumerate(csv.fieldnames):
         csv.fieldnames[i] = FIELDNAME_MAP[field]
     csv.fieldnames[0] = 'Place'
@@ -111,6 +110,7 @@ def integrate_4ths(csv):
 DIVISION_MAP = {
     "Jr": "Youth",
     "JR": "Youth",
+    "Jr 10-12": "Juniors 10-12",
     "Jr 13-15": "Juniors 13-15",
     "Jr 16-17": "Juniors 16-17",
     "Junior 16-17": "Juniors 16-17",
@@ -133,7 +133,6 @@ DIVISION_MAP = {
 
 
 def integrate_stateful_data(csv):
-    global DIVISION_MAP
     csv.append_columns(["Event", "Equipment", "Sex", "Division"])
 
     state_event = ''

@@ -105,7 +105,7 @@
   @include name-color(#3B72FF);
 }
 
-// The sahde of blue used as one of the colors of the University of North Carolina.
+// The shade of blue used as one of the colors of the University of North Carolina.
 .carolinablue {
   @include name-color(#4B9CD3);
 }
@@ -200,6 +200,12 @@
 .canada {
   @include gradient-prereqs($default-color);
   background-image: linear-gradient(to right, #FB3640, #EDF2F4, #FB3640);
+}
+
+// Red, white, and red.
+.switzerland {
+  @include gradient-prereqs($default-color);
+  background-image: linear-gradient(to right, #D52B1E, #FFFFFF, #D52B1E);
 }
 
 // White, red, and white.
@@ -336,6 +342,11 @@
   $yellow: #FFFC00;
   @include gradient-prereqs($blue);
   background-image: linear-gradient(to right, $blue, $yellow);
+}
+
+.blue_to_white_to_orange_to_white_to_red {
+  @include gradient-prereqs($default-color);
+  background-image: linear-gradient(to right, #0036A4, #FFFFFF, #FFAD00, #FFFFFF, #C81026);
 }
 
 .green_to_gray {
@@ -507,6 +518,13 @@
   $teal: #01ECE3;
   @include gradient-prereqs($purple);
   background-image: linear-gradient(to right, $purple, $teal);
+}
+
+.purple_to_white {
+  $purple: #AE76FF;
+  $white: #FFFFFF;
+  @include gradient-prereqs($purple);
+  background-image: linear-gradient(to right, $purple, $white);
 }
 
 .matt_gradient {

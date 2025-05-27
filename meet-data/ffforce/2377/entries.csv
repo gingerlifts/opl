@@ -3,7 +3,7 @@ Place,Name,Division,Equipment,Event,BirthDate,BirthYear,Sex,BodyweightKg,WeightC
 1,Clara Lif,Sub-Juniors,Raw,SBD,,2007,F,50,52,80,87.5,92.5,92.5,50,55,57.5,57.5,90,95,102.5,102.5,252.5
 1,Emily Vanacore,Sub-Juniors,Raw,SBD,,2006,F,60.75,63,102.5,112.5,-117.5,112.5,52.5,-57.5,57.5,57.5,117.5,125,135,135,305
 1,Lea Duquenne,Juniors,Raw,SBD,,2001,F,51.75,52,105,112.5,117.5,117.5,50,-55,55,55,145,152.5,157.5,157.5,330
-1,Penelope Vignette,Juniors,Raw,SBD,,2003,F,56.65,57,112.5,120,-125,120,55,57.5,-60,57.5,135,145,-152.5,145,322.5
+1,Pénélope Vignette,Juniors,Raw,SBD,,2003,F,56.65,57,112.5,120,-125,120,55,57.5,-60,57.5,135,145,-152.5,145,322.5
 2,Lola Mas,Juniors,Raw,SBD,,2002,F,56.6,57,112.5,120,-125,120,55,57.5,-60,57.5,142.5,-152.5,-152.5,142.5,320
 1,Lisa Gavard,Juniors,Raw,SBD,,2004,F,64.7,69,112.5,120,125,125,57.5,62.5,65,65,125,135,-145,135,325
 1,Anais Dominici,Seniors,Raw,SBD,,1993,F,57,57,-80,80,-85,80,47.5,50,52.5,52.5,100,105,107.5,107.5,240
@@ -50,7 +50,7 @@ DQ,Enzo Gilles,Juniors,Raw,SBD,,2000,M,92,93,160,-162.5,-170,160,-100,105,,105,-
 2,Beatrice Arzul,Juniors,Raw,B,,2003,F,67.55,69,,,,,57.5,62.5,-65,62.5,,,,,62.5
 1,Valentine Deblois,Seniors,Raw,B,,1996,F,60.35,63,,,,,-52.5,55,-62.5,55,,,,,55
 1,Emilie Clavier,Masters 1,Raw,B,,1979,F,65.35,69,,,,,82.5,87.5,-92.5,87.5,,,,,87.5
-1,Stephanie Duboux,Masters 1,Raw,B,,1976,F,74.6,76,,,,,82.5,85,87.5,87.5,,,,,87.5
+1,Stéphanie Duboux,Masters 1,Raw,B,,1976,F,74.6,76,,,,,82.5,85,87.5,87.5,,,,,87.5
 1,Andrée Duboux,Masters 4,Raw,B,,1946,F,55.2,57,,,,,50,52.5,55,55,,,,,55
 1,Bastien Heaulme,Juniors,Raw,B,,2003,M,72.15,74,,,,,120,-125,127.5,127.5,,,,,127.5
 2,Eric Yameundieu Titcheu,Juniors,Raw,B,,2003,M,70.6,74,,,,,-110,-110,120,120,,,,,120
