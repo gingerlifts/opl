@@ -11,7 +11,7 @@ Place,Name,Sex,BirthDate,Age,Equipment,Division,BodyweightKg,WeightClassKg,Squat
 7,Giacomo Verucchi,M,,,Single-ply,Junior,91.84,93,205,215,225,225,150,160,165,165,220,-230,230,230,620,SBD
 8,Andrea Scaburri,M,,,Single-ply,Junior,73.74,74,167.5,175,-180,175,105,110,112.5,112.5,215,230,240,240,527.5,SBD
 9,Vittorio Bodrato,M,,,Single-ply,Junior,70.72,74,140,152.5,160,160,100,110,120,120,150,165,180,180,460,SBD
-1,Luca D'alessano,M,,,Single-ply,Junior,90.37,93,-200,200,-220,200,100,-160,-160,100,150,170,202.5,202.5,502.5,SBD
+1,Luca D'Alessano,M,,,Single-ply,Junior,90.37,93,-200,200,-220,200,100,-160,-160,100,150,170,202.5,202.5,502.5,SBD
 1,Federico Ferrari,M,,,Single-ply,Junior,73.55,74,-130,130,142.5,142.5,-87.5,87.5,92.5,92.5,150,165,180,180,415,SBD
 1,Diego Milani,M,,,Single-ply,Senior,73.39,74,245,-255,255,255,160,167.5,172.5,172.5,250,275,-300.5,275,702.5,SBD
 2,Danilo Corrias,M,,,Single-ply,Senior,73.8,74,250,-260,-270,250,-175,-175,175,175,220,235,-242.5,235,660,SBD
@@ -63,7 +63,7 @@ DQ,Lorenzo Corradini,M,,,Single-ply,Senior,73.62,74,240,247.5,-255,247.5,140,152
 4,Luigi Raffaele,M,,,Single-ply,Senior,95.83,105,250,265,280,280,170,177.5,-182.5,177.5,240,260,-280,260,717.5,SBD
 5,Francesco Bovina,M,,,Single-ply,Senior,105.06,120,290,305,320,320,150,160,165,165,230,250,-265,250,735,SBD
 6,Leonardo Palmieri,M,,,Single-ply,Senior,94.2,105,255,265,270,270,-160,-160,160,160,240,250,265,265,695,SBD
-7,Lorenzo D'isidoro,M,,,Single-ply,Senior,99.29,105,260,-280,280,280,-150,-150,150,150,265,280,-300,280,710,SBD
+7,Lorenzo D'Isidoro,M,,,Single-ply,Senior,99.29,105,260,-280,280,280,-150,-150,150,150,265,280,-300,280,710,SBD
 8,Edoardo Mazzuferi,M,,,Single-ply,Senior,97.8,105,-272.5,-280,280,280,165,-172.5,-175,165,230,-250,255,255,700,SBD
 9,Luca Cavazzini,M,,,Single-ply,Senior,118.32,120,260,280,-300,280,175,182.5,190,190,270,280,-290,280,750,SBD
 1,Stefano Paggio,M,,,Single-ply,Senior,100.34,105,242.5,252.5,-260,252.5,137.5,142.5,145,145,250,262.5,-267.5,262.5,660,SBD

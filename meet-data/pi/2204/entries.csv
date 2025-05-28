@@ -1,7 +1,7 @@
 ﻿Place,Name,WeightClassKg,Division,Sex,BirthDate,Team,BodyweightKg,Best3SquatKg,Best3BenchKg,Best3DeadliftKg,TotalKg,Event,Equipment
 1,Najuka Tatu Ghare,47,Open,F,1995-02-09,T N,45.98,170,92.5,157.5,420.0,SBD,Single-ply
 2,Reema Kumari,47,Open,F,1995-04-06,RSPB,44.00,167.5,80,155,402.5,SBD,Single-ply
-3,Kajal,47,Open,F,1997-11-14,MAH,45.70,162.5,100,130,392.5,SBD,Single-ply
+3,Kajal #3,47,Open,F,1997-11-14,MAH,45.70,162.5,100,130,392.5,SBD,Single-ply
 4,Aneesha M,47,Open,F,2001-12-07,KER,46.56,155,85,147.5,387.5,SBD,Single-ply
 5,Rasika Chandrakant Avera,47,Open,F,2000-12-16,MAH,46.02,170,75,130,375.0,SBD,Single-ply
 6,Ramya S,47,Open,F,2000-02-06,T N,46.30,135,55,125,315.0,SBD,Single-ply
@@ -159,7 +159,7 @@ DQ,Bhaskar Shah,105,Open,M,1992-08-09,DEL,105.00,390,,,,SBD,Single-ply
 3,Ankit Chouhan,120,Open,M,1992-11-19,M P,120.00,360,250,255,865.0,SBD,Single-ply
 4,Rajarathinam A,120,Open,M,1997-04-06,T N,114.70,350,200,300,850.0,SBD,Single-ply
 5,Hari Narayan Dubey,120,Open,M,1986-09-18,U P,108.30,340,207.5,272.5,820.0,SBD,Single-ply
-6,Naveen,120,Open,M,1997-04-12,HAR,115.65,312.5,202.5,302.5,817.5,SBD,Single-ply
+6,Naveen #5,120,Open,M,1997-04-12,HAR,115.65,312.5,202.5,302.5,817.5,SBD,Single-ply
 7,Sachin,120,Open,M,2001-07-15,UTK,118.80,365,190,250,805.0,SBD,Single-ply
 8,Ganesh B. Horkeri,120,Open,M,2001-03-21,KAR,112.40,285,122.5,265,672.5,SBD,Single-ply
 9,Naveen L,120,Open,M,1995-10-26,PUD,113.80,260,110,220,590.0,SBD,Single-ply

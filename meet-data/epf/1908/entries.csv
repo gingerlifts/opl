@@ -30,7 +30,7 @@ Place,Event,Equipment,Sex,Name,BirthYear,BodyweightKg,Country,Squat1Kg,Squat2Kg,
 1,SBD,Raw,F,Kimberly Walford,1978,70.52,US Virgin Islands,175,180,-185,180,105,112.5,115,115,232.5,-246,-246,232.5,527.5,Open
 2,SBD,Raw,F,Ivana Horná,1990,62.56,Slovakia,160,167.5,-172.5,167.5,95,100,105,105,200,210,-215.5,210,482.5,Open
 3,SBD,Raw,F,Inna Filimonova #1,1976,57.52,Russia,155,165,170,170,72.5,77.5,80,80,170,182.5,185,185,435,Open
-4,SBD,Raw,F,Iolanda Costa Zolyome,1977,70.35,Brazil,155,162.5,170,170,102.5,107.5,110,110,182.5,192.5,-202.5,192.5,472.5,Open
+4,SBD,Raw,F,Iolanda Costa Zolyone,1977,70.35,Brazil,155,162.5,170,170,102.5,107.5,110,110,182.5,192.5,-202.5,192.5,472.5,Open
 5,SBD,Raw,F,Caroline Suné,1985,56.92,France,155,162.5,165,165,80,85,-90,85,160,167.5,172.5,172.5,422.5,Open
 6,SBD,Raw,F,Noémie Allabert,1990,51.87,France,132.5,140,142.5,142.5,75,80,82.5,82.5,152.5,160,167.5,167.5,392.5,Open
 7,SBD,Raw,F,Camille Holland,1988,132.22,UK,225,237.5,250,250,107.5,115,120,120,172.5,187.5,197.5,197.5,567.5,Open
@@ -59,7 +59,7 @@ Place,Event,Equipment,Sex,Name,BirthYear,BodyweightKg,Country,Squat1Kg,Squat2Kg,
 17,SBD,Raw,M,Makhmadsolikh Salimov,1986,107.41,Tajikistan,220,230,-240,230,-175,175,185,185,250,260,,260,675,Open
 18,SBD,Raw,M,Artem Dalakishvili,1971,58.58,Georgia,-140,-140,140,140,100,107.5,110,110,180,195,-200,195,445,Open
 19,SBD,Raw,M,Bakhtiyor Rahimov,1981,93.64,Tajikistan,200,-210,-220,200,140,-150,150,150,240,250,-260,250,600,Open
-20,SBD,Raw,M,Can Yeşilpinar,1983,112.7,Turkey,-170,170,-185,170,180,190,200,200,250,-260,-260,250,620,Open
+20,SBD,Raw,M,Can Yeşilpınar,1983,112.7,Turkey,-170,170,-185,170,180,190,200,200,250,-260,-260,250,620,Open
 21,SBD,Raw,M,Lasha Saralidze,1988,97.3,Georgia,160,170,175,175,130,140,-150,140,200,220,230,230,545,Open
 1,SBD,Single-ply,F,Paulina Szymanel,1995,49.45,Poland,135,145,-152.5,145,75,85,90,90,150,160,165,165,400,Open
 2,SBD,Single-ply,F,Zuzanna Kula,1999,47.93,Poland,132.5,142.5,150,150,82.5,90,95,95,132.5,140,-145,140,385,Open

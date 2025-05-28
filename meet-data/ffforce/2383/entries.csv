@@ -13,7 +13,7 @@ Place,Name,Division,Equipment,Event,BirthDate,Age,BirthYear,Sex,BodyweightKg,Wei
 1,Garance Blondel,Juniors,Raw,SBD,,,2000,F,62.32,63,147.5,155,-160,155,75,80,-85,80,172.5,180,185,185,420
 2,Maëlle Surbier,Juniors,Raw,SBD,,,2004,F,61.39,63,120,122.5,130,130,75,77.5,80,80,170,175,180,180,390
 3,Nausicaa Hamami,Juniors,Raw,SBD,,,2002,F,61.71,63,112.5,117.5,122.5,122.5,60,-65,65,65,125,132.5,140,140,327.5
-4,Nine Brunel Orain,Juniors,Raw,SBD,,,2002,F,62.06,63,95,102.5,105,105,47.5,50,52.5,52.5,127.5,135,142.5,142.5,300
+4,Nine Brunel-Orain,Juniors,Raw,SBD,,,2002,F,62.06,63,95,102.5,105,105,47.5,50,52.5,52.5,127.5,135,142.5,142.5,300
 1,Coline Bonnet,Juniors,Raw,SBD,,,2003,F,66.49,69,100,105,110,110,62.5,67.5,-70,67.5,122.5,130,140,140,317.5
 2,Swann Guenin,Juniors,Raw,SBD,,,2004,F,64.92,69,117.5,127.5,-135,127.5,55,60,62.5,62.5,125,-135,-142.5,125,315
 1,Emma Boropert,Juniors,Raw,SBD,,,2001,F,69.48,76,-125,132.5,-137.5,132.5,65,70,-75,70,137.5,147.5,-152.5,147.5,350
@@ -67,7 +67,7 @@ Place,Name,Division,Equipment,Event,BirthDate,Age,BirthYear,Sex,BodyweightKg,Wei
 1,Pauline Colard,Seniors,Raw,B,,,1985,F,56.98,57,,,,,60,65,-70,65,,,,,65
 1,Marie Michaud,Masters 1,Raw,B,,,1980,F,61.67,63,,,,,55,-60,60,60,,,,,60
 1,Isabelle Giraud,Masters 2,Raw,B,,,1966,F,53.31,57,,,,,45,47.5,-50,47.5,,,,,47.5
-1,Gabriel Leon,Juniors,Raw,B,,,2003,M,65.36,66,,,,,100,102.5,110,110,,,,,110
+1,Gabriel Leon #3,Juniors,Raw,B,,,2003,M,65.36,66,,,,,100,102.5,110,110,,,,,110
 1,Arthur Bris,Juniors,Raw,B,,,2002,M,76.95,83,,,,,132.5,,,132.5,,,,,132.5
 1,Clément Gomez,Juniors,Raw,B,,,2000,M,112.59,120,,,,,190,200,205,205,,,,,205
 1,Mehdi Bekkaled,Juniors,Raw,B,,,2004,M,142.44,120+,,,,,155,165,180,180,,,,,180

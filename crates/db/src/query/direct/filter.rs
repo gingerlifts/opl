@@ -92,8 +92,8 @@ pub enum FederationFilter {
 ///
 /// 1. When showing rankings and records, we want the MetaFederation::USPA.
 /// 2. When showing the meet list, we want the Federation::USPA. Otherwise, it
-/// gets cluttered with international events. This is particularly bad for
-/// IPF affiliates.
+///    gets cluttered with international events. This is particularly bad for
+///    IPF affiliates.
 #[derive(Copy, Clone, Debug, PartialEq, Eq)]
 pub enum FedPreference {
     PreferMetaFederation,
@@ -558,6 +558,8 @@ pub enum AgeClassFilter {
     Masters6569,
     Masters7074,
     Masters7579,
+    Masters8084,
+    Masters8589,
 
     MastersOver80,
 
@@ -597,6 +599,8 @@ impl FromStr for AgeClassFilter {
             "65-69" => Ok(AgeClassFilter::Masters6569),
             "70-74" => Ok(AgeClassFilter::Masters7074),
             "75-79" => Ok(AgeClassFilter::Masters7579),
+            "80-84" => Ok(AgeClassFilter::Masters8084),
+            "85-89" => Ok(AgeClassFilter::Masters8589),
 
             // BirthYear-based classes.
             "y14-y18" => Ok(AgeClassFilter::SubJuniorsY14Y18),

@@ -7,7 +7,7 @@ DQ,Synsharlang Sawkmie,M,1996-01-18,Single-ply,Open,49.5,59,ML,-65,-65,-65,,,B
 2,Sanjay Shahi,M,1998-01-30,Single-ply,Open,66,66,PY,145,150,152.5,152.5,152.5,B
 DQ,Roshan Zameer B,M,1986-08-02,Single-ply,Open,65.6,66,KA,-140,-145,-145,,,B
 DQ,Ajinkya Vasudeo Joshi,M,1985-10-24,Single-ply,Open,65.8,66,MH,-135,-135,-135,,,B
-1,Naveen Kumar,M,1982-02-12,Single-ply,Open,71.8,74,DL,-180,180,-185,180,180,B
+1,Naveen Kumar #1,M,1982-02-12,Single-ply,Open,71.8,74,DL,-180,180,-185,180,180,B
 2,Vikrant Singh,M,1989-10-27,Single-ply,Open,73.6,74,JK,-180,-180,180,180,180,B
 3,Vali Basha,M,1984-01-02,Single-ply,Open,73.4,74,KA,-175,-175,175,175,175,B
 4,Arji Balakrishna,M,1995-10-20,Single-ply,Open,74,74,AP,170,-177.5,-177.5,170,170,B
@@ -20,7 +20,7 @@ DQ,Abdul Hazeem,M,1998-08-08,Single-ply,Open,73.5,74,KL,-110,-110,-110,,,B
 4,Mona,M,1999-01-07,Single-ply,Open,80.8,83,HR,187.5,-195,-200,187.5,187.5,B
 5,Ashish Jaiman,M,1988-11-11,Single-ply,Open,83,83,RJ,185,-192.5,-202.5,185,185,B
 6,Yashwant Gaikwad,M,1998-07-08,Single-ply,Open,82.4,83,MH,175,182.5,-195,182.5,182.5,B
-7,Jatinder Singh,M,1993-05-20,Single-ply,Open,80.3,83,PY,135,140,-145,140,140,B
+7,Jatinder Singh #3,M,1993-05-20,Single-ply,Open,80.3,83,PY,135,140,-145,140,140,B
 8,Sk. Nazeer,M,1987-07-01,Single-ply,Open,83,83,AP,-140,140,-150,140,140,B
 DQ,Ranjeet Kumar Maurya,M,1993-07-06,Single-ply,Open,81.5,83,UP,-187.5,-192.5,-192.5,,,B
 DQ,Mahendra Kumar Singh,M,1989-11-23,Single-ply,Open,82,83,JH,-180,-190,-202.5,,,B
@@ -46,14 +46,14 @@ DQ,Sahil Raju Shaikh,M,1998-12-10,Single-ply,Open,105,105,MH,-210,-210,-215,,,B
 4,Aakash Dutt,M,1989-11-12,Single-ply,Open,109.4,120,JK,180,-182.5,-202.5,180,180,B
 5,Dodda Dinesh Babu,M,1987-06-02,Single-ply,Open,105.2,120,AP,110,-120,,110,110,B
 DQ,Monish Chakrawarty,M,2005-03-06,Single-ply,Open,113.5,120,MP,-185,-185,-185,,,B
-DQ,Anoop Kumar,M,1985-09-05,Single-ply,Open,114.3,120,KA,-290,-290,-290,,,B
+DQ,Anoop Kumar #1,M,1985-09-05,Single-ply,Open,114.3,120,KA,-290,-290,-290,,,B
 1,Vickram Jeet Singh,M,1996-04-06,Single-ply,Open,160,120+,JK,265,285,-292.5,285,285,B
 2,Paritesh Pal,M,1999-09-13,Single-ply,Open,147.9,120+,MP,-210,210,-220,210,210,B
 3,Mohit Kumar #2,M,1989-06-21,Single-ply,Open,124.2,120+,HR,182.5,185,190,190,190,B
 4,Gladsone Rakesh Sequeira,M,1987-08-25,Single-ply,Open,137.5,120+,KA,-185,185,-192.5,185,185,B
 5,Ajay Yadav,M,1985-04-24,Single-ply,Open,145.9,120+,MH,-170,-170,170,170,170,B
 6,Gavin Noronha,M,1988-11-27,Single-ply,Open,130.1,120+,GA,150,-160,-165,150,150,B
-1,Sumit,M,2004-10-03,Single-ply,Sub-Juniors,49.9,53,DL,95,102.5,-111,102.5,102.5,B
+1,Sumit #2,M,2004-10-03,Single-ply,Sub-Juniors,49.9,53,DL,95,102.5,-111,102.5,102.5,B
 2,Arjun Salian,M,2004-01-28,Single-ply,Sub-Juniors,53,53,KA,85,92.5,102.5,102.5,102.5,B
 3,Monu Kumar #3,M,2006-02-07,Single-ply,Sub-Juniors,52.9,53,HR,92.5,-100,100,100,100,B
 4,Manthan Pawar,M,2005-09-30,Single-ply,Sub-Juniors,53,53,MH,70,82.5,-95,82.5,82.5,B
@@ -124,9 +124,9 @@ DQ,Atharva Dinesh Walimbe,M,2004-10-22,Single-ply,Sub-Juniors,99.8,105,MH,-105,-
 6,Abdul Ashad Raishan,M,2002-05-15,Single-ply,Juniors,51.3,53,KL,-65,65,72.5,72.5,72.5,B
 1,Vaibhav Thorat,M,1999-06-18,Single-ply,Juniors,59,59,MH,140,-147.5,-153.5,140,140,B
 2,Rahul #3,M,2003-12-09,Single-ply,Juniors,58.6,59,HR,122.5,127.5,-132.5,127.5,127.5,B
-3,Sonu Sharma,M,2003-01-26,Single-ply,Juniors,57.2,59,JH,125,-132.5,-132.5,125,125,B
+3,Sonu Sharma #2,M,2003-01-26,Single-ply,Juniors,57.2,59,JH,125,-132.5,-132.5,125,125,B
 DQ,Chetan Dogra,M,1999-11-21,Single-ply,Juniors,57.7,59,JK,-120,-120,-130,,,B
-1,Himanshu Kumar,M,2000-08-05,Single-ply,Juniors,66,66,DL,-165,165,-170,165,165,B
+1,Himanshu Kumar #3,M,2000-08-05,Single-ply,Juniors,66,66,DL,-165,165,-170,165,165,B
 2,Abhishek Kumar Singh,M,2000-11-09,Single-ply,Juniors,66,66,JH,-130,130,-140,130,130,B
 3,Aum Bhalchandra Desai,M,2001-04-17,Single-ply,Juniors,65.2,66,MH,105,115,122.5,122.5,122.5,B
 4,Rishab Dhore,M,2002-09-21,Single-ply,Juniors,66,66,MH,112.5,117.5,-125,117.5,117.5,B
@@ -156,7 +156,7 @@ DQ,Chetan Dogra,M,1999-11-21,Single-ply,Juniors,57.7,59,JK,-120,-120,-130,,,B
 4,Sunveer Singh,M,2000-04-13,Single-ply,Juniors,93,93,CH,180,-185,-185,180,180,B
 5,Danish Saify,M,2003-10-31,Single-ply,Juniors,87.7,93,RJ,-160,160,175,175,175,B
 6,Raj Verma,M,2003-08-03,Single-ply,Juniors,89.1,93,MP,160,175,-187.5,175,175,B
-7,Nitin Yadav,M,2002-04-28,Single-ply,Juniors,89.2,93,DL,157.5,-160,-165,157.5,157.5,B
+7,Nitin Yadav #1,M,2002-04-28,Single-ply,Juniors,89.2,93,DL,157.5,-160,-165,157.5,157.5,B
 8,Sayyed Altamash Sayyed Anwar,M,2003-01-05,Single-ply,Juniors,85.9,93,MH,145,155,-160,155,155,B
 DQ,Parduman,M,2001-04-16,Single-ply,Juniors,92.2,93,HR,-215,-225,-226,,,B
 DQ,Mudassir,M,2003-07-06,Single-ply,Juniors,92.3,93,RJ,-160,-170,-170,,,B
@@ -213,7 +213,7 @@ DQ,Kiran Kumar Kangjam,M,1963-03-01,Single-ply,Masters 2,46.3,59,MN,-55,-55,-55,
 3,Rajesh Rawle,M,1969-11-01,Single-ply,Masters 2,77.6,83,MH,-147.5,147.5,150,150,150,B
 4,Pyare Lal,M,1966-08-11,Single-ply,Masters 2,78.6,83,DL,130,137.5,140,140,140,B
 DQ,Venu E. N,M,1966-03-05,Single-ply,Masters 2,82.9,83,KL,-140,-150,-155,,,B
-1,Drbal Govind Tiwari,M,1972-10-29,Single-ply,Masters 2,90.5,93,AP,150,157.5,161,161,161,B
+1,Balgovind Tiwari,M,1972-10-29,Single-ply,Masters 2,90.5,93,AP,150,157.5,161,161,161,B
 2,Subhash Deshmukh,M,1966-11-10,Single-ply,Masters 2,93,93,MH,150,-157.5,157.5,157.5,157.5,B
 3,Devendrappa H,M,1968-03-09,Single-ply,Masters 2,92.9,93,KA,130,140,152.5,152.5,152.5,B
 4,Jagdish U,M,1972-07-22,Single-ply,Masters 2,90.2,93,KA,-137.5,140,-150,140,140,B
@@ -246,7 +246,7 @@ DQ,Rajiv Chopra,M,1960-08-17,Single-ply,Masters 3,85.4,93,DL,-60,-60,-60,,,B
 1,Vijay Sakharam Gandhi,M,,Single-ply,Masters 3,64.6,66,MH,-50,50,60,60,60,B
 1,Nirmal Kumar Saha,M,,Single-ply,Masters 3,75.9,83,WB,67.5,75,-80,75,75,B
 2,Abdul Rahman,M,,Single-ply,Masters 3,78,83,MP,50,55,60,60,60,B
-1,Savita Kumari,F,1983-12-12,Single-ply,Open,44.7,47,DL,95,102.5,-105,102.5,102.5,B
+1,Savita Kumari #2,F,1983-12-12,Single-ply,Open,44.7,47,DL,95,102.5,-105,102.5,102.5,B
 2,Shikha Garhewal,F,1983-11-21,Single-ply,Open,45.9,47,MP,52.5,57.5,-62.5,57.5,57.5,B
 1,Akshatha Poojarthi,F,1987-08-08,Single-ply,Open,52,52,KA,80,87.5,-92.5,87.5,87.5,B
 2,Pista Bai Gurjar,F,1997-07-01,Single-ply,Open,50.2,52,RJ,80,-87.5,-90,80,80,B

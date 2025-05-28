@@ -61,6 +61,7 @@ Build the project and run the server:
 
 ```bash
 make
+cd server # this is where the server.env file lives
 cargo run --release --bin server
 ```
 
@@ -70,6 +71,14 @@ Follow the instructions for Fedora, but use this alternate command for installin
 
 ```bash
 sudo apt-get install cargo rust curl make npm python3-bs4 flake8 ansible parallel uglifyjs jemalloc
+```
+
+### Arch Linux
+
+Follow the instructions for Fedora, but use this alternate command for installing dependencies:
+
+```bash
+sudo pacman -S cargo rust curl make npm python-beautifulsoup4 flake8 ansible parallel uglify-js jemalloc
 ```
 
 ### Windows 10 (Native)

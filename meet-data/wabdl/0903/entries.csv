@@ -113,7 +113,7 @@ WeightClassKg,Event,Sex,Equipment,Division,Name,Best3BenchKg,Best3DeadliftKg,Tot
 75,B,M,Single-ply,Teen 16-17,Jon Szparaga,130,,130,FL,USA,,,1
 90,B,M,Single-ply,Teen 16-17,Sanford Graves,110,,110,CA,USA,,,1
 140,B,M,Single-ply,Teen 16-17,Tyler Brown,140,,140,NV,USA,,,1
-140,B,M,Single-ply,Teen 16-17,Christian Kelley,130,,130,TX,USA,,,2
+140,B,M,Single-ply,Teen 16-17,Christian Kelley #3,130,,130,TX,USA,,,2
 52,B,M,Single-ply,Teen 18-19,Jesus Sanchez,98,,98,TX,USA,,,1
 56,B,M,Single-ply,Teen 18-19,Tomy Le,62.5,,62.5,TX,USA,,,1
 60,B,M,Single-ply,Teen 18-19,Miguel Jaurigui,133,,133,TX,USA,,,1
@@ -148,7 +148,7 @@ WeightClassKg,Event,Sex,Equipment,Division,Name,Best3BenchKg,Best3DeadliftKg,Tot
 75,B,M,Single-ply,Juniors 20-25,Ray Segura,142.5,,142.5,WA,USA,,,3
 75,B,M,Single-ply,Juniors 20-25,Humberto Trejo,102.5,,102.5,TX,USA,,,4
 82.5,B,M,Single-ply,Juniors 20-25,Chris Rayner,190,,190,OK,USA,,,1
-82.5,B,M,Single-ply,Juniors 20-25,Carlos Mata,150,,150,TX,USA,,,2
+82.5,B,M,Single-ply,Juniors 20-25,Carlos Mata #1,150,,150,TX,USA,,,2
 82.5,B,M,Single-ply,Juniors 20-25,Julian Bartholomew,135,,135,LA,USA,,,3
 82.5,B,M,Single-ply,Juniors 20-25,A. J. Mangum,110,,110,TX,USA,,,4
 90,B,M,Single-ply,Juniors 20-25,David Onan,192.5,,192.5,MN,USA,,,1
@@ -490,7 +490,7 @@ WeightClassKg,Event,Sex,Equipment,Division,Name,Best3BenchKg,Best3DeadliftKg,Tot
 75,D,M,Single-ply,Juniors 20-25,Raul Hernandez #2,,172.5,172.5,,Mexico,,,2
 75,D,M,Single-ply,Juniors 20-25,Humberto Trejo,,160,160,TX,USA,,,3
 82.5,D,M,Single-ply,Juniors 20-25,A. J. Mangum,,320.5,320.5,TX,USA,,,1
-82.5,D,M,Single-ply,Juniors 20-25,Carlos Mata,,232.5,232.5,TX,USA,,,2
+82.5,D,M,Single-ply,Juniors 20-25,Carlos Mata #1,,232.5,232.5,TX,USA,,,2
 82.5,D,M,Single-ply,Juniors 20-25,Julian Bartholomew,,215,215,LA,USA,,,3
 82.5,D,M,Single-ply,Juniors 20-25,Marvin Fuentes,,187.5,187.5,TX,USA,,,4
 90,D,M,Single-ply,Juniors 20-25,Matthew Marsiglia,,305,305,MI,USA,,,1
@@ -532,7 +532,7 @@ WeightClassKg,Event,Sex,Equipment,Division,Name,Best3BenchKg,Best3DeadliftKg,Tot
 117.5,D,M,Single-ply,Masters 40-46,Lance Davis,,260,260,UT,USA,,,2
 125,D,M,Single-ply,Masters 40-46,Patrick Holloway,,372.5,372.5,AZ,USA,,,1
 140,D,M,Single-ply,Masters 40-46,Thomas Guiney,,285,285,OK,USA,,,1
-140,D,M,Single-ply,Masters 40-46,Naresh Kumar,,230,230,,India,,,2
+140,D,M,Single-ply,Masters 40-46,Naresh Kumar #1,,230,230,,India,,,2
 140,D,M,Single-ply,Masters 40-46,Warren Orr,,220,220,,Canada,,,3
 140,D,M,Single-ply,Masters 40-46,Mark Phillips,,,,TN,USA,,,DQ
 140+,D,M,Single-ply,Masters 40-46,Dean Munsey,,296,296,OR,USA,,,1
