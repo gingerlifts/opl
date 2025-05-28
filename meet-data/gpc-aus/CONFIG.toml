@@ -4,11 +4,22 @@
     require_manual_disambiguation = true
 
 
-[rulesets.default]
+[rulesets.pre_2020503]
     ruleset = ["CombineRawAndWraps", "CombineSingleAndMulti"]
-    date_range = ["0000-01-01", "9999-01-01"]
+    date_range = ["0000-01-01", "2025-03-01"]
+
+# Sleeves introduced as separate division as of 2025-03-02
+[rulesets.default]
+    ruleset = ["CombineSingleAndMulti"]
+    date_range = ["2025-03-02", "9999-12-31"]
+ 
 
 [divisions]
+
+    # OpenLifter-style
+    open = {name="Open", min=0, max=999}
+
+    # NextLifter-style
     mor = {name ="M-OR", min=0, max=999, sex="M", equipment=["Raw","Wraps"]}
     for = {name ="F-OR", min=0, max=999, sex="F", equipment=["Raw","Wraps"]}
     mgr = {name ="M-GR", min=0, max=999, sex="M", equipment=["Raw","Wraps"], place="G"}
@@ -54,6 +65,13 @@
     mm9r = {name ="M-M9R", min=80, max=999, sex="M", equipment=["Raw","Wraps"]}
     fm9r = {name ="F-M9R", min=80, max=999, sex="F", equipment=["Raw","Wraps"]}
 
+    # sometimes, catchall masters is used
+    mmr = {name ="M-MR", min=40, max=999, sex="M", equipment=["Raw","Wraps"]}
+    fmr = {name ="F-MR", min=40, max=999, sex="F", equipment=["Raw","Wraps"]}
+
+    # F8 bench shirt divisions
+    mof8 = {name ="M-OF8", min=0, max=999, sex="M", equipment="Unlimited", event="B"}
+    fof8 = {name ="F-OF8", min=0, max=999, sex="F", equipment="Unlimited", event="B"}
 
 
 

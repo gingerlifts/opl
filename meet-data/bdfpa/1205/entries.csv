@@ -11,7 +11,7 @@ WeightClassKg,Sex,Name,Age,BodyweightKg,Division,Equipment,Squat1Kg,Squat2Kg,Squ
 75,M,Seb Madronal,37,74.5,M-O,Raw,165,175,182.5,,182.5,,,,,,,,,,,182.5,S,1
 75,M,Tommy Meredith,55,72.4,M-M4,Raw,170,175.5,180,182.5,180,,,,,,,,,,,180,S,1
 82.5,M,Darren Adams,19,78.8,M-T3,Raw,160,-182.5,-182.5,,160,,,,,,,,,,,160,S,1
-82.5,M,Richard Crossland,37,82.5,M-O,Raw,200,210.5,212.5,,212.5,,,,,,,,,,,212.5,S,1
+82.5,M,Richard Crossland #1,37,82.5,M-O,Raw,200,210.5,212.5,,212.5,,,,,,,,,,,212.5,S,1
 82.5,M,Glen Danbury,33,80.3,M-O,Raw,180,-200,205,,205,,,,,,,,,,,205,S,2
 82.5,M,Mark Hesketh,50,82,M-M3,Raw,180,185,-190,,185,,,,,,,,,,,185,S,1
 90,M,Wesley Pusey,19,88.9,M-T3,Raw,135,-140,-140,,135,,,,,,,,,,,135,S,1
@@ -19,7 +19,7 @@ WeightClassKg,Sex,Name,Age,BodyweightKg,Division,Equipment,Squat1Kg,Squat2Kg,Squ
 100,M,Dom Barrow,33,98.9,M-O,Raw,170,180,195,,195,,,,,,,,,,,195,S,1
 100,M,Dave Franklin,43,98.9,M-M1,Raw,197.5,207.5,212.5,,212.5,,,,,,,,,,,212.5,S,1
 100,M,Steve Traxson,44,99.7,M-M1,Raw,165,172.5,180,,180,,,,,,,,,,,180,S,2
-110,M,Phllipe Crisp,42,106.7,M-M1,Raw,220,-231,241,,241,,,,,,,,,,,241,S,1
+110,M,Phillipe Crisp,42,106.7,M-M1,Raw,220,-231,241,,241,,,,,,,,,,,241,S,1
 110,M,Alistair Murdoch,44,108.1,M-M1,Raw,220,240,-250,,240,,,,,,,,,,,240,S,2
 110,M,Ronald Burden,65,104,M-M6,Raw,145,155,165,,165,,,,,,,,,,,165,S,1
 125,M,Chris Burford,41,123,M-M1,Raw,180,225.5,250,,250,,,,,,,,,,,250,S,1

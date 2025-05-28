@@ -9,7 +9,7 @@ Place,Name,Sex,BirthDate,Age,Country,Equipment,Division,BodyweightKg,WeightClass
 1,Rachael Law,F,1994-08-04,30,Scotland,Raw,F-O,59.2,60,120,140,-150,,140,140,D
 1,Liz Shaw,F,1997-08-04,27,Scotland,Raw,F-O,66.3,67.5,125,130,-135,,130,130,D
 1,Diane Gaughan,F,1989-11-20,34,Scotland,Raw,F-O,74.9,75,165,175,186,190,186,186,D
-2,Immie Williamson,F,,28,Scotland,Raw,F-O,70.4,75,130,135,145,,145,145,D
+2,Imogen Williamson,F,,28,Scotland,Raw,F-O,70.4,75,130,135,145,,145,145,D
 1,Anna Macrae,F,2000-02-15,24,Scotland,Raw,F-O,81.7,82.5,135,140,147.5,,147.5,147.5,D
 2,Amanda Robertson,F,1986-11-14,37,Scotland,Raw,F-O,81.2,82.5,105,110,117.5,,117.5,117.5,D
 G,Landri Peden,F,1985-07-30,39,,Raw,F-O,82,82.5,175,227.5,245,,245,245,D
@@ -26,7 +26,7 @@ G,Landri Peden,F,1985-07-30,39,,Raw,F-O,82,82.5,175,227.5,245,,245,245,D
 1,Douglas Wallace,M,1960-10-07,63,Scotland,Raw,M-M5,66.95,67.5,180,-206,,,180,180,D
 1,Thomas Long,M,1989-06-15,35,Scotland,Raw,M-O,82.4,82.5,205,212.5,220,,220,220,D
 2,Christopher McIntosh,M,1986-08-03,38,Scotland,Raw,M-O,82.5,82.5,220,-230,-230,,220,220,D
-3,Christopher Woodward-Clarke,M,1990-06-24,34,Scotland,Raw,M-O,79.44,82.5,190,202.5,-207.5,,202.5,202.5,D
+3,Chris Woodward-Clark,M,1990-06-24,34,Scotland,Raw,M-O,79.44,82.5,190,202.5,-207.5,,202.5,202.5,D
 1,Scott Taylor,M,1991-01-02,33,Scotland,Raw,M-O,87.55,90,270,285,-300,,285,285,D
 1,Robbie Stewart,M,1986-09-07,38,Scotland,Raw,M-O,97.7,100,-305,305,320,,320,320,D
 2,Paul Sayers,M,1992-08-27,32,Scotland,Raw,M-O,96.8,100,250,262.5,-265,,262.5,262.5,D

@@ -1,6 +1,6 @@
 Place,Name,BirthDate,Team,Country,WeightClassKg,BodyweightKg,Best3SquatKg,Best3BenchKg,Best3DeadliftKg,TotalKg,Event,Equipment,Sex,Division
 1,Mehrdad Zafari,1989-11-23,NIDC CO,,59,58.8,197.5,127.5,210,535,SBD,Raw,M,Open
-2,Kaymak Mert Aykut,1998-04-07,TUR,Turkey,59,58.8,185,117.5,212.5,515,SBD,Raw,M,Open
+2,Mert Aykut Kaymak,1998-04-07,TUR,Turkey,59,58.8,185,117.5,212.5,515,SBD,Raw,M,Open
 3,Ramezani Meftah,,IRAN FORCE,,66,59.1,165,122.5,187.5,475,SBD,Raw,M,Open
 4,Salimi Amir,,URMIYA,,59,58.4,157.5,105,185,447.5,SBD,Raw,M,Open
 5,Samiollah Hosseini,,URMIYA,,59,58.4,142.5,105,180,427.5,SBD,Raw,M,Open
@@ -11,14 +11,14 @@ Place,Name,BirthDate,Team,Country,WeightClassKg,BodyweightKg,Best3SquatKg,Best3B
 4,Hamid Karimi,1986-06-08,URMIYA,,66,65.2,162.5,157.5,210,530,SBD,Raw,M,Open
 5,Ahmed Al-Masslawi,1990-06-12,IRQ,Iraq,66,65.8,175,132.5,215,522.5,SBD,Raw,M,Open
 6,Amir Bayat Turk,,URMIYA,,66,65.8,162.5,115,202.5,480,SBD,Raw,M,Open
-1,Yukap Unal,1994-02-28,TUR,Turkey,74,73.7,250,155,285,690,SBD,Raw,M,Open
+1,Yakup Ünal,1994-02-28,TUR,Turkey,74,73.7,250,155,285,690,SBD,Raw,M,Open
 2,Pedram Karamsima,,IRAN FORCE,,74,73.7,247.5,160,252.5,660,SBD,Raw,M,Open
 3,Amir Asadollah Zadeh Rezaabadi,,NIDC CO,,74,71.85,235,140,280,655,SBD,Raw,M,Open
 4,Muhammet Ali Berber,1997-02-02,TUR,Turkey,74,68.55,200,115,255,570,SBD,Raw,M,Open
 1,Duvjid Boldbaatar,1994-03-20,MGL,Mongolia,83,82.7,270,155,272.5,697.5,SBD,Raw,M,Open
 2,Ali Barati,1998-09-17,NIDC CO,,83,82.65,250,155,282.5,687.5,SBD,Raw,M,Open
 3,Vitalii Bilozir,1992-08-14,UKR,Ukraine,83,80.1,242.5,147.5,295,685,SBD,Raw,M,Open
-4,Adem Biyikoğlu,1974-05-06,TUR,Turkey,83,82.15,225,160,275,660,SBD,Raw,M,Open
+4,Adem Bıyıkoğlu,1974-05-06,TUR,Turkey,83,82.15,225,160,275,660,SBD,Raw,M,Open
 5,Ali Najafi,,IRAN FORCE,,83,82.65,225,175,255,655,SBD,Raw,M,Open
 DD,Mohammadreza Shokri,,IRAN FORCE,,93,92.3,315,195,300,,SBD,Raw,M,Open
 1,Mehdi Tahmasebi Boldaji,1991-10-25,NIDC CO,,93,92.8,295,180,305,780,SBD,Raw,M,Open

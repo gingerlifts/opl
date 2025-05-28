@@ -8,6 +8,7 @@
     masters4 = {name = "Masters 4",min=69.5,max=999}
     novice = {name ="Novice",min=0,max=999}
     especial = {name ="Especial",min=0,max=999}
+    teen = {name ="Teen",min=0,max=13.5}
 
 [weightclasses.default_M]
     classes = ["59","66","74","83","93","105","120","120+"]
@@ -28,13 +29,13 @@
     classes = ["53","59","66","74","83","93","105","120","120+"]
     date_range=["2011-01-01","9999-01-01"]
     sex = "M"
-    divisions = ["Juniors","Sub-Juniors"]
+    divisions = ["Teen", "Juniors","Sub-Juniors"]
 
 [weightclasses.newjunior_F]
     classes = ["43","47","52","57","63","69","76","84","84+"]
     date_range=["2021-01-01","9999-01-01"]
     sex = "F"
-    divisions = ["Juniors","Sub-Juniors"]
+    divisions = ["Teen", "Juniors","Sub-Juniors"]
 
 [weightclasses.junior_F]
     classes = ["43","47","52","57","63","72","84","84+"]
@@ -53,3 +54,5 @@
     sex = "F"
 
 [exemptions]
+
+    1401 = ["ExemptDivision"] # all over the shop
