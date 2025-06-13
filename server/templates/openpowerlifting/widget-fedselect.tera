@@ -35,6 +35,7 @@
   <option value="nordicpf" {% if selection.federation == "NordicPF" %}selected{% endif %}>NordicPF - Nordic Powerlifting Federation [IPF]</option>
   <option value="oceaniapf" {% if selection.federation == "OceaniaPF" %}selected{% endif %}>OceaniaPF - Oceania Powerlifting Federation [WP]</option>
   <option value="orpf" {% if selection.federation == "ORPF" %}selected{% endif %}>ORPF - Oceania Regional Powerlifting Federation [IPF]</option>
+  <option value="wrpflatam" {% if selection.federation == "WRPFLatam" %}selected{% endif %}>WRPFLatam [WRPF]</option>
 </optgroup>
 <optgroup label="{{strings.country.usa}}">
   <option value="all-usa" {% if selection.federation == "AllUSA" %}selected{% endif %}>{{strings.selectors.fed.all_usa}}</option>
@@ -468,6 +469,10 @@
 <optgroup label="{{strings.country.mongolia}}">
   <option value="all-mongolia" {% if selection.federation == "AllMongolia" %}selected{% endif %}>All Mongolian Lifters</option>
   <option value="mupf" {% if selection.federation == "MUPF" %}selected{% endif %}>MUPF - Mongolian United Powerlifting Federation [IPF]</option>
+</optgroup>
+<optgroup label="{{strings.country.morocco}}">
+  <option value="all-morocco" {% if selection.federation == "AllMorocco" %}selected{% endif %}>All Moroccan Lifters</option>
+  <option value="fmpb" {% if selection.federation == "FMPB" %}selected{% endif %}>FMPB - Moroccan Powerlifting Federation [IPF]</option>
 </optgroup>
 <optgroup label="{{strings.country.nauru}}">
   <option value="all-nauru" {% if selection.federation == "AllNauru" %}selected{% endif %}>{{strings.selectors.fed.all_nauru}}</option>

@@ -474,6 +474,10 @@ pub enum Federation {
     #[strum(to_string = "FIPL", serialize = "fipl")]
     FIPL,
 
+    /// Moroccan Powerlifting Federation, IPF.
+    #[strum(to_string = "FMPB", serialize = "fmpb")]
+    FMPB,
+
     /// Finland Powerlifting Organization, IPA.
     #[strum(to_string = "FPO", serialize = "fpo")]
     FPO,
@@ -1896,6 +1900,11 @@ pub enum Federation {
     #[strum(to_string = "WRPF-KAZ", serialize = "wrpf-kaz")]
     WRPFKAZ,
 
+    /// Latin American WRPF.
+    #[serde(rename = "WRPF-LATAM")]
+    #[strum(to_string = "WRPF-Latam", serialize = "wrpf-latam")]
+    WRPFLatam,
+
     /// Latvian WRPF affiliate.
     #[serde(rename = "WRPF-Latvia")]
     #[strum(to_string = "WRPF-Latvia", serialize = "wrpf-latvia")]
@@ -2150,6 +2159,7 @@ impl Federation {
             Federation::FIAP => FULLY_TESTED,
             Federation::FinlandUA => false,
             Federation::FIPL => FULLY_TESTED,
+            Federation::FMPB => FULLY_TESTED,
             Federation::FPO => false,
             Federation::FPP => FULLY_TESTED,
             Federation::FPPR => FULLY_TESTED,
@@ -2484,6 +2494,7 @@ impl Federation {
             Federation::WRPFIreland => false,
             Federation::WRPFItaly => false,
             Federation::WRPFKAZ => false,
+            Federation::WRPFLatam => false,
             Federation::WRPFLatvia => false,
             Federation::WRPFLithuania => false,
             Federation::WRPFMEX => false,
@@ -2621,6 +2632,7 @@ impl Federation {
             Federation::FIAP => Some(Country::Italy),
             Federation::FinlandUA => Some(Country::Finland),
             Federation::FIPL => Some(Country::Italy),
+            Federation::FMPB => Some(Country::Morocco),
             Federation::FPO => Some(Country::Finland),
             Federation::FPP => Some(Country::Panama),
             Federation::FPPR => Some(Country::PuertoRico),
@@ -2942,6 +2954,7 @@ impl Federation {
             Federation::WRPFIreland => Some(Country::Ireland),
             Federation::WRPFItaly => Some(Country::Italy),
             Federation::WRPFKAZ => Some(Country::Kazakhstan),
+            Federation::WRPFLatam => None,
             Federation::WRPFLatvia => Some(Country::Latvia),
             Federation::WRPFLithuania => Some(Country::Lithuania),
             Federation::WRPFMEX => Some(Country::Mexico),
@@ -3132,6 +3145,7 @@ impl Federation {
             Federation::FIAP => None,
             Federation::FinlandUA => None,
             Federation::FIPL => Some(Federation::IPF),
+            Federation::FMPB => Some(Federation::IPF),
             Federation::FPO => Some(Federation::IPA),
             Federation::FPP => Some(Federation::IPF),
             Federation::FPPR => Some(Federation::IPF),
@@ -3517,6 +3531,7 @@ impl Federation {
             Federation::WRPFIreland => Some(Federation::WRPF),
             Federation::WRPFItaly => Some(Federation::WRPF),
             Federation::WRPFKAZ => Some(Federation::WRPF),
+            Federation::WRPFLatam => Some(Federation::WRPF),
             Federation::WRPFLatvia => Some(Federation::WRPF),
             Federation::WRPFLithuania => Some(Federation::WRPF),
             Federation::WRPFMEX => Some(Federation::WRPF),
@@ -3711,7 +3726,8 @@ impl Federation {
             Federation::FIAP => Federation::ipf_rules_on(date),
             Federation::FinlandUA => PointsSystem::Wilks,
             Federation::FIPL => Federation::ipf_rules_on(date),
-            Federation::FPO => PointsSystem::Wilks,
+            Federation::FMPB => Federation::ipf_rules_on(date),
+            Federation::FPO => PointsSystem::Dots,
             Federation::FPP => Federation::ipf_rules_on(date),
             Federation::FPPR => Federation::ipf_rules_on(date),
             Federation::FPR => Federation::ipf_rules_on(date),
@@ -4088,6 +4104,7 @@ impl Federation {
             Federation::WRPFIreland => PointsSystem::Wilks,
             Federation::WRPFItaly => PointsSystem::Wilks,
             Federation::WRPFKAZ => PointsSystem::Wilks,
+            Federation::WRPFLatam => PointsSystem::Wilks,
             Federation::WRPFLatvia => PointsSystem::Wilks,
             Federation::WRPFLithuania => PointsSystem::Wilks,
             Federation::WRPFMEX => PointsSystem::Wilks,
