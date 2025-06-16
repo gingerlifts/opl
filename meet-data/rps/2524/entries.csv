@@ -1,4 +1,4 @@
-﻿Name,Country,State,Division,BodyweightLbs,WeightClassLbs,BirthDate,Age,Squat1Lbs,Squat2Lbs,Squat3Lbs,Best3SquatLbs,Bench1Lbs,Bench2Lbs,Bench3Lbs,Bench4Lbs,Best3BenchLbs,Deadlift1Lbs,Deadlift2Lbs,Deadlift3Lbs,Deadlift4Lbs,Best3DeadliftLbs,TotalLbs,Place,Event,Sex,Equipment
+Name,Country,State,Division,BodyweightLbs,WeightClassLbs,BirthDate,Age,Squat1Lbs,Squat2Lbs,Squat3Lbs,Best3SquatLbs,Bench1Lbs,Bench2Lbs,Bench3Lbs,Bench4Lbs,Best3BenchLbs,Deadlift1Lbs,Deadlift2Lbs,Deadlift3Lbs,Deadlift4Lbs,Best3DeadliftLbs,TotalLbs,Place,Event,Sex,Equipment
 Vicky Garcia,USA,PA,Amateur Masters 45-49,111,114,,49,,,,,,,,,115,,,,,270,385,1,BD,F,Raw
 Julia Palmieri,USA,PA,Amateur Submasters 33-39,110.8,114,,39,,,,,,,,,115,,,,,260,375,1,BD,F,Raw
 Barbara Hill,USA,PA,Amateur Masters 65-69,134.2,148,,65,,,,,,,,,125,,,,,220,345,1,BD,F,Raw
@@ -23,7 +23,7 @@ Devin Chesney,USA,PA,Pro Masters 40-44,216.6,220,,43,,,,,,,,,330,,,,,540,870,1,B
 Eric Blake,USA,PA,Amateur Masters 50+,236.6,242,,65,,,,,,,,,230,,,,,350,580,1,BD,M,Raw
 Brian Donohue,USA,PA,Amateur Submasters 33-39,339,308+,,39,,,,,,,,,425,,,,,675,1100,1,BD,M,Raw
 Heather Nicholas,USA,PA,Amateur Masters 50-54,185.2,198,,51,,,,,,,,,95,,,,,,95,1,B,F,Raw
-Jackson Sheehan,USA,PA,Youth 13,113,114,,13,,,,,,,,,110,,,,,,110,1,B,M,Raw
+Jackson Sheehan,USA,PA,Amateur Youth 13,113,114,,13,,,,,,,,,110,,,,,,110,1,B,M,Raw
 Ethan Brasington,USA,PA,Amateur Teen 16-17,147.2,148,,17,,,,,,,,270,255,,,,,,255,1,B,M,Raw
 William Dawes,USA,PA,Amateur Masters 40-44,163.6,165,,40,,,,,,,,,265,,,,,,265,1,B,M,Raw
 Matthew Klitus,USA,PA,Amateur Open,163.8,165,,38,,,,,,,,,225,,,,,,225,1,B,M,Raw
