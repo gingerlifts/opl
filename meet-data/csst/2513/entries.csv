@@ -1,7 +1,7 @@
 Place,Name,BirthYear,BodyweightKg,Team,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Best3DeadliftKg,TotalKg,Division,Sex,WeightClassKg,Equipment,BirthDate,Event
 1,Tereza Lorencová,1995,50.6,SK Olympia Zlín,72.5,75.0,-80.0,75.0,37.5,40.0,42.5,42.5,97.5,105.0,107.5,107.5,225.0,Open,F,52,Single-ply,,SBD
 1,Petra Mlejnková,1967,53.2,Powerlifting Gladiators,147.5,155.0,160.0,160.0,77.5,82.5,86.5,86.5,147.5,155.0,160.5,160.5,407.0,Open,F,57,Single-ply,,SBD
-1,Blanka Bartoňková,1995,57.6,TJ Sokol Rosice,195.0,205.0,-,205.0,135.0,145.0,-150.0,145.0,182.5,-192.5,192.5,192.5,542.5,Open,F,63,Single-ply,,SBD
+1,Blanka Bartoňková,1995,57.6,TJ Sokol Rosice,195.0,205.0,,205.0,135.0,145.0,-150.0,145.0,182.5,-192.5,192.5,192.5,542.5,Open,F,63,Single-ply,,SBD
 2,Tereza Jiráňová,2007,61.8,Sportovní klub ZLOBR,147.5,-157.5,-168.0,147.5,-72.5,72.5,-77.5,72.5,125.0,135.0,142.5,142.5,362.5,Open,F,63,Single-ply,,SBD
 3,Barbora Trochová,2006,62.8,Sportovní klub ZLOBR,90.0,100.0,,100.0,100.0,-116.0,-116.0,100.0,122.5,135.0,142.5,142.5,342.5,Open,F,63,Single-ply,,SBD
 1,Alena Rybková,1984,67.3,Powerlifting Gladiators,135.0,140.0,-145.0,140.0,-65.0,65.0,,65.0,130.0,135.0,140.0,140.0,345.0,Open,F,69,Single-ply,,SBD
