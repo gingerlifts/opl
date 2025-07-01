@@ -1,5 +1,5 @@
 Place,Name,Sex,BirthDate,Age,State,Equipment,Division,BodyweightKg,WeightClassKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Bench4Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Deadlift4Kg,Best3DeadliftKg,TotalKg,Event
-1,Angela Lopez,F,,40,CA,Raw,M40-44,82.5,82.5,120,125,132,132,75,78,79,,79,140,-150,-150,,140,351,SBD
+1,Angela Lopez #1,F,,40,CA,Raw,M40-44,82.5,82.5,120,125,132,132,75,78,79,,79,140,-150,-150,,140,351,SBD
 1,Christine Sarosario,F,,40,CA,Raw,M40-44,99.4,100,112,120,-128,120,50,-55,-55,,50,151,162,-168,,162,332,SBD
 1,Georganne Galdamez,F,,47,CA,Raw,M45-49,99.7,100,140,145,150,150,100,103,105,,105,175,180,185,,185,440,SBD
 1,Mia Sandoval,F,,51,CA,Raw,Open,53.9,56,60,75,-90,75,54,57,-59,,57,91,95,100,,100,232,SBD
@@ -54,7 +54,7 @@ Place,Name,Sex,BirthDate,Age,State,Equipment,Division,BodyweightKg,WeightClassKg
 1,Darrell Hurd,M,,41,CA,Raw,TM40-44,99.2,100,132,-143,,132,85,94,-99,,94,143,162,-170,,162,388,SBD
 1,George Conklin,M,,25,CA,Raw,TOpen,65.1,67.5,109,116,121,121,-85,88,-94,,88,137,146,155,,155,364,SBD
 1,Jay Sarcos,M,,25,CA,Raw,TOpen,74.4,75,215,220,225,225,135,140,145,,145,199,205,209,,209,579,SBD
-1,Steven Rodriguez,M,,33,CA,Raw,TOpen,101.2,110,218,230,240,240,145,152,160,,160,218,238,253,,253,653,SBD
+1,Steven Rodriguez #1,M,,33,CA,Raw,TOpen,101.2,110,218,230,240,240,145,152,160,,160,218,238,253,,253,653,SBD
 1,Fabian Joseph,M,,23,CA,Wraps,J20-23,108.1,110,275,295,-325,295,200,206,-210,-0,206,230,256,-281,,256,757,SBD
 1,Chris Ramos #2,M,,38,CA,Unlimited,Open,89.9,90,-330,-330,330,330,-240,240,-282,,240,220,248,,,248,818,SBD
 1,Levi Perry,M,,30,CA,Raw,Open,89.5,90,,,,,147,160,-175,,160,,,,,,160,B

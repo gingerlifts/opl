@@ -78,7 +78,7 @@ WeightClassKg,Sex,Event,Place,Name,Country,Division,BirthYear,Equipment,Bodyweig
 56,F,B,1,Ariela Amitay,,F_MEM_3_WPC,1964,Multi-ply,55.6,,,,,,105,110,115,,115,,,,,,115
 125,M,SBD,1,Aris Kalva,,M_TR_2_WPC,,Raw,118.9,180,197.5,-202.5,,197.5,120,-125,,,120,240,251,-260,,251,568.5
 125,M,D,1,Aris Kalva,,M_TR_2_WPC,1997,Raw,116.7,,,,,,,,,,,240,-250,255,,255,255
-67.5,M,SBD,2,Artem Sinitsyn,,M_TR_2_WPC,,Raw,65.4,145,155,162.5,,162.5,80,-90,90,,90,150,157.5,167.5,,167.5,420
+67.5,M,SBD,2,Artem Sinitsyn #1,,M_TR_2_WPC,,Raw,65.4,145,155,162.5,,162.5,80,-90,90,,90,150,157.5,167.5,,167.5,420
 75,M,B,5,Arttu Aleksi Wahlström,,M_OR_WPC,1986,Raw,74.3,,,,,,135,142.5,150,,150,,,,,,150
 125,M,SBD,1,Artur Chrząszcz,,M_OES_WPC,,Single-ply,122.4,380,-410,410,,410,250,280,-290,,280,320,-330,-330,,320,1010
 100,M,B,2,Arturas Virbickas,,M_MR_3_WPC,1964,Raw,97.6,,,,,,170,180,-195,,180,,,,,,180
@@ -222,8 +222,8 @@ WeightClassKg,Sex,Event,Place,Name,Country,Division,BirthYear,Equipment,Bodyweig
 100,M,D,1,José Teixeira,,M_MES_1_WPC,1970,Single-ply,98.7,,,,,,,,,,,280,287.5,-295,,287.5,287.5
 100,M,SBD,1,Jose Teixeira Fuentes,,M_MR_1_WPC,,Raw,97.6,200,215,225,,225,125,135,145,,145,260,275,-280,,275,645
 82.5,M,B,6,Jurijs Bosovs,,M_OR_WPC,1984,Raw,80.9,,,,,,130,140,147.5,,147.5,,,,,,147.5
-140,M,SBD,1,Justins Petinens,,M_TR_3_WPC,,Raw,133.9,-250,250,-260,,250,160,170,-180,,170,290,-300,300,,300,720
-140,M,D,1,Justins Petinens,,M_TR_3_WPC,1996,Raw,132,,,,,,,,,,,-290,290,300,305,300,300
+140,M,SBD,1,Justīns Petinens,,M_TR_3_WPC,,Raw,133.9,-250,250,-260,,250,160,170,-180,,170,290,-300,300,,300,720
+140,M,D,1,Justīns Petinens,,M_TR_3_WPC,1996,Raw,132,,,,,,,,,,,-290,290,300,305,300,300
 110,M,B,2,Kalle Ylitalo-James,Finland,M_OEM_WPC,1983,Multi-ply,109.7,,,,,,250,262.5,272.5,,272.5,,,,,,272.5
 82.5,M,B,1,Kamil Gafarov,,M_OR_WPC,1984,Raw,81.7,,,,,,192.5,200,210,,210,,,,,,210
 100,M,SBD,1,Kamran AliZada,,M_MR_3_WPC,,Raw,97.2,140,155,,,155,125,132.5,-137.5,,132.5,200,210,215,,215,502.5
