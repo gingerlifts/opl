@@ -1213,10 +1213,6 @@ pub enum Federation {
     #[strum(to_string = "RhinoPC", serialize = "rhinopc")]
     RhinoPC,
 
-    /// Unaffiliated meets held in the Taiwan.
-    #[strum(to_string = "Taiwan-UA", serialize = "taiwan-ua")]
-    TaiwanUA,
-
     /// Revolution Powerlifting Syndicate.
     #[strum(to_string = "RPS", serialize = "rps")]
     RPS,
@@ -1333,6 +1329,10 @@ pub enum Federation {
     #[strum(to_string = "TAAP", serialize = "taap")]
     TAAP,
 
+    /// Unaffiliated meets held in the Taiwan.
+    #[strum(to_string = "Taiwan-UA", serialize = "taiwan-ua")]
+    TaiwanUA,
+
     /// Ex-Thai IPF affiliate.
     #[strum(to_string = "ThaiPF", serialize = "thaipf")]
     ThaiPF,
@@ -1349,6 +1349,10 @@ pub enum Federation {
     /// the Turkish IPF affiliate.
     #[strum(to_string = "TPSSF", serialize = "tpssf")]
     TPSSF,
+
+    /// Trinidad and Tobago's IPF affiliate.
+    #[strum(to_string = "TTPF", serialize = "ttpf")]
+    TTPF,
 
     /// Unaffiliated meets held in Turkey.
     #[serde(rename = "Turkey-UA")]
@@ -2382,6 +2386,7 @@ impl Federation {
             Federation::THSPA => FULLY_TESTED,
             Federation::THSWPA => FULLY_TESTED,
             Federation::TPSSF => FULLY_TESTED,
+            Federation::TTPF => FULLY_TESTED,
             Federation::TurkeyUA => false,
             Federation::UAEPL => FULLY_TESTED,
             Federation::UAEUA => false,
@@ -2843,6 +2848,7 @@ impl Federation {
             Federation::THSPA => Some(Country::USA),
             Federation::THSWPA => Some(Country::USA),
             Federation::TPSSF => Some(Country::Turkey),
+            Federation::TTPF => Some(Country::TrinidadAndTobago),
             Federation::TurkeyUA => Some(Country::Turkey),
             Federation::UAEPL => Some(Country::UAE),
             Federation::UAEUA => Some(Country::UAE),
@@ -3399,6 +3405,7 @@ impl Federation {
             Federation::THSPA => None,
             Federation::THSWPA => None,
             Federation::TPSSF => Some(Federation::IPF),
+            Federation::TTPF => Some(Federation::IPF),
             Federation::TurkeyUA => None,
             Federation::UAEPL => Some(Federation::IPF),
             Federation::UAEUA => None,
@@ -3974,6 +3981,7 @@ impl Federation {
             Federation::THSPA => PointsSystem::Wilks,
             Federation::THSWPA => PointsSystem::Wilks,
             Federation::TPSSF => Federation::ipf_rules_on(date),
+            Federation::TTPF => Federation::ipf_rules_on(date),
             Federation::TurkeyUA => Federation::ipf_rules_on(date),
             Federation::UAEPL => Federation::ipf_rules_on(date),
             Federation::UAEUA => PointsSystem::Dots,
