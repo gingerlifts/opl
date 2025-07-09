@@ -1,6 +1,6 @@
-﻿Name,Country,State,Division,BodyweightKg,WeightClassKg,BirthDate,Age,Best3SquatKg,Best3BenchKg,Best3DeadliftKg,TotalKg,Place,Event,Sex,Equipment
+Name,Country,State,Division,BodyweightKg,WeightClassKg,BirthDate,Age,Best3SquatKg,Best3BenchKg,Best3DeadliftKg,TotalKg,Place,Event,Sex,Equipment
 Jessica Falatko,USA,FL,RC-S33-A,59.7,60,,37,97.5,62.5,110,270,1,SBD,F,Raw
-Sonya Stoeckert,USA,FL,RC-S33-A,59.8,60,,43,77.5,52.5,105,235,2,SBD,F,Raw
+Sonya Stoeckert,USA,FL,RC-M40-A,59.8,60,,43,77.5,52.5,105,235,2,SBD,F,Raw
 Shandon Watson,USA,FL,RC-S33-A,59.3,60,,37,62.5,57.5,85,205,3,SBD,F,Raw
 Presley Costa,USA,FL,RC-T14-A,44.4,48,,14,60,32.5,80,172.5,1,SBD,F,Raw
 Jessica Holguin-Reed,USA,FL,RM-O-A,55.8,56,,25,117.5,57.5,122.5,297.5,1,SBD,F,Raw
@@ -40,7 +40,7 @@ Tim Bauer,USA,FL,RM-M40-A,119.3,125,,44,260,75,255,590,2,SBD,M,Raw
 Joel Mohorter,USA,FL,RM-M40-P,99.1,100,,41,250,167.5,272.5,690,1,SBD,M,Raw
 Lloyd Marshall,USA,FL,RM-M45-A,106.4,110,,45,220,182.5,252.5,655,1,SBD,M,Raw
 Erik Heitter,USA,FL,RM-M50-A,98.5,100,,52,182.5,165,227.5,575,1,SBD,M,Raw
-Jayne Batten,USA,FL,RM-M55-A,86.5,90,,59,237.5,110,137.5,485,1,SBD,F,Multi-ply
+Jayne Batten,USA,FL,MP-M55-A,86.5,90,,59,237.5,110,137.5,485,1,SBD,F,Multi-ply
 Jack Hagen,USA,FL,RM-M70-A,78.6,82.5,,72,157.5,107.5,215,480,1,SBD,M,Raw
 Stone Satterlee,USA,FL,RM-O-A,80.8,82.5,,24,210,135,305,650,2,SBD,M,Raw
 Keshawn Dixon,USA,FL,RM-O-A,81.5,82.5,,24,165,102.5,200,467.5,6,SBD,M,Raw
@@ -51,12 +51,12 @@ Chance Siefert,USA,FL,RM-O-A,87,90,,30,232.5,165,220,617.5,1,SBD,M,Raw
 Tevin Nelson,USA,FL,RM-O-P,108.2,110,,31,275,185,300,760,1,SBD,M,Raw
 Charles Wirks,USA,FL,RM-O-A,98.9,100,,38,200,147.5,235,582.5,1,SBD,M,Raw
 Zachary Lallemand,USA,FL,RM-O-A,116.6,125,,,272.5,170,280,722.5,1,SBD,M,Raw
-Michael Walker,USA,FL,RM-S33-A,107.3,110,,35,255,230,285,770,1,SBD,M,Raw
+Michael Walker #2,USA,FL,RM-S33-A,107.3,110,,35,255,230,285,770,1,SBD,M,Raw
 Eric Guzman,USA,FL,RM-S33-A,108.2,110,,35,227.5,155,25,407.5,2,SBD,M,Raw
 Samuel Noriega,USA,FL,RM-S33-A,105.6,110,,34,245,215,275,735,1,SBD,M,Wraps
 Brittany Bowles,USA,FL,RM-S33-P,59.9,60,,36,237.5,135,219,591.5,1,SBD,F,Wraps
 Joshua Bracco,USA,FL,RM-S33-P,114.4,125,,37,267.5,232.5,237.5,737.5,1,SBD,M,Raw
-Jorge Gomez,USA,FL,RM-J20-A,80.2,82.5,,19,225,132.5,232.5,590,1,SBD,M,Raw
+Jorge Gomez,USA,FL,RM-T-18-A,80.2,82.5,,19,225,132.5,232.5,590,1,SBD,M,Raw
 Anthony Nunez,USA,FL,RM-T18-A,108.7,110,,18,192.5,117.5,197.5,507.5,1,SBD,M,Raw
-Martin Mccabe,USA,FL,RM-J20-A,126.6,140,,19,342.5,205,350.5,898,1,SBD,M,Wraps
-Jeff Krause,USA,FL,SP-M50-A,125.3,140,,53,237.5,172.5,272.5,682.5,1,SBD,M,Single-ply
+Martin Mccabe,USA,FL,RM-T18-A,126.6,140,,19,342.5,205,350.5,898,1,SBD,M,Wraps
+Jeff Krause #2,USA,FL,SP-M50-A,125.3,140,,53,237.5,172.5,272.5,682.5,1,SBD,M,Single-ply
