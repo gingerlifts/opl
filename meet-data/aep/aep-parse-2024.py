@@ -378,7 +378,7 @@ def populate_sex_weightclass(df: df_type, sheet_name: str):
         insert_fixed_column_into_df(df, 5, 'Sex', 'M')
         insert_fixed_column_into_df(df, 6, 'WeightClassKg',
                                     [str(weight_class_limits_m[0])
-                                     if weight <= weight_class_limits_f[0]
+                                     if weight <= weight_class_limits_m[0]
                                      else (
                                          str(weight_class_limits_m[1]))
                                      if weight <= weight_class_limits_m[1]
