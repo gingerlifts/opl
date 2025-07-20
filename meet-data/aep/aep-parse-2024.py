@@ -72,8 +72,9 @@ def get_meet_xls_urls(urls: list[str]):
         response = requests.get(url)
         meet_page = response.text
         soup = BeautifulSoup(meet_page, "html.parser")
+        xls_extensions = ("xls", "xlsx")
         xls_urls = [link.get("href") for link in soup.select(selector="h3>a")
-                    if link.get("href").endswith(".xls")]
+                    if link.get("href").endswith(xls_extensions)]
     return xls_urls
 
 
