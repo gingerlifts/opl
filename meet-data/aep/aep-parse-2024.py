@@ -335,6 +335,11 @@ def switch_firstname_order_to_beginning(fullname: str):
 def process_names_in_df(df: df_type):
     df["Name"] = df["Name"].apply(switch_firstname_order_to_beginning)
 
+def process_guests(df: df_type):
+    """
+    Replace AI encoding ('guest athlete') to the standard G encoding ('guest')
+    """
+    df["Place"] = df["Place"].replace("AI", "G")
 
 def insert_fixed_column_into_df(df: df_type, position: int, col_name: str, value):
     """
@@ -505,6 +510,9 @@ for sheet in xl.sheet_names:
 
     # Process name field, moving name from the end to the beginning
     process_names_in_df(dfs[sheet])
+
+    # Process Guest athlets that do not qualify
+    process_guests(dfs[sheet])
 
     # Add Open as a Division field, position 4
     insert_fixed_column_into_df(dfs[sheet], 4, 'Division', 'Open')
