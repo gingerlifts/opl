@@ -1,4 +1,4 @@
-﻿Name,Country,State,Division,BodyweightLbs,WeightClassLbs,BirthDate,Age,Squat1Lbs,Squat2Lbs,Squat3Lbs,Squat4Lbs,Best3SquatLbs,Bench1Lbs,Bench2Lbs,Bench3Lbs,Best3BenchLbs,Deadlift1Lbs,Deadlift2Lbs,Deadlift3Lbs,Deadlift4Lbs,Best3DeadliftLbs,TotalLbs,Place,Event,Sex,Equipment
+Name,Country,State,Division,BodyweightLbs,WeightClassLbs,BirthDate,Age,Squat1Lbs,Squat2Lbs,Squat3Lbs,Squat4Lbs,Best3SquatLbs,Bench1Lbs,Bench2Lbs,Bench3Lbs,Best3BenchLbs,Deadlift1Lbs,Deadlift2Lbs,Deadlift3Lbs,Deadlift4Lbs,Best3DeadliftLbs,TotalLbs,Place,Event,Sex,Equipment
 Olivia Antonacci,USA,PA,Amateur Teen 16-17,121.8,123,,16,,,,,155,,,,95,,,,,240,490,1,SBD,F,Wraps
 Becca Russell,USA,PA,Amateur Open,130.6,132,,35,,,,,250,,,,130,,,,,320,700,1,SBD,F,Wraps
 Priya Rajendran,USA,PA,Amateur Submasters 33-39,126,132,,36,,,,,200,,,,90,,,,,275,565,2,SBD,F,Wraps
@@ -31,14 +31,14 @@ Derek Baum,USA,PA,Amateur Open,214.6,220,,32,,,,,470,,,,300,,,,,580,1350,1,SBD,M
 Ryan Schwartz,USA,PA,Amateur Submasters 33-39,234.6,242,,34,,,,,450,,,,320,,,,,530,1300,1,SBD,M,Raw
 Vivek Kalla,USA,PA,Amateur Open,221.4,242,,29,,,,,310,,,,150,,,,,365,825,3,SBD,M,Wraps
 Sean Sidler,USA,PA,Amateur Open,233.4,242,,38,,,,,435,,,,305,,,,,475,1215,2,SBD,M,Wraps
-Joshua Russell,USA,PA,Amateur Open,235.6,242,,35,,,,,450,,,,305,,,,,505,1260,1,SBD,M,Wraps
+Joshua Russell #1,USA,PA,Amateur Open,235.6,242,,35,,,,,450,,,,305,,,,,505,1260,1,SBD,M,Wraps
 Jeremy Cheatwood,USA,PA,Military Pro Open,240.2,242,,48,,,,,450,,,,315,,,,,500,1265,1,SBD,M,Wraps
 Jeremy Cheatwood,USA,PA,Pro Masters 45-49,240.2,242,,48,,,,,450,,,,315,,,,,500,1265,1,SBD,M,Wraps
 Jonathan Kaczmarczyk,USA,PA,Pro Open,237,242,,27,,,,,620,,,,370,,,,,645,1635,1,SBD,M,Wraps
-Michael Jones,USA,PA,Pro Masters 45-49,238.2,242,,49,,,,,900,,,,775,,,,,625,2300,1,SBD,M,Unlimited
+Michael Jones #3,USA,PA,Pro Masters 45-49,238.2,242,,49,,,,,900,,,,775,,,,,625,2300,1,SBD,M,Unlimited
 Matthew Gordner,USA,PA,Amateur Masters 45-49,271.8,275,,49,,,,,390,,,,340,,,,,415,1145,1,SBD,M,Wraps
 Johnathan Hall,USA,PA,Military Amateur Open,253,275,,31,,,,,565,,,,405,,,,,585,1555,1,SBD,M,Wraps
-Chuck Miller,USA,PA,Amateur Open,274,275,,31,,,,,790,,,,500,,,,,575,1865,1,SBD,M,Single-ply
+Chuck Miller #3,USA,PA,Amateur Open,274,275,,31,,,,,790,,,,500,,,,,575,1865,1,SBD,M,Single-ply
 Julie Cunningham-Henise,USA,PA,Amateur Masters 60-64,146,148,,61,,,,,,,,,95,,,,,260,355,1,BD,F,Raw
 Michael Hall,USA,PA,Amateur Masters 55-59,208.4,220,,55,,,,,,,,,225,,,,,355,580,1,BD,M,Raw
 Hal Pittman,USA,PA,Military Amateur Masters 50+,234,242,,64,,,,,,,,,305,,,,,135,440,1,BD,M,Raw
@@ -55,7 +55,7 @@ Randy Robinson,USA,PA,Pro Masters 60-64,245.8,275,,62,,,,,,,,,650,,,,,,650,1,B,M
 Derek Keiser,USA,PA,Pro Open,295.8,308,,29,,,,,,,,,515,,,,,,515,1,B,M,Raw
 Kyle Jason,USA,PA,Pro Masters 45-49,296.6,308,,45,,,,,,,,,535,,,,,,535,1,B,M,Unlimited
 Kyle Jason,USA,PA,Military Pro Open,296.6,308,,45,,,,,,,,,535,,,,,,535,1,B,M,Unlimited
-Michael Jones,USA,PA,Pro Open,238.2,242,,49,,,,,,,,,775,,,,,,775,1,B,M,Unlimited
-Michael Jones,USA,PA,Pro Open,238.2,242,,49,,,,,900,,,,,,,,,,900,1,S,M,Multi-ply
-Michael Jones,USA,PA,Pro Open,238.2,242,,49,,,,,,,,,,,,,,625,625,1,D,M,Multi-ply
+Michael Jones #3,USA,PA,Pro Open,238.2,242,,49,,,,,,,,,775,,,,,,775,1,B,M,Unlimited
+Michael Jones #3,USA,PA,Pro Open,238.2,242,,49,,,,,900,,,,,,,,,,900,1,S,M,Multi-ply
+Michael Jones #3,USA,PA,Pro Open,238.2,242,,49,,,,,,,,,,,,,,625,625,1,D,M,Multi-ply
 Edward Daubert,USA,PA,Pro Master 50-54,256.4,275,,50,,,,,610,,,,,,,,615,605,1215,1,SD,M,Single-ply
