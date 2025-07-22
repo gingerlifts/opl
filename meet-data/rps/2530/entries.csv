@@ -1,5 +1,5 @@
-﻿Name,Country,State,Division,BodyweightLbs,WeightClassLbs,BirthDate,Age,Squat1Lbs,Squat2Lbs,Squat3Lbs,Best3SquatLbs,Bench1Lbs,Bench2Lbs,Bench3Lbs,Best3BenchLbs,Deadlift1Lbs,Deadlift2Lbs,Deadlift3Lbs,Best3DeadliftLbs,TotalLbs,Place,Event,Sex,Equipment
-Allan Greenson,USA,MA,Amateur Masters 40-44,333.4,308+,,57,,,,535,,,,390,,,,405,1330,1,SBD,M,Wraps
+Name,Country,State,Division,BodyweightLbs,WeightClassLbs,BirthDate,Age,Squat1Lbs,Squat2Lbs,Squat3Lbs,Best3SquatLbs,Bench1Lbs,Bench2Lbs,Bench3Lbs,Best3BenchLbs,Deadlift1Lbs,Deadlift2Lbs,Deadlift3Lbs,Best3DeadliftLbs,TotalLbs,Place,Event,Sex,Equipment
+Allan Greenson,USA,MA,Amateur Masters 55-59,333.4,308+,,57,,,,535,,,,390,,,,405,1330,1,SBD,M,Wraps
 Alyssa Domrose,USA,MA,Amateur Juniors 20-23,146.4,148,,21,,,,220,,,,150,,,,275,645,1,SBD,F,Raw
 Amy Cooper,USA,MA,Amateur Open,155.6,165,,34,,,,275,,,,175,,,,290,740,1,SBD,F,Wraps
 Avy Martinez,USA,MA,Amateur Open,220,220,,39,,,,400,,,,275,,,,445,1120,2,SBD,M,Wraps
@@ -16,7 +16,7 @@ Clay Hatch,USA,MA,Amateur Juniors 20-23,217.2,220,,23,,,,440,,,,300,,,,435,1175,
 Connor O'Keefe,USA,MA,Amateur Teen 18-19,167.2,181,,19,,,,320,,,,225,,,,415,960,1,SBD,M,Raw
 Corey Crawford,USA,MA,Pro Open,195.6,198,,28,,,,710,,,,470,,,,585,1765,1,SBD,M,Raw
 Daniel Bakota,USA,MA,Amateur Juniors 20-23,162.6,165,,21,,,,315,,,,245,,,,425,985,2,SBD,M,Wraps
-Eduardo Cruz,USA,MA,Amateur Open,194,198,,35,,,,480,,,,365,,,,425,1270,3,SBD,M,Wraps
+Eduardo Cruz #3,USA,MA,Amateur Open,194,198,,35,,,,480,,,,365,,,,425,1270,3,SBD,M,Wraps
 Elder Lopez Donis,USA,MA,Amateur Open,271.6,275,,24,,,,500,,,,280,,,,435,1215,3,SBD,M,Wraps
 Eric Brownstein,USA,MA,Pro Masters 55-59,146.8,148,,58,,,,565,,,,50,,,,530,1145,1,SBD,M,Multi-ply
 James Melo,USA,MA,Amateur Open,271.6,275,,36,,,,610,,,,355,,,,640,1605,1,SBD,M,Wraps
@@ -25,7 +25,7 @@ Janna Stadvec Boyle,USA,MA,Amateur Submasters 33-39,163.4,165,,37,,,,245,,,,125,
 Jay Oza,USA,MA,Amateur Submasters 33-39,142.6,148,,38,,,,,,,,225,,,,,225,1,B,M,Raw
 Jayden Elwell,USA,MA,Amateur Juniors 20-23,159.8,165,,20,,,,350,,,,230,,,,455,1035,1,SBD,M,Wraps
 Jonathan Schuetze,USA,MA,Police Amateur Open,248.2,275,,25,,,,445,,,,225,,,,500,1170,1,SBD,M,Raw
-Joshua Romano,USA,MA,Amateur Military Open,175.8,181,,26,,,,515,,,,335,,,,600,1450,1,SBD,M,Wraps
+Joshua Romano,USA,MA,Military Amateur Open,175.8,181,,26,,,,515,,,,335,,,,600,1450,1,SBD,M,Wraps
 Kendel Kegley,USA,MA,Pro Open,229.8,242,,29,,,,525,,,,440,,,,560,1525,1,SBD,M,Wraps
 Liam Driscoll,USA,MA,Amateur Teen 14-15,127.6,132,,14,,,,175,,,,165,,,,225,565,1,SBD,M,Raw
 Lucas Carey,USA,MA,Amateur Open,271.2,275,,32,,,,575,,,,455,,,,545,1575,2,SBD,M,Wraps
@@ -37,14 +37,14 @@ Michael VanVranken,USA,MA,Amateur Masters 50-54,179,181,,51,,,,405,,,,315,,,,480
 Michele Picozzi,USA,MA,Pro Masters 50-54,284.2,308,,51,,,,,,,,365,,,,,365,1,B,M,Raw
 Mike Galicki,USA,MA,Military Amateur Masters 55-59,217.4,220,,56,,,,460,,,,260,,,,430,1150,1,SBD,M,Wraps
 Molly Van Vranken,USA,MA,Amateur Teen 18-19,133.6,148,,18,,,,225,,,,155,,,,265,645,1,SBD,F,Raw
-Nate Brown,USA,MA,Amateur Open,175,181,,31,,,,700,,,,330,,,,455,1485,1,SBD,M,Multi-ply
+Nate Brown #1,USA,MA,Amateur Open,175,181,,31,,,,700,,,,330,,,,455,1485,1,SBD,M,Multi-ply
 Nate Galante,USA,MA,Amateur Teen 14-15,147,148,,14,,,,,,,,75,,,,205,280,1,BD,M,Raw
 Nick Breen,USA,MA,Elite Open,303,308,,34,,,,,,,,435,,,,,435,1,B,M,Raw
 Olivia McSharry,USA,MA,Amateur Teen 18-19,197.6,198,,19,,,,,,,,,,,,470,470,1,D,F,Raw
 Rick Costa,USA,MA,Amateur Masters 65-69,130,132,,69,,,,205,,,,150,,,,300,655,1,SBD,M,Raw
 Rick DiScipio,USA,MA,Amateur Masters 55-59,237.6,242,,58,,,,,,,,,,,,505,505,1,D,M,Single-ply
 Roan McNaughton,USA,MA,Amateur Open,198.4,198,,35,,,,565,,,,385,,,,620,1570,1,SBD,M,Wraps
-Robert Adams,USA,MA,Pro Masters 55-59,236.4,242,,59,,,,,,,,420,,,,,420,1,B,M,Raw
+Robert Adams #8,USA,MA,Pro Masters 55-59,236.4,242,,59,,,,,,,,420,,,,,420,1,B,M,Raw
 Sam Sherwin,USA,MA,Amateur Open,190.2,198,,29,,,,560,,,,345,,,,600,1505,2,SBD,M,Wraps
 Sasha Stolyarov,USA,MA,Amateur Masters 40-44,147,148,,42,,,,205,,,,165,,,,280,650,1,SBD,M,Raw
 TJ Vecchiarelli,USA,MA,Amateur Open,230,242,,37,,,,440,,,,315,,,,565,1320,1,SBD,M,Wraps
