@@ -25,7 +25,7 @@ Place,Name,Sex,BirthDate,BirthYear,Country,State,Equipment,Division,BodyweightKg
 2,Lisa Grant #2,F,,1977,Isle of Man,,Raw,Masters 1,79.4,84,,,,,65,67.5,72.5,72.5,,,,,72.5,B
 3,Fiona Gaffney,F,,1977,England,,Raw,Masters 1,111.3,84+,,,,,95,97.5,102.5,102.5,,,,,102.5,B
 1,Anita Roy,F,,1977,India,,Raw,Masters 1,62.15,63,,,,,-60,60,70,70,,,,,70,B
-1,Carole O'Neil,F,,1977,England,,Raw,Masters 1,74.85,76,,,,,80,85,90,90,,,,,90,B
+1,Carole O'Neil,F,1977-12-22,1977,England,,Raw,Masters 1,74.85,76,,,,,80,85,90,90,,,,,90,B
 4,Caroline Buckle,F,,1979,England,,Raw,Masters 1,103.65,84+,,,,,82.5,85,90,90,,,,,90,B
 3,Kelly Fysh,F,,1981,England,,Raw,Masters 1,82,84,,,,,-67.5,67.5,72.5,72.5,,,,,72.5,B
 2,Michelle Brooke,F,,1982,England,,Raw,Masters 1,53.95,57,,,,,37.5,40,-45,40,,,,,40,B
@@ -618,7 +618,7 @@ DQ,Rohit Patro,M,,2006,India,,Raw,Sub-Juniors,137.1,120+,-245,-245,-245,-245,140
 8,Oliver Daccus,M,,2006,England,,Raw,Sub-Juniors,80.3,83,180,-190,-190,180,107.5,112.5,-117.5,112.5,242.5,-260,-260,242.5,535,SBD
 2,Logan Nash,M,,2006,Wales,,Raw,Sub-Juniors,72.1,74,190,200,205,205,105,112.5,117.5,117.5,190,205,215,215,537.5,SBD
 4,Reece Evans,M,,2006,N.Ireland,,Raw,Sub-Juniors,79.2,83,180,192.5,200,200,117.5,125,-130,125,220,237.5,250,250,575,SBD
-5,Matthew Flannigan,M,23/10/2006,2006,N.Ireland,,Raw,Sub-Juniors,73.05,74,180,187.5,-192.5,187.5,120,125,127.5,127.5,187.5,202.5,-205,202.5,517.5,SBD
+5,Matthew Flannigan,M,2006-10-23,2006,N.Ireland,,Raw,Sub-Juniors,73.05,74,180,187.5,-192.5,187.5,120,125,127.5,127.5,187.5,202.5,-205,202.5,517.5,SBD
 3,Prithviraj Shinde,M,,2006,India,,Raw,Sub-Juniors,116.4,120,230,245,255,255,125,140,145,145,230,245,260,260,660,SBD
 2,Walter Chancellor,M,,2006,Australia,,Raw,Sub-Juniors,118.95,120,227.5,245,-255,245,137.5,-150,-150,137.5,237.5,250,280,280,662.5,SBD
 3,John Evens,M,,2006,South Africa,,Raw,Sub-Juniors,73.9,74,180,187.5,192.5,192.5,-117.5,117.5,-127.5,117.5,210,217.5,225,225,535,SBD
@@ -659,7 +659,7 @@ DQ,Pawan Prajapati,M,,2006,India,,Raw,Sub-Juniors,93,93,-205,-210,-210,-205,110,
 2,Jason Raby,M,,1982,Australia,,Raw,Masters 1,100.95,105,197.5,210,220,220,167.5,175,180,180,235,247.5,250,250,650,SBD
 1,Michael Nash,M,,1983,England,,Raw,Masters 1,64.05,66,125,132.5,140,140,87.5,-95,-95,87.5,175,185,-200,185,412.5,SBD
 2,Timothy Halim,M,,1984,Australia,,Raw,Masters 1,72.15,74,167.5,175,180,180,92.5,97.5,-100,97.5,200,215,-235,215,492.5,SBD
-4,Patrick Furphy,M,14/08/1984,,England,,Raw,Masters 1,92.4,93,202.5,-212.5,215,215,125,130,135,135,217.5,232.5,237.5,237.5,587.5,SBD
+4,Patrick Furphy,M,1984-08-14,,England,,Raw,Masters 1,92.4,93,202.5,-212.5,215,215,125,130,135,135,217.5,232.5,237.5,237.5,587.5,SBD
 1,Jack Carroll,M,,1991,Australia,,Raw,Special Olympics,69.7,74,97.5,107.5,115,115,77.5,-85,-85,77.5,125,140,150,150,342.5,SBD
 9,Adam Johnson,M,,1993,N.Ireland,,Raw,Open,81.75,83,225,-235,235,235,125,130,135,135,225,237.5,-242.5,237.5,607.5,SBD
 5,Louis Keightley-Smith,M,,1994,England,,Raw,Open,119.25,120,275,295,-302.5,295,187.5,-195,-195,187.5,285,300,-302.5,300,782.5,SBD
