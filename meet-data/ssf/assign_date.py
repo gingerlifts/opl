@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+
 # vim: set ts=8 sts=4 et sw=4 tw=99:
 #
 # SSF meets have the date on the linking page, not the meet page
