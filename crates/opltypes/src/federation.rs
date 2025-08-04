@@ -261,6 +261,10 @@ pub enum Federation {
     #[strum(to_string = "ChinaPA", serialize = "chinapa")]
     ChinaPA,
 
+    /// CHN Powerlifting, a Chinese IDFPA affiliate, formerly USAPL-China.
+    #[strum(to_string = "CHNPL", serialize = "chnpl")]
+    CHNPL,
+
     /// Comite National de Force Athletique, old french IPF affiliate.
     #[strum(to_string = "CNFA", serialize = "cnfa")]
     CNFA,
@@ -473,6 +477,10 @@ pub enum Federation {
     /// Federazione Italiana Powerlifting, IPF.
     #[strum(to_string = "FIPL", serialize = "fipl")]
     FIPL,
+
+    /// Moroccan Powerlifting Federation, IPF.
+    #[strum(to_string = "FMPB", serialize = "fmpb")]
+    FMPB,
 
     /// Finland Powerlifting Organization, IPA.
     #[strum(to_string = "FPO", serialize = "fpo")]
@@ -711,6 +719,11 @@ pub enum Federation {
     /// International Blind Sport Assocation.
     #[strum(to_string = "IBSA", serialize = "ibsa")]
     IBSA,
+
+    /// International Drug Free Powerlifting Association.
+    #[serde(rename = "INTDFPA")]
+    #[strum(to_string = "IntDFPA", serialize = "intdfpa")]
+    IntDFPA,
 
     /// Irish Drug-Free Powerlifting Association.
     #[strum(to_string = "IDFPA", serialize = "idfpa")]
@@ -1204,10 +1217,6 @@ pub enum Federation {
     #[strum(to_string = "RhinoPC", serialize = "rhinopc")]
     RhinoPC,
 
-    /// Unaffiliated meets held in the Taiwan.
-    #[strum(to_string = "Taiwan-UA", serialize = "taiwan-ua")]
-    TaiwanUA,
-
     /// Revolution Powerlifting Syndicate.
     #[strum(to_string = "RPS", serialize = "rps")]
     RPS,
@@ -1324,6 +1333,10 @@ pub enum Federation {
     #[strum(to_string = "TAAP", serialize = "taap")]
     TAAP,
 
+    /// Unaffiliated meets held in the Taiwan.
+    #[strum(to_string = "Taiwan-UA", serialize = "taiwan-ua")]
+    TaiwanUA,
+
     /// Ex-Thai IPF affiliate.
     #[strum(to_string = "ThaiPF", serialize = "thaipf")]
     ThaiPF,
@@ -1340,6 +1353,10 @@ pub enum Federation {
     /// the Turkish IPF affiliate.
     #[strum(to_string = "TPSSF", serialize = "tpssf")]
     TPSSF,
+
+    /// Trinidad and Tobago's IPF affiliate.
+    #[strum(to_string = "TTPF", serialize = "ttpf")]
+    TTPF,
 
     /// Unaffiliated meets held in Turkey.
     #[serde(rename = "Turkey-UA")]
@@ -1423,7 +1440,7 @@ pub enum Federation {
     #[strum(to_string = "USA-UA", serialize = "usa-ua")]
     USAUA,
 
-    /// USA Powerlifting, IPF from 1997-2021, currently unaffiliated.
+    /// USA Powerlifting, IPF from 1997-2021, IntDFPA from May 2025.
     ///
     /// - On 2021-11-07, the IPF voted to remove USAPL, effective immediately.
     #[strum(to_string = "USAPL", serialize = "usapl")]
@@ -1891,6 +1908,11 @@ pub enum Federation {
     #[strum(to_string = "WRPF-KAZ", serialize = "wrpf-kaz")]
     WRPFKAZ,
 
+    /// Latin American WRPF.
+    #[serde(rename = "WRPF-LATAM")]
+    #[strum(to_string = "WRPF-Latam", serialize = "wrpf-latam")]
+    WRPFLatam,
+
     /// Latvian WRPF affiliate.
     #[serde(rename = "WRPF-Latvia")]
     #[strum(to_string = "WRPF-Latvia", serialize = "wrpf-latvia")]
@@ -1925,6 +1947,11 @@ pub enum Federation {
     #[serde(rename = "WRPF-Portugal")]
     #[strum(to_string = "WRPF-Portugal", serialize = "wrpf-portugal")]
     WRPFPortugal,
+
+    /// Serbian WRPF affiliate.
+    #[serde(rename = "WRPF-Serbia")]
+    #[strum(to_string = "WRPF-Serbia", serialize = "wrpf-serbia")]
+    WRPFSerbia,
 
     /// Slovakian WRPF affiliate.
     #[serde(rename = "WRPF-Slovakia")]
@@ -2096,6 +2123,7 @@ impl Federation {
             Federation::CBLB => FULLY_TESTED,
             Federation::CBPL => false,
             Federation::ChinaPA => false,
+            Federation::CHNPL => FULLY_TESTED,
             Federation::CNFA => FULLY_TESTED,
             Federation::ColPF => FULLY_TESTED,
             Federation::CommonwealthPF => FULLY_TESTED,
@@ -2145,6 +2173,7 @@ impl Federation {
             Federation::FIAP => FULLY_TESTED,
             Federation::FinlandUA => false,
             Federation::FIPL => FULLY_TESTED,
+            Federation::FMPB => FULLY_TESTED,
             Federation::FPO => false,
             Federation::FPP => FULLY_TESTED,
             Federation::FPPR => FULLY_TESTED,
@@ -2211,6 +2240,7 @@ impl Federation {
                 }
             }
             Federation::INSA => false,
+            Federation::IntDFPA => FULLY_TESTED,
             Federation::IPA => false,
             Federation::IPAAZE => false,
             Federation::IPC => false,
@@ -2361,6 +2391,7 @@ impl Federation {
             Federation::THSPA => FULLY_TESTED,
             Federation::THSWPA => FULLY_TESTED,
             Federation::TPSSF => FULLY_TESTED,
+            Federation::TTPF => FULLY_TESTED,
             Federation::TurkeyUA => false,
             Federation::UAEPL => FULLY_TESTED,
             Federation::UAEUA => false,
@@ -2478,6 +2509,7 @@ impl Federation {
             Federation::WRPFIreland => false,
             Federation::WRPFItaly => false,
             Federation::WRPFKAZ => false,
+            Federation::WRPFLatam => false,
             Federation::WRPFLatvia => false,
             Federation::WRPFLithuania => false,
             Federation::WRPFMEX => false,
@@ -2485,6 +2517,7 @@ impl Federation {
             Federation::WRPFPOL => false,
             Federation::WRPFQatar => false,
             Federation::WRPFPortugal => false,
+            Federation::WRPFSerbia => false,
             Federation::WRPFSlovakia => false,
             Federation::WRPFSlovenia => false,
             Federation::WRPFSpain => false,
@@ -2567,6 +2600,7 @@ impl Federation {
             Federation::CBLB => Some(Country::Brazil),
             Federation::CBPL => Some(Country::USA),
             Federation::ChinaPA => Some(Country::China),
+            Federation::CHNPL => Some(Country::China),
             Federation::CNFA => Some(Country::France),
             Federation::ColPF => Some(Country::Colombia),
             Federation::CommonwealthPF => None,
@@ -2615,6 +2649,7 @@ impl Federation {
             Federation::FIAP => Some(Country::Italy),
             Federation::FinlandUA => Some(Country::Finland),
             Federation::FIPL => Some(Country::Italy),
+            Federation::FMPB => Some(Country::Morocco),
             Federation::FPO => Some(Country::Finland),
             Federation::FPP => Some(Country::Panama),
             Federation::FPPR => Some(Country::PuertoRico),
@@ -2675,6 +2710,7 @@ impl Federation {
             Federation::ILPA => Some(Country::Israel),
             Federation::ILPF => Some(Country::Israel),
             Federation::INSA => Some(Country::USA),
+            Federation::IntDFPA => None,
             Federation::IPA => Some(Country::USA),
             Federation::IPAAZE => Some(Country::Azerbaijan),
             Federation::IPC => Some(Country::Israel),
@@ -2818,6 +2854,7 @@ impl Federation {
             Federation::THSPA => Some(Country::USA),
             Federation::THSWPA => Some(Country::USA),
             Federation::TPSSF => Some(Country::Turkey),
+            Federation::TTPF => Some(Country::TrinidadAndTobago),
             Federation::TurkeyUA => Some(Country::Turkey),
             Federation::UAEPL => Some(Country::UAE),
             Federation::UAEUA => Some(Country::UAE),
@@ -2935,6 +2972,7 @@ impl Federation {
             Federation::WRPFIreland => Some(Country::Ireland),
             Federation::WRPFItaly => Some(Country::Italy),
             Federation::WRPFKAZ => Some(Country::Kazakhstan),
+            Federation::WRPFLatam => None,
             Federation::WRPFLatvia => Some(Country::Latvia),
             Federation::WRPFLithuania => Some(Country::Lithuania),
             Federation::WRPFMEX => Some(Country::Mexico),
@@ -2942,6 +2980,7 @@ impl Federation {
             Federation::WRPFPOL => Some(Country::Poland),
             Federation::WRPFQatar => Some(Country::Qatar),
             Federation::WRPFPortugal => Some(Country::Portugal),
+            Federation::WRPFSerbia => Some(Country::Serbia),
             Federation::WRPFSlovakia => Some(Country::Slovakia),
             Federation::WRPFSlovenia => Some(Country::Slovenia),
             Federation::WRPFSpain => Some(Country::Spain),
@@ -3064,6 +3103,7 @@ impl Federation {
             Federation::CBLB => Some(Federation::IPF),
             Federation::CBPL => None,
             Federation::ChinaPA => Some(Federation::GPA),
+            Federation::CHNPL => Some(Federation::IDFPA),
             Federation::CNFA => Some(Federation::IPF),
             Federation::ColPF => Some(Federation::IPF),
             Federation::CommonwealthPF => Some(Federation::IPF),
@@ -3125,6 +3165,7 @@ impl Federation {
             Federation::FIAP => None,
             Federation::FinlandUA => None,
             Federation::FIPL => Some(Federation::IPF),
+            Federation::FMPB => Some(Federation::IPF),
             Federation::FPO => Some(Federation::IPA),
             Federation::FPP => Some(Federation::IPF),
             Federation::FPPR => Some(Federation::IPF),
@@ -3199,6 +3240,7 @@ impl Federation {
                 }
             }
             Federation::INSA => None,
+            Federation::IntDFPA => None,
             Federation::IPA => None,
             Federation::IPAAZE => Some(Federation::IPA),
             Federation::IPC => None,
@@ -3370,6 +3412,7 @@ impl Federation {
             Federation::THSPA => None,
             Federation::THSWPA => None,
             Federation::TPSSF => Some(Federation::IPF),
+            Federation::TTPF => Some(Federation::IPF),
             Federation::TurkeyUA => None,
             Federation::UAEPL => Some(Federation::IPF),
             Federation::UAEUA => None,
@@ -3509,6 +3552,7 @@ impl Federation {
             Federation::WRPFIreland => Some(Federation::WRPF),
             Federation::WRPFItaly => Some(Federation::WRPF),
             Federation::WRPFKAZ => Some(Federation::WRPF),
+            Federation::WRPFLatam => Some(Federation::WRPF),
             Federation::WRPFLatvia => Some(Federation::WRPF),
             Federation::WRPFLithuania => Some(Federation::WRPF),
             Federation::WRPFMEX => Some(Federation::WRPF),
@@ -3516,6 +3560,7 @@ impl Federation {
             Federation::WRPFPOL => Some(Federation::WRPF),
             Federation::WRPFQatar => Some(Federation::WRPF),
             Federation::WRPFPortugal => Some(Federation::WRPF),
+            Federation::WRPFSerbia => Some(Federation::WRPF),
             Federation::WRPFSlovakia => Some(Federation::WRPF),
             Federation::WRPFSlovenia => Some(Federation::WRPF),
             Federation::WRPFSpain => Some(Federation::WRPF),
@@ -3655,6 +3700,7 @@ impl Federation {
             Federation::CBLB => Federation::ipf_rules_on(date),
             Federation::CBPL => PointsSystem::Wilks,
             Federation::ChinaPA => PointsSystem::Wilks,
+            Federation::CHNPL => PointsSystem::Dots,
             Federation::CNFA => Federation::ipf_rules_on(date),
             Federation::ColPF => Federation::ipf_rules_on(date),
             Federation::CommonwealthPF => Federation::ipf_rules_on(date),
@@ -3703,7 +3749,8 @@ impl Federation {
             Federation::FIAP => Federation::ipf_rules_on(date),
             Federation::FinlandUA => PointsSystem::Wilks,
             Federation::FIPL => Federation::ipf_rules_on(date),
-            Federation::FPO => PointsSystem::Wilks,
+            Federation::FMPB => Federation::ipf_rules_on(date),
+            Federation::FPO => PointsSystem::Dots,
             Federation::FPP => Federation::ipf_rules_on(date),
             Federation::FPPR => Federation::ipf_rules_on(date),
             Federation::FPR => Federation::ipf_rules_on(date),
@@ -3763,6 +3810,7 @@ impl Federation {
             Federation::ILPA => PointsSystem::Wilks,
             Federation::ILPF => Federation::ipf_rules_on(date),
             Federation::INSA => PointsSystem::Wilks,
+            Federation::IntDFPA => PointsSystem::Dots,
             Federation::IPA => PointsSystem::Wilks,
             Federation::IPAAZE => PointsSystem::Wilks,
             Federation::IPC => PointsSystem::Wilks,
@@ -3941,6 +3989,7 @@ impl Federation {
             Federation::THSPA => PointsSystem::Wilks,
             Federation::THSWPA => PointsSystem::Wilks,
             Federation::TPSSF => Federation::ipf_rules_on(date),
+            Federation::TTPF => Federation::ipf_rules_on(date),
             Federation::TurkeyUA => Federation::ipf_rules_on(date),
             Federation::UAEPL => Federation::ipf_rules_on(date),
             Federation::UAEUA => PointsSystem::Dots,
@@ -4079,6 +4128,7 @@ impl Federation {
             Federation::WRPFIreland => PointsSystem::Wilks,
             Federation::WRPFItaly => PointsSystem::Wilks,
             Federation::WRPFKAZ => PointsSystem::Wilks,
+            Federation::WRPFLatam => PointsSystem::Wilks,
             Federation::WRPFLatvia => PointsSystem::Wilks,
             Federation::WRPFLithuania => PointsSystem::Wilks,
             Federation::WRPFMEX => PointsSystem::Wilks,
@@ -4086,6 +4136,7 @@ impl Federation {
             Federation::WRPFPOL => PointsSystem::Wilks,
             Federation::WRPFQatar => PointsSystem::Wilks,
             Federation::WRPFPortugal => PointsSystem::Wilks,
+            Federation::WRPFSerbia => PointsSystem::Wilks,
             Federation::WRPFSlovakia => PointsSystem::Wilks,
             Federation::WRPFSlovenia => PointsSystem::Wilks,
             Federation::WRPFSpain => PointsSystem::Wilks,

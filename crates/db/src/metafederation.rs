@@ -141,6 +141,8 @@ pub enum MetaFederation {
     AllMoldova,
     #[strum(to_string = "all-mongolia")]
     AllMongolia,
+    #[strum(to_string = "all-morocco")]
+    AllMorocco,
     #[strum(to_string = "all-nauru")]
     AllNauru,
     #[strum(to_string = "all-nepal")]
@@ -396,6 +398,10 @@ pub enum MetaFederation {
     /// FIPL, but with international results also.
     #[strum(to_string = "fipl")]
     FIPL,
+
+    /// FMPB, but with international results also.
+    #[strum(to_string = "fmpb")]
+    FMPB,
 
     /// FPP, but with international results also.
     #[strum(to_string = "fpp")]
@@ -685,6 +691,10 @@ pub enum MetaFederation {
     #[strum(to_string = "tpssf")]
     TPSSF,
 
+    /// TTPF, but with international results also.
+    #[strum(to_string = "ttpf")]
+    TTPF,
+
     /// UAEPL, but with international results also.
     #[strum(to_string = "uaepl")]
     UAEPL,
@@ -745,6 +755,11 @@ pub enum MetaFederation {
     /// WRPF including all affiliates, local and regional.
     #[strum(to_string = "wrpf-and-affiliates")]
     WRPFAndAffiliates,
+
+    /// WRPF-Latam including South American countries.
+    #[strum(to_string = "wrpf-latam")]
+    #[serde(rename = "WRPF-LATAM")]
+    WRPFLatam,
 
     /// WRPF-CAN, but only for Tested entries.
     #[strum(to_string = "wrpf-can-tested")]
@@ -891,6 +906,7 @@ impl MetaFederation {
             MetaFederation::AllMexico => is_from(Country::Mexico, entry, meet),
             MetaFederation::AllMoldova => is_from(Country::Moldova, entry, meet),
             MetaFederation::AllMongolia => is_from(Country::Mongolia, entry, meet),
+            MetaFederation::AllMorocco => is_from(Country::Morocco, entry, meet),
             MetaFederation::AllNauru => is_from(Country::Nauru, entry, meet),
             MetaFederation::AllNepal => is_from(Country::Nepal, entry, meet),
             MetaFederation::AllNetherlands => is_from(Country::Netherlands, entry, meet),
@@ -1042,7 +1058,7 @@ impl MetaFederation {
             MetaFederation::CyprusPF => affiliation!(meet, entry, CyprusPF, IPF, EPF),
             MetaFederation::DPL => affiliation!(meet, entry, DPL, IPL),
             MetaFederation::DSF => affiliation!(meet, entry, DSF, IPF, EPF, NordicPF),
-            MetaFederation::EgyptPF => affiliation!(meet, entry, EgyptPF, IPF, AfricanPF),
+            MetaFederation::EgyptPF => affiliation!(meet, entry, EgyptPF, IPF, AfricanPF, UAEPL, SSSC, KPC, QatarPL), //Egypt use gulf meets for Team and Records
             MetaFederation::EJTL => affiliation!(meet, entry, EJTL, IPF, EPF, NordicPF),
             MetaFederation::EPA => affiliation!(meet, entry, EPA, IPF, EPF, BP),
             MetaFederation::FALPO => affiliation!(meet, entry, FALPO, IPF, FESUPO, NAPF),
@@ -1073,6 +1089,7 @@ impl MetaFederation {
             }
             MetaFederation::FIPL => affiliation!(meet, entry, FIPL, IPF, EPF),
             MetaFederation::FPP => affiliation!(meet, entry, FPP, IPF, NAPF),
+            MetaFederation::FMPB => affiliation!(meet, entry, FMPB, AfricanPF, IPF),
             MetaFederation::FPPR => affiliation!(meet, entry, FPPR, IPF, NAPF),
             MetaFederation::FPR => affiliation!(meet, entry, FPR, IPF, EPF, AsianPF),
             MetaFederation::FRPL => affiliation!(meet, entry, FRPL, IPF, EPF),
@@ -1200,6 +1217,7 @@ impl MetaFederation {
             MetaFederation::TAAP => affiliation!(meet, entry, TAAP, IPF, AsianPF),
             MetaFederation::ThaiPF => affiliation!(meet, entry, ThaiPF, IPF, AsianPF),
             MetaFederation::TPSSF => affiliation!(meet, entry, TPSSF, IPF, EPF),
+            MetaFederation::TTPF => affiliation!(meet, entry, TTPF, IPF, NAPF, FESUPO, CommonwealthPF),
             MetaFederation::UAEPL => affiliation!(meet, entry, UAEPL, IPF, AsianPF, OceaniaPF),
             MetaFederation::UgandaPF => affiliation!(meet, entry, UgandaPF, WP),
             MetaFederation::UkrainePF => affiliation!(meet, entry, UkrainePF, IPF, EPF),
@@ -1245,6 +1263,18 @@ impl MetaFederation {
             MetaFederation::WRPFUSATested => {
                 entry.tested && MetaFederation::WRPFUSA.contains(entry, meets)
             }
+            MetaFederation::WRPFLatam => matches!(
+                meet.federation,
+                Federation::WRPFLatam
+                    | Federation::WRPFMEX
+                    | Federation::WRPFNIC
+                    | Federation::WRPFArgentina
+                    | Federation::WRPFBrazil
+                    | Federation::WRPFChile
+                    | Federation::WRPFColombia
+                    | Federation::WRPFEcuador
+                    | Federation::WRPFVenezuela
+            ),
             MetaFederation::WUAPCRO => {
                 (meet.federation == Federation::WUAPCRO || meet.federation == Federation::HPO)
                     && (entry.lifter_country.is_none()

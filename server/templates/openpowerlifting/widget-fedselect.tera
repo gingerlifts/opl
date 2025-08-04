@@ -9,6 +9,7 @@
   <option value="gpcaff" {% if selection.federation == "GPCAff" %}selected{% endif %}>GPC and affiliates</option>
   <option value="gpf" {% if selection.federation == "GPF" %}selected{% endif %}>GPF - Global Powerlifting Federation</option>
   <option value="ibsa" {% if selection.federation == "IBSA" %}selected{% endif %}>IBSA - International Blind Sports Association</option>
+  <option value="intdfpa" {% if selection.federation == "IntDFPA" %}selected{% endif %}>IntDFPA - International Drug Free Powerlifting Association</option>
   <option value="ipf" {% if selection.federation == "IPF" %}selected{% endif %}>IPF - International Powerlifting Federation</option>
   <option value="ipl" {% if selection.federation == "IPL" %}selected{% endif %}>IPL - International Powerlifting League</option>
   <option value="irp" {% if selection.federation == "IRP" %}selected{% endif %}>IRP - International RAW Powerlifting</option>
@@ -34,6 +35,7 @@
   <option value="nordicpf" {% if selection.federation == "NordicPF" %}selected{% endif %}>NordicPF - Nordic Powerlifting Federation [IPF]</option>
   <option value="oceaniapf" {% if selection.federation == "OceaniaPF" %}selected{% endif %}>OceaniaPF - Oceania Powerlifting Federation [WP]</option>
   <option value="orpf" {% if selection.federation == "ORPF" %}selected{% endif %}>ORPF - Oceania Regional Powerlifting Federation [IPF]</option>
+  <option value="wrpf-latam" {% if selection.federation == "WRPF-Latam" %}selected{% endif %}>WRPF-Latam [WRPF Latin America]</option>
 </optgroup>
 <optgroup label="{{strings.country.usa}}">
   <option value="all-usa" {% if selection.federation == "AllUSA" %}selected{% endif %}>{{strings.selectors.fed.all_usa}}</option>
@@ -75,7 +77,7 @@
   <option value="thspa" {% if selection.federation == "THSPA" %}selected{% endif %}>THSPA - Texas High School Powerlifting Assocation (Single-ply)</option>
   <option value="thswpa" {% if selection.federation == "THSWPA" %}selected{% endif %}>THSWPA - Texas High School Women's Powerlifting Assocation (Single-ply)</option>
   <option value="upa" {% if selection.federation == "UPA" %}selected{% endif %}>UPA - United Powerlifting Association</option>
-  <option value="usapl" {% if selection.federation == "USAPL" %}selected{% endif %}>USAPL - USA Powerlifting (2014+)</option>
+  <option value="usapl" {% if selection.federation == "USAPL" %}selected{% endif %}>USAPL - USA Powerlifting (2014+) [IntDFPA]</option>
   <option value="uspa" {% if selection.federation == "USPA" %}selected{% endif %}>USPA - United States Powerlifting Association [IPL]</option>
   <option value="uspa-tested" {% if selection.federation == "USPATested" %}selected{% endif %}>USPA Tested - United States Powerlifting Association Tested [IPL]</option>
   <option value="uspc" {% if selection.federation == "USPC" %}selected{% endif %}>USPC - United States Powerlifting Coalition</option>
@@ -230,6 +232,7 @@
 <optgroup label="{{strings.country.china}}">
   <option value="all-china" {% if selection.federation == "AllChina" %}selected{% endif %}>{{strings.selectors.fed.all_china}}</option>
   <option value="chinapa" {% if selection.federation == "ChinaPA" %}selected{% endif %}>ChinaPA - Chinese Powerlifting Association [GPA/IPO]</option>
+  <option value="chnpl" {% if selection.federation == "CHNPL" %}selected{% endif %}>CHNPL - CHN Powerlifting [IDFPA]</option>
   <option value="htpl" {% if selection.federation == "HTPL" %}selected{% endif %}>HTPL - Hantang Powerlifting</option>
   <option value="ipf-china" {% if selection.federation == "IPF-China" %}selected{% endif %}>IPF-China - IPF China</option>
   <option value="ipl-china" {% if selection.federation == "IPLChina" %}selected{% endif %}>IPL-China - IPL China</option>
@@ -446,8 +449,8 @@
 </optgroup>
 <optgroup label="{{strings.country.malaysia}}">
   <option value="all-malaysia" {% if selection.federation == "AllMalaysia" %}selected{% endif %}>{{strings.selectors.fed.all_malaysia}}</option>
-  <option value="mpa" {% if selection.federation == "MPA" %}selected{% endif %}>MAP - Malaysian Powerlifting Alliance [GPA]</option>
-  <option value="map" {% if selection.federation == "MAP" %}selected{% endif %}>MPA - Malaysian Association for Powerlifting [IPF]</option>
+  <option value="mpa" {% if selection.federation == "MPA" %}selected{% endif %}>MPA - Malaysian Powerlifting Alliance [GPA]</option>
+  <option value="map" {% if selection.federation == "MAP" %}selected{% endif %}>MAP - Malaysian Association for Powerlifting [IPF]</option>
 </optgroup>
 <optgroup label="{{strings.country.malta}}">
   <option value="maltapa" {% if selection.federation == "MaltaPA" %}selected{% endif %}>MaltaPA - Malta Powerlifting Association [IPF]</option>
@@ -467,6 +470,10 @@
 <optgroup label="{{strings.country.mongolia}}">
   <option value="all-mongolia" {% if selection.federation == "AllMongolia" %}selected{% endif %}>All Mongolian Lifters</option>
   <option value="mupf" {% if selection.federation == "MUPF" %}selected{% endif %}>MUPF - Mongolian United Powerlifting Federation [IPF]</option>
+</optgroup>
+<optgroup label="{{strings.country.morocco}}">
+  <option value="all-morocco" {% if selection.federation == "AllMorocco" %}selected{% endif %}>All Moroccan Lifters</option>
+  <option value="fmpb" {% if selection.federation == "FMPB" %}selected{% endif %}>FMPB - Moroccan Powerlifting Federation [IPF]</option>
 </optgroup>
 <optgroup label="{{strings.country.nauru}}">
   <option value="all-nauru" {% if selection.federation == "AllNauru" %}selected{% endif %}>{{strings.selectors.fed.all_nauru}}</option>
@@ -582,7 +589,7 @@
   <option value="all-serbia" {% if selection.federation == "AllSerbia" %}selected{% endif %}>{{strings.selectors.fed.all_serbia}}</option>
   <option value="plss" {% if selection.federation == "PLSS" %}selected{% endif %}>PLSS - Power Lifting Savez Srbije [IPF]</option>
   <option value="usps" {% if selection.federation == "USPS" %}selected{% endif %}>USPS - Ujedinjeni Srpski powerlifting savez [GPC]</option>
-  <option value="wrpf-srb" {% if selection.federation == "WRPF-SRB" %}selected{% endif %}>WRPF-SRB - WRPF Srbija - Republika Srpska</option>
+  <option value="wrpf-serbia" {% if selection.federation == "WRPF-Serbia" %}selected{% endif %}>WRPF Srbija - Republika Srpska</option>
 </optgroup>
 <optgroup label="{{strings.country.singapore}}">
   <option value="all-singapore" {% if selection.federation == "AllSingapore" %}selected{% endif %}>{{strings.selectors.fed.all_singapore}}</option>
@@ -640,6 +647,9 @@
 </optgroup>
 <optgroup label="{{strings.country.taiwan}}">
   <option value="all-taiwan" {% if selection.federation == "AllTaiwan" %}selected{% endif %}>{{strings.selectors.fed.all_taiwan}}</option>
+</optgroup>
+<optgroup label="{{strings.country.trinidadandtobago}}">
+  <option value="ttpf" {% if selection.federation == "TTPF" %}selected{% endif %}>TTPF - Trinidad and Tobago Powerlifting Federation [IPF]</option>
 </optgroup>
 <optgroup label="{{strings.country.thailand}}">
   <option value="all-thailand" {% if selection.federation == "AllThailand" %}selected{% endif %}>{{strings.selectors.fed.all_thailand}}</option>
