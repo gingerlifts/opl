@@ -759,6 +759,7 @@
     PA-2025-024 = ["ExemptWeightClassConsistency"]
     PA-2025-15 = ["ExemptWeightClassConsistency"]
     MA-2025-15 = ["ExemptWeightClassConsistency"]
+    PA-2025-14 = ["ExemptWeightClassConsistency"]
     
 
 
@@ -957,6 +958,8 @@
     MD-2025-04 = ["ExemptDivision"]
     TX-2025-20 = ["ExemptDivision"]
     WI-2025-09 = ["ExemptDivision"]
+    NS-2025-05C = ["ExemptDivision"]
+    NC-2025-03 = ["ExemptDivision"]
 
     
 
