@@ -261,6 +261,10 @@ pub enum Federation {
     #[strum(to_string = "ChinaPA", serialize = "chinapa")]
     ChinaPA,
 
+    /// CHN Powerlifting, a Chinese IDFPA affiliate, formerly USAPL-China.
+    #[strum(to_string = "CHNPL", serialize = "chnpl")]
+    CHNPL,
+
     /// Comite National de Force Athletique, old french IPF affiliate.
     #[strum(to_string = "CNFA", serialize = "cnfa")]
     CNFA,
@@ -1213,10 +1217,6 @@ pub enum Federation {
     #[strum(to_string = "RhinoPC", serialize = "rhinopc")]
     RhinoPC,
 
-    /// Unaffiliated meets held in the Taiwan.
-    #[strum(to_string = "Taiwan-UA", serialize = "taiwan-ua")]
-    TaiwanUA,
-
     /// Revolution Powerlifting Syndicate.
     #[strum(to_string = "RPS", serialize = "rps")]
     RPS,
@@ -1333,6 +1333,10 @@ pub enum Federation {
     #[strum(to_string = "TAAP", serialize = "taap")]
     TAAP,
 
+    /// Unaffiliated meets held in the Taiwan.
+    #[strum(to_string = "Taiwan-UA", serialize = "taiwan-ua")]
+    TaiwanUA,
+
     /// Ex-Thai IPF affiliate.
     #[strum(to_string = "ThaiPF", serialize = "thaipf")]
     ThaiPF,
@@ -1349,6 +1353,10 @@ pub enum Federation {
     /// the Turkish IPF affiliate.
     #[strum(to_string = "TPSSF", serialize = "tpssf")]
     TPSSF,
+
+    /// Trinidad and Tobago's IPF affiliate.
+    #[strum(to_string = "TTPF", serialize = "ttpf")]
+    TTPF,
 
     /// Unaffiliated meets held in Turkey.
     #[serde(rename = "Turkey-UA")]
@@ -2115,6 +2123,7 @@ impl Federation {
             Federation::CBLB => FULLY_TESTED,
             Federation::CBPL => false,
             Federation::ChinaPA => false,
+            Federation::CHNPL => FULLY_TESTED,
             Federation::CNFA => FULLY_TESTED,
             Federation::ColPF => FULLY_TESTED,
             Federation::CommonwealthPF => FULLY_TESTED,
@@ -2382,6 +2391,7 @@ impl Federation {
             Federation::THSPA => FULLY_TESTED,
             Federation::THSWPA => FULLY_TESTED,
             Federation::TPSSF => FULLY_TESTED,
+            Federation::TTPF => FULLY_TESTED,
             Federation::TurkeyUA => false,
             Federation::UAEPL => FULLY_TESTED,
             Federation::UAEUA => false,
@@ -2590,6 +2600,7 @@ impl Federation {
             Federation::CBLB => Some(Country::Brazil),
             Federation::CBPL => Some(Country::USA),
             Federation::ChinaPA => Some(Country::China),
+            Federation::CHNPL => Some(Country::China),
             Federation::CNFA => Some(Country::France),
             Federation::ColPF => Some(Country::Colombia),
             Federation::CommonwealthPF => None,
@@ -2843,6 +2854,7 @@ impl Federation {
             Federation::THSPA => Some(Country::USA),
             Federation::THSWPA => Some(Country::USA),
             Federation::TPSSF => Some(Country::Turkey),
+            Federation::TTPF => Some(Country::TrinidadAndTobago),
             Federation::TurkeyUA => Some(Country::Turkey),
             Federation::UAEPL => Some(Country::UAE),
             Federation::UAEUA => Some(Country::UAE),
@@ -3091,6 +3103,7 @@ impl Federation {
             Federation::CBLB => Some(Federation::IPF),
             Federation::CBPL => None,
             Federation::ChinaPA => Some(Federation::GPA),
+            Federation::CHNPL => Some(Federation::IDFPA),
             Federation::CNFA => Some(Federation::IPF),
             Federation::ColPF => Some(Federation::IPF),
             Federation::CommonwealthPF => Some(Federation::IPF),
@@ -3399,6 +3412,7 @@ impl Federation {
             Federation::THSPA => None,
             Federation::THSWPA => None,
             Federation::TPSSF => Some(Federation::IPF),
+            Federation::TTPF => Some(Federation::IPF),
             Federation::TurkeyUA => None,
             Federation::UAEPL => Some(Federation::IPF),
             Federation::UAEUA => None,
@@ -3686,6 +3700,7 @@ impl Federation {
             Federation::CBLB => Federation::ipf_rules_on(date),
             Federation::CBPL => PointsSystem::Wilks,
             Federation::ChinaPA => PointsSystem::Wilks,
+            Federation::CHNPL => PointsSystem::Dots,
             Federation::CNFA => Federation::ipf_rules_on(date),
             Federation::ColPF => Federation::ipf_rules_on(date),
             Federation::CommonwealthPF => Federation::ipf_rules_on(date),
@@ -3974,6 +3989,7 @@ impl Federation {
             Federation::THSPA => PointsSystem::Wilks,
             Federation::THSWPA => PointsSystem::Wilks,
             Federation::TPSSF => Federation::ipf_rules_on(date),
+            Federation::TTPF => Federation::ipf_rules_on(date),
             Federation::TurkeyUA => Federation::ipf_rules_on(date),
             Federation::UAEPL => Federation::ipf_rules_on(date),
             Federation::UAEUA => PointsSystem::Dots,
