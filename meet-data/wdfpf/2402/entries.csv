@@ -72,7 +72,7 @@ Alessio Scarano,M,S,Raw,19,,M-T3,140,-142.5,145,145,,,,,,,,,,,,145,1,75,73.6,Ita
 Massimiliano Viccari,M,S,Raw,18,,M-T3,132.5,140,142.5,142.5,,,,,,,,,,,,142.5,2,75,70.3,Italy
 Ivan Bodo,M,S,Raw,17,,M-T2,130,140,142.5,142.5,,,,,,,,,,,,142.5,3,75,74.1,Italy
 Robert Werner,M,S,Raw,51,,M-M3,-140,140,-145,140,,,,,,,,,,,,140,1,75,73.9,Germany
-Llio Polese,M,S,Raw,82,,M-M9,-82.5,82.5,87.5,87.5,90.5,,,,,,,,,,,87.5,1,75,72.9,Italy
+Ilio Polese,M,S,Raw,82,,M-M9,-82.5,82.5,87.5,87.5,90.5,,,,,,,,,,,87.5,1,75,72.9,Italy
 Cristian Busuioc,M,S,Raw,22,,M-JR,-225,225,233.5,233.5,,,,,,,,,,,,233.5,1,82.5,82.5,Moldova
 Roman Caisîn,M,S,Raw,16,,M-T2,180,190,202.5,202.5,,,,,,,,,,,,202.5,1,82.5,79.6,Moldova
 Grigori Gandrabura,M,S,Raw,15,,M-T1,160,175.5,-180,175.5,,,,,,,,,,,,175.5,1,82.5,75.6,Moldova
@@ -176,7 +176,7 @@ Dorin Nistor,M,B,Single-ply,14,,M-T1,,,,,,97.5,100,,100,,,,,,,100,1,100,91.8,Mol
 Alexandru Paşa,M,B,Single-ply,67,,M-M6,,,,,,170,-180,180,180,,,,,,,180,1,110,107,Moldova
 Dan Pedan,M,B,Single-ply,34,,M-SR,,,,,,177.5,,,177.5,,,,,,,177.5,2,110,107.9,Ireland
 Fabrizio Scorcioni,M,B,Single-ply,60,,M-M5,,,,,,150,160,168,168,,,,,,,168,1,110,103,Belgium
-Oscar Vlaeminck,M,B,Single-ply,67,,M-M6,,,,,,105,110,112.5,112.5,,,,,,,112.5,2,110,107.4,Belgium
+Oscar Vlaeminck,M,B,Single-ply,67,,M-M6,,,,,,225,230,231.5,231.5,,,,,,,231.5,2,110,107.4,Belgium
 Neil Thomas,M,B,Single-ply,52,,M-M3,,,,,,-250.5,250.5,,250.5,,,,,,,250.5,1,125,115.2,UK
 Marcel Gheldof,M,B,Single-ply,58,,M-M4,,,,,,-195,-195,197.5,197.5,,,,,,,197.5,1,125,116.2,Belgium
 Tony Chard,M,B,Single-ply,55,,M-M4,,,,,,-175,180,-190,180,,,,,,,180,2,125,123.4,France
@@ -218,7 +218,7 @@ Jurgen Luxem,M,B,Raw,53,,M-M3,,,,,,105,-110,-110,105,,,,,,,105,2,75,74.6,Germany
 Alessio Scarano,M,B,Raw,19,,M-T3,,,,,,-97.5,100,102.5,102.5,,,,,,,102.5,1,75,73.7,Italy
 Ralf Holland,M,B,Raw,61,,M-M5,,,,,,100,-105,-105,100,,,,,,,100,2,75,73.4,Germany
 Massimiliano Viccari,M,B,Raw,18,,M-T3,,,,,,97.5,-100,-100,97.5,,,,,,,97.5,2,75,70.5,Italy
-Llio Polese,M,B,Raw,82,,M-M9,,,,,,82.5,90,95,95,,,,,,,95,1,75,74,Italy
+Ilio Polese,M,B,Raw,82,,M-M9,,,,,,82.5,90,95,95,,,,,,,95,1,75,74,Italy
 Ivan Bodo,M,B,Raw,17,,M-T2,,,,,,87.5,-92.5,-92.5,87.5,,,,,,,87.5,2,75,74.6,Italy
 Heinrich Haft,M,B,Raw,80,,M-M9,,,,,,65,70,72.5,72.5,,,,,,,72.5,2,75,69.6,Germany
 Andrei Senchiv,M,B,Raw,35,,M-SR,,,,,,175,182.5,185,185,,,,,,,185,1,82.5,81.7,Moldova
@@ -292,7 +292,7 @@ Dan Pedan,M,B,Raw,34,,M-SR,,,,,,112.5,117.5,120,120,,,,,,,120,13,110,107.9,Irela
 Stefan Lauer,M,B,Raw,62,,M-M5,,,,,,100,110,-112.5,110,,,,,,,110,1,110,103.6,Germany
 Pierre Vallais,M,B,Raw,77,,M-M8,,,,,,97.5,102.5,105,105,,,,,,,105,1,110,102.5,France
 Corneliu Cosovan,M,B,Raw,14,,M-T1,,,,,,102.5,-105,-105,102.5,,,,,,,102.5,1,110,108.6,Moldova
-Oscar Vlaeminck,M,B,Raw,67,,M-M6,,,,,,225,230,231.5,231.5,,,,,,,231.5,2,110,107.4,Belgium
+Oscar Vlaeminck,M,B,Raw,67,,M-M6,,,,,,105,110,112.5,112.5,,,,,,,112.5,2,110,107.4,Belgium
 Akraman Saydoulayev,M,B,Raw,40,,M-M1,,,,,,187.5,200,-205,200,,,,,,,200,1,125,115.6,France
 Korbinian Ring,M,B,Raw,26,,M-SR,,,,,,175,187.5,192.2,192.2,,,,,,,192.2,2,125,124.1,Germany
 Dominik Fröhlich,M,B,Raw,30,,M-SR,,,,,,180,187.5,-192.5,187.5,,,,,,,187.5,3,125,124,Germany
@@ -341,7 +341,7 @@ Britt Zwiep,F,D,Raw,21,,F-JR,,,,,,,,,,,140,155,-160,155,,155,1,70,68.9,Netherlan
 Aurélie Bouniol,F,D,Raw,40,,F-M1,,,,,,,,,,,140,150,-155,150,,150,1,70,66.9,France
 Sophie Estel,F,D,Raw,58,,F-M4,,,,,,,,,,,135,142.5,-150.5,142.5,,142.5,1,70,69.9,France
 Cinzia Gambino,F,D,Raw,46,,F-M2,,,,,,,,,,,110,120,130,130,,130,1,70,64.5,Italy
-Lene Harkjaer-Thorgie,F,D,Raw,50,,F-M3,,,,,,,,,,,-130,130,-135,130,,130,1,70,69.7,UK
+Lene Harkjaer-Thorgrimsen,F,D,Raw,50,,F-M3,,,,,,,,,,,-130,130,-135,130,,130,1,70,69.7,UK
 Geneviève Aznar,F,D,Raw,63,,F-M5,,,,,,,,,,,110,117.5,125,125,127.5,125,1,70,66.4,France
 Manon Veronon,F,D,Raw,17,,F-T2,,,,,,,,,,,115,-125,125,125,,125,2,70,68.1,France
 Margie Reynolds,F,D,Raw,62,,F-M5,,,,,,,,,,,115,120,125,125,130,125,1,70,68.4,Ireland
@@ -368,7 +368,7 @@ Thibault Auguste,M,D,Raw,25,,M-SR,,,,,,,,,,,167.5,177.5,-182.5,177.5,,177.5,1,60
 Mihai Ostaci,M,D,Raw,16,,M-T2,,,,,,,,,,,170,-180,-180.5,170,,170,1,60,57.5,Moldova
 Ion Dobrea,M,D,Raw,19,,M-T3,,,,,,,,,,,150,170,-185,170,,170,1,60,59,Moldova
 Ivan Usturoi,M,D,Raw,14,,M-T1,,,,,,,,,,,150,162.5,167.5,167.5,170,167.5,1,60,59,Moldova
-Justin Kelly,M,D,Raw,50,,M-M3,,,,,,,,,,,150,160,-165,160,,160,1,60,59.3,UK
+Justin Kelly #1,M,D,Raw,50,,M-M3,,,,,,,,,,,150,160,-165,160,,160,1,60,59.3,UK
 Chiril Gavdiuc,M,D,Raw,15,,M-T1,,,,,,,,,,,-155,155,,155,,155,2,60,60,Moldova
 Victor-Daniel Calmic,M,D,Raw,17,,M-T2,,,,,,,,,,,170,182.5,-187.5,182.5,,182.5,1,67.5,62.3,Moldova
 Anthony Pauchard,M,D,Raw,25,,M-SR,,,,,,,,,,,170,180,-187.5,180,,180,2,67.5,67,France
@@ -393,7 +393,7 @@ Massimiano Viccari,M,D,Raw,18,,M-T3,,,,,,,,,,,165,175,-185,175,,175,3,75,75,Ital
 Mihai Gindea,M,D,Raw,17,,M-T2,,,,,,,,,,,165,172.5,-177.5,172.5,,172.5,2,75,74,Moldova
 Ivan Bodo,M,D,Raw,17,,M-T2,,,,,,,,,,,165,167.5,170,170,,170,3,75,74.8,Italy
 Patrick Tellier,M,D,Raw,68,,M-M6,,,,,,,,,,,130,140,150,150,,150,1,75,71.3,France
-Llo Polese,M,D,Raw,82,,M-M9,,,,,,,,,,,125,132.5,140,140,146,140,1,75,72.4,Italy
+Ilio Polese,M,D,Raw,82,,M-M9,,,,,,,,,,,125,132.5,140,140,146,140,1,75,72.4,Italy
 Brian Flatman,M,D,Raw,87,,M-M10,,,,,,,,,,,100,115,-120,115,,115,1,75,75,UK
 Dumitru Calmic,M,D,Raw,27,,M-SR,,,,,,,,,,,-180,,,,,,DQ,75,74.9,Moldova
 Francesco Lo Porto,M,D,Raw,43,,M-M1,,,,,,,,,,,270,283.5,-287.5,283.5,,283.5,1,82.5,80.7,Italy
@@ -403,7 +403,7 @@ Anis Mihoubi,M,D,Raw,20,,M-JR,,,,,,,,,,,210,220,230,230,,230,2,82.5,80.3,France
 Victor Ciobanu,M,D,Raw,43,,M-M1,,,,,,,,,,,210,220,-227.5,220,,220,1,82.5,81.7,Moldova
 Roman Caisîn,M,D,Raw,16,,M-T2,,,,,,,,,,,190,210,-230,210,,210,1,82.5,80.7,Moldova
 Tommaso Rubino,M,D,Raw,48,,M-M2,,,,,,,,,,,172.5,182.5,192.5,192.5,,192.5,1,82.5,80,Italy
-Michael Philips,M,D,Raw,69,,M-M6,,,,,,,,,,,162.5,175,182.5,182.5,,182.5,1,82.5,78.8,UK
+Michael Phillips,M,D,Raw,69,,M-M6,,,,,,,,,,,162.5,175,182.5,182.5,,182.5,1,82.5,78.8,UK
 Mihai Urabie,M,D,Raw,21,,M-JR,,,,,,,,,,,172.5,175,-180,175,,175,3,82.5,76.2,Germany
 Guy Holland,M,D,Raw,63,,M-M5,,,,,,,,,,,150,160,-170,160,,160,1,82.5,81.6,UK
 Henk Nijstad,M,D,Raw,66,,M-M6,,,,,,,,,,,140,-145,-145,140,,140,2,82.5,80.3,Netherlands
