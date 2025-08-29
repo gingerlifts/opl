@@ -51,7 +51,7 @@ DQ,Khushi #1,2004-03-11,DEL,72,64.8,-35,-35,-40,,,F,Sub-Juniors,B,Raw
 6,Rupali Kahal Singh,1999-06-19,MAH,52,51.6,42.5,47.5,-50,47.5,47.5,F,Juniors,B,Raw
 DQ,Sanjna Jat,1999-08-20,M P,52,47.2,-27.5,-27.5,-32.5,,,F,Juniors,B,Raw
 1,Dolly Saini,1998-01-24,DEL,57,56.8,60,67.5,72.5,72.5,72.5,F,Juniors,B,Raw
-2,Jyoti Singh,1997-01-01,U.P,57,57,57.5,62.5,-65,62.5,62.5,F,Juniors,B,Raw
+2,Jyoti Singh #1,1997-01-01,U.P,57,57,57.5,62.5,-65,62.5,62.5,F,Juniors,B,Raw
 3,Aditi Gupta,1996-06-25,KAR,57,55.8,55,60,-62.5,60,60,F,Juniors,B,Raw
 4,Anjani Bari,1998-06-19,JHA,57,55.2,50,55,-60,55,55,F,Juniors,B,Raw
 5,Yasmin Parveen,1998-06-11,W.B,57,55.3,47.5,50,-52.5,50,50,F,Juniors,B,Raw
@@ -221,7 +221,7 @@ DQ,Lastarly Sangma,1998-12-07,MEG,59,59,-90,-95,-95,,,M,Juniors,B,Raw
 6,Vithesh Vithesh,1996-03-12,KAR,66,64.4,100,107.5,-112.5,107.5,107.5,M,Juniors,B,Raw
 7,Deepak K,2000-01-13,U.P,66,64.4,95,-105,105,105,105,M,Juniors,B,Raw
 8,Mr Anish,1999-03-01,DEL,66,63.7,100,-107.5,-107.5,100,100,M,Juniors,B,Raw
-9,Harpal Singh,2000-02-12,PUN,66,62.4,85,90,95,95,95,M,Juniors,B,Raw
+9,Harpal Singh #2,2000-02-12,PUN,66,62.4,85,90,95,95,95,M,Juniors,B,Raw
 10,Abhijith J V,1996-09-15,KER,66,63.2,-90,95,-97.5,95,95,M,Juniors,B,Raw
 11,Jatin Rana,1997-11-27,CHN,66,65,95,-102.5,-102.5,95,95,M,Juniors,B,Raw
 12,Vishal P R,1999-01-09,KER,66,64,90,-95,-95,90,90,M,Juniors,B,Raw
@@ -462,7 +462,7 @@ DQ,Pragya Sharma,2005-07-23,RAJ,57,55.1,-50,-50,-60,,,F,Sub-Juniors,B,Single-ply
 4,Himanshi,1998-01-14,DEL,52,51.5,65,-75,75,75,75,F,Juniors,B,Single-ply
 5,Dhanashri Shelar,1996-02-19,MAH,52,50.9,50,57.5,-62.5,57.5,57.5,F,Juniors,B,Single-ply
 1,Aditi Gupta,1996-06-25,KAR,57,55.5,85,90,-95,90,90,F,Juniors,B,Single-ply
-2,Jyoti Singh,1997-01-01,U.P,57,56.9,-67.5,67.5,72.5,72.5,72.5,F,Juniors,B,Single-ply
+2,Jyoti Singh #1,1997-01-01,U.P,57,56.9,-67.5,67.5,72.5,72.5,72.5,F,Juniors,B,Single-ply
 3,Swathi. U.K,1997-03-27,KAR,57,56.9,60,70,-72.5,70,70,F,Juniors,B,Single-ply
 4,Ajnu Mali,2000-01-01,RAJ,57,56.9,65,-72.5,-72.5,65,65,F,Juniors,B,Single-ply
 5,Tutu Mandal,1999-05-25,ASA,57,57,65,-75,-75,65,65,F,Juniors,B,Single-ply
@@ -609,7 +609,7 @@ DQ,Ananth Sripad Bhat,1996-07-10,KAR,93,90.6,-175,-175,-177.5,,,M,Juniors,B,Sing
 DQ,Gaurav Ahlawat,1997-12-31,DEL,93,90.7,-155,-160,-172.5,,,M,Juniors,B,Single-ply
 DQ,Jogender Ram,2000-05-05,JHA,93,92.1,-167.5,-167.5,-167.5,,,M,Juniors,B,Single-ply
 1,Sandeep Kumar #7,1997-08-15,HAR,105,96.5,-180,-190,192.5,192.5,192.5,M,Juniors,B,Single-ply
-2,Sachin Yadav,1996-03-27,RAJ,105,102.7,180,-192.5,-192.5,180,180,M,Juniors,B,Single-ply
+2,Sachin Yadav #1,1996-03-27,RAJ,105,102.7,180,-192.5,-192.5,180,180,M,Juniors,B,Single-ply
 3,Ram Chouhan,1997-01-27,M P,105,99.9,155,165,172.5,172.5,172.5,M,Juniors,B,Single-ply
 4,Suraj P. Shet,1999-10-17,KAR,105,94.7,155,165,-172.5,165,165,M,Juniors,B,Single-ply
 5,Harshvardhan Khadre,1999-09-08,MAH,105,93.9,140,150,-165,150,150,M,Juniors,B,Single-ply
@@ -635,7 +635,7 @@ DQ,Inder Singh,1996-11-10,DEL,105,99.6,-195,-200,-202.5,,,M,Juniors,B,Single-ply
 2,Radhey Shayam Sen,1975-09-01,M P,74,73.1,120,125,130,130,130,M,Masters 1,B,Single-ply
 3,Rajesh Rana,1978-08-14,PUN,74,68.8,-115,117.5,125,125,125,M,Masters 1,B,Single-ply
 4,Hiralal Borasi,1978-07-24,M P,74,68.7,105,110,122.5,122.5,122.5,M,Masters 1,B,Single-ply
-5,Sunil Kumar,1975-10-20,DEL,74,73.1,115,120,-125,120,120,M,Masters 1,B,Single-ply
+5,Sunil Kumar #5,1975-10-20,DEL,74,73.1,115,120,-125,120,120,M,Masters 1,B,Single-ply
 6,Ashok Mate,1972-10-05,MAH,74,72.4,-115,115,-122.5,115,115,M,Masters 1,B,Single-ply
 7,Ghanshyan Singh Goyal,1974-10-17,RAJ,74,70.1,105,-110,-122.5,105,105,M,Masters 1,B,Single-ply
 1,Vincent P. Carlo,1972-01-26,KAR,83,81.5,-190,190,-197.5,190,190,M,Masters 1,B,Single-ply
@@ -785,7 +785,7 @@ DQ,Vikrant Singh,1989-10-27,J & K,74,74,-180,-180,-192.5,,,M,Open,B,Single-ply
 6,Vincent P. Carlo,1972-01-26,KAR,83,80.9,185,195,-202.5,195,195,M,Open,B,Single-ply
 7,Sunil Gujrati,1983-10-27,RAJ,83,79,175,-180,-185,175,175,M,Open,B,Single-ply
 8,Mahesh Chile,1986-01-14,OFSPB,83,82.4,140,,,140,140,M,Open,B,Single-ply
-9,Nikhil Sharma,1997-07-24,M P,83,80,-135,135,,135,135,M,Open,B,Single-ply
+9,Nikhil Sharma #2,1997-07-24,M P,83,80,-135,135,,135,135,M,Open,B,Single-ply
 1,Pradeep Kumar #4,1986-09-15,DEL,93,89.9,205,215,220,220,220,M,Open,B,Single-ply
 2,Nutan #1,1997-06-12,HAR,93,92.7,200,212.5,-217.5,212.5,212.5,M,Open,B,Single-ply
 3,Ranjan Kumar Singh,1988-01-01,JHA,93,91.8,195,-202.5,210,210,210,M,Open,B,Single-ply

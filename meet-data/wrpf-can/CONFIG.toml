@@ -16,6 +16,7 @@
     m3 = {name = "M3", min = 60, max = 69}
     m4 = {name = "M4", min = 70, max = 79}
     m5 = {name = "M5", min = 80, max = 89}
+    guest = {name = "Guest", min = 0, max = 999}
 
     # OpenLifter-style divisions.
     j8_9 = {name="J8-9", min=8, max=9}
@@ -33,6 +34,10 @@
     m65_69 = {name="M65-69", min=65, max=69}
     m70_74 = {name="M70-74", min=70, max=74}
     m75_79 = {name="M75-79", min=75, max=79}
+    m40_49 = {name="M40-49", min=40, max=49}
+    m50_59 = {name="M50-59", min=50, max=59}
+    m60_69 = {name="M60-69", min=60, max=69}
+    m70_79 = {name="M70-79", min=70, max=79}
     m80p = {name="M80+", min=80, max=999}
 
     # OpenLifter-style divisions, but tested.
@@ -51,6 +56,10 @@
     tm65_69 = {name="TM65-69", min=65, max=69, tested="Yes"}
     tm70_74 = {name="TM70-74", min=70, max=74, tested="Yes"}
     tm75_79 = {name="TM75-79", min=75, max=79, tested="Yes"}
+    tm40_49 = {name="TM40-49", min=40, max=49, tested="Yes"}
+    tm50_59 = {name="TM50-59", min=50, max=59, tested="Yes"}
+    tm60_69 = {name="TM60-69", min=60, max=69, tested="Yes"}
+    tm70_79 = {name="TM70-79", min=70, max=79, tested="Yes"}
     tm80p = {name="TM80+", min=80, max=999, tested="Yes"}
 
     # OpenLifter-style divisions, but tested as suffix.
@@ -64,12 +73,16 @@
     s35_39t = {name="S35-39T", min=35, max=39, tested="Yes"}
     m40_44t = {name="M40-44T", min=40, max=44, tested="Yes"}
     m45_49t = {name="M45-49T", min=45, max=49, tested="Yes"}
+    m40_49t = {name="M40-49T", min=40, max=49, tested="Yes"}
     m50_54t = {name="M50-54T", min=50, max=54, tested="Yes"}
     m55_59t = {name="M55-59T", min=55, max=59, tested="Yes"}
+    m50_59t = {name="M50-59T", min=50, max=59, tested="Yes"}
     m60_64t = {name="M60-64T", min=60, max=64, tested="Yes"}
     m65_69t = {name="M65-69T", min=65, max=69, tested="Yes"}
+    m60_69t = {name="M60-69T", min=60, max=69, tested="Yes"}
     m70_74t = {name="M70-74T", min=70, max=74, tested="Yes"}
     m75_79t = {name="M75-79T", min=75, max=79, tested="Yes"}
+    m70_79t = {name="M70-79T", min=70, max=79, tested="Yes"}
     m80pt = {name="M80+T", min=80, max=999, tested="Yes"}
 
     # Unofficial divisions that show up anyway.
@@ -100,3 +113,4 @@
     1901 = ["ExemptWeightClassConsistency"] # IPF Weight Classes for some reason
     1902 = ["ExemptWeightClassConsistency"] # Lifter missing WC
     2001 = ["ExemptDuplicates"] # Dual-sanctioned as gpc-can/2003.
+    2517 = ["ExemptWeightClassConsistency"] # Didn't use weightclasses.
