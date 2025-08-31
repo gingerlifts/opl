@@ -55,7 +55,7 @@ Type                                              Class
  BP      F      Open Women                        165      102                                         Beverly Anolin           California Single   May 5, 2024    Scottsdale, AZ
 
                                                                                PAGE 1 OF 4
-                                                                    WABDL PUSH-PULL NATIONALS
+                                                                   WABDL PUSH-PULL NATIONALS
                                                                          SCOTTSDALE, AZ
                                                                            MAY 5, 2024
                                                           Weight   Weight
@@ -112,7 +112,7 @@ Type                                              Class
  DL      M      Master Men 75-79                  148      125     275.5            SR       NR   WR   Dave Budlong                Oregon       Raw     May 5, 2024    Scottsdale, AZ
 
                                                                                PAGE 2 OF 4
-                                                           WABDL PUSH-PULL NATIONALS
+                                                          WABDL PUSH-PULL NATIONALS
                                                                 SCOTTSDALE, AZ
                                                                   MAY 5, 2024
                                                  Weight   Weight
@@ -169,7 +169,7 @@ Type                                     Class
  PP      M      Law-Fire Open Men        308              1063.4                              Gary Panttila            Arizona      Raw     May 5, 2024    Scottsdale, AZ
 
                                                                       PAGE 3 OF 4
-                                                                    WABDL PUSH-PULL NATIONALS
+                                                                 WABDL PUSH-PULL NATIONALS
                                                                          SCOTTSDALE, AZ
                                                                            MAY 5, 2024
                                                           Weight   Weight
@@ -218,4 +218,3 @@ Type                                              Class
 
 
                                                                               PAGE 4 OF 4
-
