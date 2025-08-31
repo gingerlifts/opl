@@ -1,6 +1,6 @@
 Name,Sex,Equipment,Country,Division,BodyweightKg,WeightClassKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,TotalKg,Place,BirthYear,Event
 Mehar Bhogal,M,Single-ply,Canada,Juniors,91.78,93,-220,220,-228,220,220,1,1996,B
-Andres Soto,M,Single-ply,Costa Rica,Juniors,91.2,93,150,-152.5,155,155,155,2,1998,B
+Andres Soto #1,M,Single-ply,Costa Rica,Juniors,91.2,93,150,-152.5,155,155,155,2,1998,B
 Robert King,M,Single-ply,Canada,Masters 1,81.8,83,130,137.5,-155,137.5,137.5,1,1974,B
 Carlos Manuel Campos Murillo,M,Single-ply,Costa Rica,Masters 1,137.18,120+,297.5,-317.5,-317.5,297.5,297.5,1,1979,B
 Adir Manzano,M,Single-ply,Mexico,Masters 1,90.7,93,190,200,215,215,215,1,1978,B
@@ -19,7 +19,7 @@ Carlos Manuel Campos Murillo,M,Single-ply,Costa Rica,Open,137.18,120+,297.5,-317
 Michael Fernández #1,M,Single-ply,Costa Rica,Open,117.64,120,230,240,250,250,250,1,1982,B
 Esteban Castro,M,Single-ply,Costa Rica,Open,82.3,83,150,155,-157.5,155,155,1,1987,B
 Hugo Velásquez,M,Single-ply,Costa Rica,Open,124,120+,135,155,170,170,170,2,1959,B
-Andres Soto,M,Single-ply,Costa Rica,Open,91.2,93,150,-152.5,155,155,155,4,1998,B
+Andres Soto #1,M,Single-ply,Costa Rica,Open,91.2,93,150,-152.5,155,155,155,4,1998,B
 Adir Manzano,M,Single-ply,Mexico,Open,90.7,93,190,200,215,215,215,2,1978,B
 Javier Armando Batista,M,Single-ply,Panama,Open,72.36,74,142.5,152.5,162.5,162.5,162.5,1,1991,B
 Edgar Vasquez,M,Single-ply,Panama,Open,71.26,74,130,145,-160,145,145,2,1994,B
@@ -94,7 +94,7 @@ Eimy Barquero,F,Raw,Costa Rica,Juniors,55.66,57,57.5,60,62.5,62.5,62.5,1,1998,B
 Mathyuri Adames,F,Raw,Panama,Juniors,53.44,57,-52.5,52.5,-60,52.5,52.5,2,2000,B
 Natalie Montoya,F,Raw,USA,Juniors,80.22,84,75,77.5,80,80,80,1,1999,B
 Brianna Mott,F,Raw,USA,Juniors,61.72,63,45,50,52.5,52.5,52.5,1,2001,B
-Tammy Walker,F,Raw,USA,Masters 2,83.64,84,115,123,-125,123,123,1,1968,B
+Tammy Walker #1,F,Raw,USA,Masters 2,83.64,84,115,123,-125,123,123,1,1968,B
 Cynthia Line,F,Raw,USA,Masters 2,70.1,72,72.5,-77.5,-77.5,72.5,72.5,1,1968,B
 Jacqueline Barone,F,Raw,USA,Masters 2,61.38,63,45,47.5,-50,47.5,47.5,1,1964,B
 Socorro Perez,F,Raw,Mexico,Masters 3,61.83,63,65,70,75,75,75,1,1959,B
@@ -110,7 +110,7 @@ Jessica Reyes,F,Raw,Mexico,Open,52,52,67.5,72.5,77.5,77.5,77.5,1,1983,B
 Socorro Perez,F,Raw,Mexico,Open,61.83,63,65,70,75,75,75,1,1959,B
 Vanessa Montenegro,F,Raw,Panama,Open,61.42,63,60,65,-70,65,65,2,1993,B
 Mathyuri Adames,F,Raw,Panama,Open,53.44,57,-52.5,52.5,-60,52.5,52.5,3,2000,B
-Tammy Walker,F,Raw,USA,Open,83.64,84,115,123,-125,123,123,1,1968,B
+Tammy Walker #1,F,Raw,USA,Open,83.64,84,115,123,-125,123,123,1,1968,B
 Lianna Yang,F,Raw,USA,Open,111.98,84+,107.5,115,-125,115,115,1,1994,B
 Rachel Klein,F,Raw,USA,Open,46.62,47,45,50,52.5,52.5,52.5,1,2002,B
 Natalie Montoya,F,Raw,USA,Open,80.22,84,75,77.5,80,80,80,2,1999,B

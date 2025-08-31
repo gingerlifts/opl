@@ -102,3 +102,6 @@
     3510 = ["ExemptLiftOrder"] # Allowed taking a 4th bench under a 3rd failed weight.
     3529 = ["ExemptDuplicates"] # Tested/Untested with 3530.
     3531 = ["ExemptDuplicates"] # Tested/Untested with 3532
+    3582 = ["ExemptDuplicates"] # Tested/Untested with 3583
+    3596 = ["ExemptDuplicates"] # Tested/Untested with 3602.
+    3635 = ["ExemptDuplicates"] # Tested/Untested with 3634.
