@@ -7,7 +7,7 @@ Place,Sex,WeightClassKg,BodyweightKg,Name,Team,Squat1Kg,Squat2Kg,Squat3Kg,Best3S
 1,F,84+,91,Oona Lyly-Kajan,OPT,85,95,107.5,107.5,45,52.5,-57.5,52.5,105,115,125,125,285,Open,Raw,1996,,SBD
 1,M,66,65.99,Eemeli Rytkönen,OPT,125,135,140,140,-105,110,-115,110,155,165,-175,165,415,Under 18,Raw,2009,,SBD
 1,M,74,70.05,Kari-Pekka Körkkö,OPT,125,135,-145,135,100,107.5,,107.5,165,-175,,165,407.5,Over 50,Raw,1969,,SBD
-DQ,M,83,25,Janne Kovaniemi,OPT,-25,,,,-25,,,,-25,,,,,Over 50,Raw,1974,,SBD
+DQ,M,83,,Janne Kovaniemi,OPT,-25,,,,-25,,,,-25,,,,,Over 50,Raw,1974,,SBD
 1,M,93,88.07,Saku Pekkarinen,OPT,170,185,192.5,192.5,120,-130,-130,120,180,192.5,-205,192.5,505,Under 18,Raw,2008,,SBD
 1,M,93,87.50,Ismo Alajärvi,OPT,200,217.5,220,220,117.5,125,130,130,230,250,260,260,610,Over 40,Raw,1980,,SBD
 2,M,93,90.33,Janne Virranmäki,OPT,150,160,165,165,107.5,112.5,117.5,117.5,205,215,225,225,507.5,Over 40,Raw,1980,,SBD
