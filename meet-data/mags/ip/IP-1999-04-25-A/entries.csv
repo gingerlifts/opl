@@ -11,7 +11,7 @@ WeightClassKg,Name,State,Country,BodyweightKg,Best3SquatKg,Best3BenchKg,Best3Dea
 67.5,Alan Taylor,SE,England,64,135,75,165,375,3,SBD,Junior,M,Single-ply,14-19.5
 75,Garry Bowman,YNE,England,74.5,230,150,230,610,1,SBD,Junior,M,Single-ply,14-19.5
 75,David Shephard,SE,England,72,200,70,190,460,2,SBD,Junior,M,Single-ply,14-19.5
-82.5,N. Baker,NW,England,81.2,205,110,235,550,1,SBD,Junior,M,Single-ply,14-19.5
+82.5,N. Baker #1,NW,England,81.2,205,110,235,550,1,SBD,Junior,M,Single-ply,14-19.5
 82.5,J. Orr #2,,N.Ireland,79.6,180,120,215,515,2,SBD,Junior,M,Single-ply,14-19.5
 82.5,R. Smith,EM,England,76,175,90,195,460,3,SBD,Junior,M,Single-ply,14-19.5
 82.5,C. Sheppard,WM,England,79.6,145,115,190,450,4,SBD,Junior,M,Single-ply,14-19.5
@@ -32,6 +32,6 @@ WeightClassKg,Name,State,Country,BodyweightKg,Best3SquatKg,Best3BenchKg,Best3Dea
 90,P. Newall,SM,England,86.7,240,120,250,610,3,SBD,U23,M,Single-ply,20.5-22.5
 90,Reagan Wilding,,Wales,86,210,135,250,595,4,SBD,U23,M,Single-ply,20.5-22.5
 100,Hammond Tarry,SM,England,96.1,205,150,245,600,1,SBD,U23,M,Single-ply,20.5-22.5
-100,P. Summers,NM,England,99.2,220,130,245,595,2,SBD,U23,M,Single-ply,20.5-22.5
+100,P. Summers #1,NM,England,99.2,220,130,245,595,2,SBD,U23,M,Single-ply,20.5-22.5
 125,David Woolcock,SM,England,114.8,280,200,265,745,1,SBD,U23,M,Single-ply,20.5-22.5
 125+,Andrew Thompson #1,YNE,England,148.6,335,212.5,325,872.5,1,SBD,U23,M,Single-ply,20.5-22.5

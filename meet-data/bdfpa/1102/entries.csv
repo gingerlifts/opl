@@ -1,8 +1,8 @@
 Equipment,Name,WeightClassKg,BodyweightKg,Division,Squat1Kg,Squat2Kg,Squat3Kg,Squat4Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Bench4Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Deadlift4Kg,Best3DeadliftKg,TotalKg,Sex,Event,Place
 Raw,Louise Fox,55.5,55,F-O,100,-105,-105,,100,,,,,,,,,,,100,F,S,1
-Raw,Gabbi Bennett,90,89,F-T2,112.5,117.5,122.5,,122.5,,,,,,,,,,,122.5,F,S,1
+Raw,Gabrielle Bennett,90,89,F-T2,112.5,117.5,122.5,,122.5,,,,,,,,,,,122.5,F,S,1
 Raw,Seb Madronal,75,73.01,M-O,150,162.5,-172.5,,162.5,,,,,,,,,,,162.5,M,S,2
-Raw,Tommy Meredith,75,68.07,M-M3,160,-170,170,-176,170,,,,,,,,,,,170,M,S,1
+Raw,Thomas Meredith,75,68.07,M-M3,160,-170,170,-176,170,,,,,,,,,,,170,M,S,1
 Raw,Mark Fleming,75,74.09,M-O,185,-210,-210,,185,,,,,,,,,,,185,M,S,1
 Raw,Graham Edwards,82.5,80.01,M-M3,160,-165,-165,,160,,,,,,,,,,,160,M,S,1
 Raw,Mark Hesketh,82.5,82.02,M-M2,-180,-180,180,,180,,,,,,,,,,,180,M,S,1
@@ -17,16 +17,16 @@ Raw,Pat Reeves,50.5,49.9,F-M6,,,,,,25,27.5,30,,30,,,,,,30,F,B,1
 Raw,Louise Fox,55.5,55,F-O,,,,,,70,-75,-75,,70,,,,,,70,F,B,1
 Raw,Nicola Elding,55.5,53.3,F-M1,,,,,,50,55,-60,,55,,,,,,55,F,B,1
 Raw,Holly Gore,63,62.5,F-O,,,,,,50,55,57.5,,57.5,,,,,,57.5,F,B,1
-Raw,Gabbi Bennett,90,89,F-T2,,,,,,57.5,-61,61,,61,,,,,,61,F,B,1
+Raw,Gabrielle Bennett,90,89,F-T2,,,,,,57.5,-61,61,,61,,,,,,61,F,B,1
 Raw,Michael Clark,67.5,65.07,M-T1,,,,,,80,85,-87.5,,85,,,,,,85,M,B,1
 Raw,Jon Gaffney,67.5,66.05,M-JR,,,,,,110,120,-125,,120,,,,,,120,M,B,1
 Raw,Adam Ison,75,72.09,M-O,,,,,,-105,-105,105,,105,,,,,,105,M,B,3
 Raw,Aled John,75,73.07,M-T2,,,,,,82.5,-87.5,-87.5,,82.5,,,,,,82.5,M,B,1
 Raw,Mark Fleming,75,74.09,M-O,,,,,,155,167.5,-173,,167.5,,,,,,167.5,M,B,1
 Raw,Michael Applegate,75,71.09,M-O,,,,,,115,-120,-120,,115,,,,,,115,M,B,2
-Raw,Ash Sinclair,82.5,80.06,M-M5,,,,,,120,130.5,-136.5,,130.5,,,,,,130.5,M,B,1
+Raw,Ashley Sinclair,82.5,80.06,M-M5,,,,,,120,130.5,-136.5,,130.5,,,,,,130.5,M,B,1
 Raw,Gren Elmore,82.5,78.08,M-M9,,,,,,65,70,-72.5,,70,,,,,,70,M,B,1
-Raw,Phil Tempest,82.5,79.04,M-O,,,,,,140,-147.5,147.5,,147.5,,,,,,147.5,M,B,3
+Raw,Phillip Tempest,82.5,79.04,M-O,,,,,,140,-147.5,147.5,,147.5,,,,,,147.5,M,B,3
 Raw,Peter Linnett,82.5,79,M-M2,,,,,,132.5,-137.5,137.5,,137.5,,,,,,137.5,M,B,1
 Raw,David Loebell,82.5,81.09,M-M1,,,,,,110,117.5,-125,,117.5,,,,,,117.5,M,B,1
 Raw,David Williams #2,82.5,82.03,M-M4,,,,,,120,,,,120,,,,,,120,M,B,1
@@ -61,7 +61,7 @@ Raw,Paul Merricks,145+,151.06,M-O,,,,,,210,225,230.5,-235,230.5,,,,,,230.5,M,B,1
 Single-ply,Holly Gore,63,62.05,F-O,,,,,,-65,65,70,,70,,,,,,70,F,B,1
 Single-ply,Jon Gaffney,67.5,66.05,M-JR,,,,,,120,,,,120,,,,,,120,M,B,1
 Single-ply,Dean Mikosz,75,74.04,M-M1,,,,,,150,-165,-165,,150,,,,,,150,M,B,1
-Single-ply,Phil Tempest,82.5,79.04,M-O,,,,,,160,171,-175,,171,,,,,,171,M,B,1
+Single-ply,Phillip Tempest,82.5,79.04,M-O,,,,,,160,171,-175,,171,,,,,,171,M,B,1
 Single-ply,David Williams #2,82.5,82.03,M-M4,,,,,,,,,,,,,,,,,M,B,DQ
 Single-ply,James Jeffries,100,93.06,M-M1,,,,,,222.5,245.5,-280,,245.5,,,,,,245.5,M,B,1
 Single-ply,Martin Flett,100,99.07,M-M4,,,,,,182.5,-192.5,-202.5,,182.5,,,,,,182.5,M,B,1
@@ -73,7 +73,7 @@ Raw,Louise Fox,55.5,55.01,F-O,,,,,,,,,,,147.5,157.5,-167.5,,157.5,157.5,F,D,1
 Raw,Nicola Elding,55.5,55.3,F-M1,,,,,,,,,,,90,105,-115,,105,105,F,D,1
 Raw,Ann Thomas,63,60.09,F-O,,,,,,,,,,,120,130,140,,140,140,F,D,1
 Raw,Jo Gaskin,70,67.3,F-M1,,,,,,,,,,,110,120,-125,,120,120,F,D,1
-Raw,Gabbi Bennett,90,88.09,F-T2,,,,,,,,,,,135,145,150,,150,150,F,D,1
+Raw,Gabrielle Bennett,90,88.09,F-T2,,,,,,,,,,,135,145,150,,150,150,F,D,1
 Raw,Mikey Sutton,56,55.06,M-T2,,,,,,,,,,,130,135,145,-150,145,145,M,D,1
 Raw,Jordan Buchanon,67.5,66.04,M-T2,,,,,,,,,,,190,200,210,215,210,210,M,D,1
 Raw,Toby Holway,67.5,63.7,M-T3,,,,,,,,,,,120,132.5,135,,135,135,M,D,1

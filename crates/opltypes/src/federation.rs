@@ -1402,6 +1402,11 @@ pub enum Federation {
     #[strum(to_string = "UkrainePO", serialize = "ukrainepo")]
     UkrainePO,
 
+    /// Unaffiliated meets held in UK.
+    #[serde(rename = "UK-UA")]
+    #[strum(to_string = "UK-UA", serialize = "uk-ua")]
+    UKUA,
+
     /// Unified Strength Alliance, short-lived NorthEastern MP fed.
     #[strum(to_string = "UnifiedSA", serialize = "unifiedsa")]
     UnifiedSA,
@@ -1933,6 +1938,11 @@ pub enum Federation {
     #[strum(to_string = "WRPF-NIC", serialize = "wrpf-nic")]
     WRPFNIC,
 
+    /// Peruvian WRPF affiliate.
+    #[serde(rename = "WRPF-Peru")]
+    #[strum(to_string = "WRPF-Peru", serialize = "wrpf-peru")]
+    WRPFPeru,
+
     /// Polish WRPF affiliate.
     #[serde(rename = "WRPF-POL")]
     #[strum(to_string = "WRPF-POL", serialize = "wrpf-pol")]
@@ -2401,6 +2411,7 @@ impl Federation {
             Federation::UKPU => false,
             Federation::UkrainePA => false,
             Federation::UkrainePO => false,
+            Federation::UKUA => false,
             Federation::UnifiedSA => false,
             Federation::UPA => false,
             Federation::UPC => false,
@@ -2516,6 +2527,7 @@ impl Federation {
             Federation::WRPFNIC => false,
             Federation::WRPFPOL => false,
             Federation::WRPFQatar => false,
+            Federation::WRPFPeru => false,
             Federation::WRPFPortugal => false,
             Federation::WRPFSerbia => false,
             Federation::WRPFSlovakia => false,
@@ -2869,6 +2881,7 @@ impl Federation {
             Federation::UPCGermany => Some(Country::Germany),
             Federation::UKPU => Some(Country::UK),
             Federation::UkrainePF => Some(Country::Ukraine),
+            Federation::UKUA => Some(Country::UK),
             Federation::UPL => Some(Country::Ukraine),
             Federation::URPF => Some(Country::Ukraine),
             Federation::USABA => Some(Country::USA),
@@ -2977,6 +2990,7 @@ impl Federation {
             Federation::WRPFLithuania => Some(Country::Lithuania),
             Federation::WRPFMEX => Some(Country::Mexico),
             Federation::WRPFNIC => Some(Country::Nicaragua),
+            Federation::WRPFPeru => Some(Country::Peru),
             Federation::WRPFPOL => Some(Country::Poland),
             Federation::WRPFQatar => Some(Country::Qatar),
             Federation::WRPFPortugal => Some(Country::Portugal),
@@ -3427,6 +3441,7 @@ impl Federation {
             Federation::UPCGermany => Some(Federation::UPC),
             Federation::UKPU => None,
             Federation::UkrainePF => Some(Federation::IPF),
+            Federation::UKUA => None,
             Federation::UPL => Some(Federation::IPL),
             Federation::URPF => Some(Federation::WRPF),
             Federation::USABA => Some(Federation::IBSA),
@@ -3557,6 +3572,7 @@ impl Federation {
             Federation::WRPFLithuania => Some(Federation::WRPF),
             Federation::WRPFMEX => Some(Federation::WRPF),
             Federation::WRPFNIC => Some(Federation::WRPF),
+            Federation::WRPFPeru => Some(Federation::WRPF),
             Federation::WRPFPOL => Some(Federation::WRPF),
             Federation::WRPFQatar => Some(Federation::WRPF),
             Federation::WRPFPortugal => Some(Federation::WRPF),
@@ -3998,6 +4014,7 @@ impl Federation {
             Federation::UgandaPF => Federation::wp_rules_on(date),
             Federation::UkrainePA => PointsSystem::Wilks,
             Federation::UkrainePO => PointsSystem::Wilks,
+            Federation::UKUA => PointsSystem::Wilks,
             Federation::UnifiedSA => PointsSystem::Wilks,
             Federation::UPA => PointsSystem::Wilks,
             Federation::UPC => PointsSystem::Wilks,
@@ -4133,6 +4150,7 @@ impl Federation {
             Federation::WRPFLithuania => PointsSystem::Wilks,
             Federation::WRPFMEX => PointsSystem::Wilks,
             Federation::WRPFNIC => PointsSystem::Wilks,
+            Federation::WRPFPeru => PointsSystem::Wilks,
             Federation::WRPFPOL => PointsSystem::Wilks,
             Federation::WRPFQatar => PointsSystem::Wilks,
             Federation::WRPFPortugal => PointsSystem::Wilks,
