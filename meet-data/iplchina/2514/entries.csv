@@ -1,6 +1,6 @@
 ﻿Place,Name,ChineseName,Sex,BirthDate,Age,Country,Equipment,Division,BodyweightKg,WeightClassKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Bench2Kg,Bench3Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Deadlift4Kg,Best3DeadliftKg,TotalKg,Event,Team
 1,,姚慧文,F,,33,China,Sleeves,Open,59,60,95,105,115,115,40,45,-47.5,45,95,105,110,,110,270,SBD,
-2,,张紫嫣,F,,28,China,Sleeves,,59,60,62.5,67.5,-72.5,67.5,30,-32.5,,30,82.5,90,97.5,,97.5,195,SBD,
+2,,张紫嫣,F,,28,China,Sleeves,Open,59,60,62.5,67.5,-72.5,67.5,30,-32.5,,30,82.5,90,97.5,,97.5,195,SBD,
 1,,周芳,F,,35,China,Sleeves,Open,63.25,67.5,70,80,-85,80,50,55,-57.5,55,95,102.5,107.5,,107.5,242.5,SBD,
 1,,李淑娟,F,,63,China,Sleeves,M60-64,47.2,48,,,,,,,,,75,85,92.5,,92.5,92.5,D,
 1,,杨君,F,,24,China,Sleeves,Open,51,52,,,,,,,,,80,90,100,,100,100,D,
