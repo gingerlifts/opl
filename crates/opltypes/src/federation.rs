@@ -3236,7 +3236,7 @@ impl Federation {
                 if date.year() >= 2022 {
                     Some(Federation::IPL)
                 } else {
-                    Some(Federation::WPU),
+                    Some(Federation::WPU)
                 }
             }            
             Federation::GRAWA => Some(Federation::IRP),
@@ -3818,7 +3818,14 @@ impl Federation {
             Federation::GPCCRO => PointsSystem::Glossbrenner,
             Federation::GPF => PointsSystem::Wilks,
             Federation::GPL => PointsSystem::Dots,
-            Federation::GPU => PointsSystem::Dots,
+            Federation::GPU => {            
+                // German IPL affiliate from 2022    
+                if date.year() >= 2022 {
+                    Federation::ipl_rules_on(date)
+                } else {
+                    PointsSystem::Wilks
+                }
+            }
             Federation::GRAWA => PointsSystem::Wilks,
             Federation::GSFBelarus => PointsSystem::Wilks,
             Federation::Hardcore => PointsSystem::Wilks,
