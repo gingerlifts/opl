@@ -135,7 +135,7 @@ Place,Sex,Name,BodyweightKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Ben
 7,M,Jakub Pietrzak,120.7,265,275,285,285,152.5,-160,160,160,275,-290,-290,275,720,125,SBD,Raw,,O,,
 8,M,Maksymilian Gnaciński,120.92,252.5,262.5,270,270,137.5,145,-150,145,275,285,295,295,710,125,SBD,Raw,,O,,
 9,M,Alexandru Dogotari,124.28,202.5,212.5,222.5,222.5,155,162.5,167.5,167.5,225,240,-247.5,240,630,125,SBD,Raw,,O,,
-1,M,Mariusz Marciniak,129.44,280,295,305,305,170,180,185,185,280,305,320,320,810,140,SBD,Raw,,O,,
+1,M,Mariusz Marciniak #1,129.44,280,295,305,305,170,180,185,185,280,305,320,320,810,140,SBD,Raw,,O,,
 2,M,Wojciech Jendrośka,130,235,250,-260,250,140,150,-160,150,270,285,-300,285,685,140,SBD,Raw,,O,,
 1,M,Jakub Bolanowski,147.34,315,335,345,345,205,215,-220,215,335,350,-360,350,910,140+,SBD,Raw,,O,,
 1,M,Marcin Boruchowski,73.16,225,232.5,-237.5,232.5,142.5,147.5,150,150,240,250,-267.5,250,632.5,75,SBD,Raw,,O,,
@@ -374,7 +374,7 @@ Place,Sex,Name,BodyweightKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Bench1Kg,Ben
 1,M,Jarosław Dąbrowski,110.5,,,,,,,,,-270,280,302.5,302.5,302.5,125,D,Raw,,M2 125,,
 1,M,Tibor Gejdoš,102.5,,,,,,,,,225,-252.5,-252.5,225,225,110,D,Raw,,M3 110,,
 1,F,Erika Molnár,68.04,,,,,95,105,-112.5,105,,,,,105,75,B,Unlimited,,M1,,1977-03-23
-1,F,Psorane Szaniszlo Szilvia,81.78,,,,,72.5,75,80,80,,,,,80,82.5,B,Unlimited,,M1,,1977-07-21
+1,F,Psóráné Szaniszló Szilvia,81.78,,,,,72.5,75,80,80,,,,,80,82.5,B,Unlimited,,M1,,1977-07-21
 1,M,Daniel Kowalczyk,99.58,,,,,330,-355,-355,330,,,,,330,100,B,Unlimited,,M1,,1977-12-24
 1,M,Jozef Harandza,116.04,,,,,-340,340,-365,340,,,,,340,125,B,Unlimited,,M1,,1982-05-20
 1,M,Péter Póhr,86,,,,,-220,-225,230,230,,,,,230,90,B,Unlimited,,M1,,1979-10-13

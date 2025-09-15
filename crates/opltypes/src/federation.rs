@@ -1402,6 +1402,11 @@ pub enum Federation {
     #[strum(to_string = "UkrainePO", serialize = "ukrainepo")]
     UkrainePO,
 
+    /// Unaffiliated meets held in UK.
+    #[serde(rename = "UK-UA")]
+    #[strum(to_string = "UK-UA", serialize = "uk-ua")]
+    UKUA,
+
     /// Unified Strength Alliance, short-lived NorthEastern MP fed.
     #[strum(to_string = "UnifiedSA", serialize = "unifiedsa")]
     UnifiedSA,
@@ -1562,6 +1567,11 @@ pub enum Federation {
     #[serde(rename = "WP-Niue")]
     #[strum(to_string = "WP-Niue", serialize = "wp-niue")]
     WPNiue,
+
+    /// World Powerlifting Sri Lanka
+    #[serde(rename = "WP-SL")]
+    #[strum(to_string = "WP-SL", serialize = "wp-sl")]
+    WPSL,
 
     /// WP-USA, the drug-tested half of the USPC.
     #[serde(rename = "WP-USA")]
@@ -1932,6 +1942,11 @@ pub enum Federation {
     #[serde(rename = "WRPF-NIC")]
     #[strum(to_string = "WRPF-NIC", serialize = "wrpf-nic")]
     WRPFNIC,
+
+    /// Peruvian WRPF affiliate.
+    #[serde(rename = "WRPF-Peru")]
+    #[strum(to_string = "WRPF-Peru", serialize = "wrpf-peru")]
+    WRPFPeru,
 
     /// Polish WRPF affiliate.
     #[serde(rename = "WRPF-POL")]
@@ -2401,6 +2416,7 @@ impl Federation {
             Federation::UKPU => false,
             Federation::UkrainePA => false,
             Federation::UkrainePO => false,
+            Federation::UKUA => false,
             Federation::UnifiedSA => false,
             Federation::UPA => false,
             Federation::UPC => false,
@@ -2438,6 +2454,7 @@ impl Federation {
             Federation::WPIndia => FULLY_TESTED,
             Federation::WPNauru => FULLY_TESTED,
             Federation::WPNiue => FULLY_TESTED,
+            Federation::WPSL => FULLY_TESTED,
             Federation::WPUSA => FULLY_TESTED,
             Federation::WPA => false,
             Federation::WPAGEO => false,
@@ -2516,6 +2533,7 @@ impl Federation {
             Federation::WRPFNIC => false,
             Federation::WRPFPOL => false,
             Federation::WRPFQatar => false,
+            Federation::WRPFPeru => false,
             Federation::WRPFPortugal => false,
             Federation::WRPFSerbia => false,
             Federation::WRPFSlovakia => false,
@@ -2869,6 +2887,7 @@ impl Federation {
             Federation::UPCGermany => Some(Country::Germany),
             Federation::UKPU => Some(Country::UK),
             Federation::UkrainePF => Some(Country::Ukraine),
+            Federation::UKUA => Some(Country::UK),
             Federation::UPL => Some(Country::Ukraine),
             Federation::URPF => Some(Country::Ukraine),
             Federation::USABA => Some(Country::USA),
@@ -2901,6 +2920,7 @@ impl Federation {
             Federation::WPIndia => Some(Country::India),
             Federation::WPNauru => Some(Country::Nauru),
             Federation::WPNiue => Some(Country::Niue),
+            Federation::WPSL => Some(Country::SriLanka),
             Federation::WPUSA => Some(Country::USA),
             Federation::WPA => None,
             Federation::WPAGEO => Some(Country::Georgia),
@@ -2977,6 +2997,7 @@ impl Federation {
             Federation::WRPFLithuania => Some(Country::Lithuania),
             Federation::WRPFMEX => Some(Country::Mexico),
             Federation::WRPFNIC => Some(Country::Nicaragua),
+            Federation::WRPFPeru => Some(Country::Peru),
             Federation::WRPFPOL => Some(Country::Poland),
             Federation::WRPFQatar => Some(Country::Qatar),
             Federation::WRPFPortugal => Some(Country::Portugal),
@@ -3210,7 +3231,14 @@ impl Federation {
             Federation::GPCCRO => Some(Federation::GPC),
             Federation::GPF => None,
             Federation::GPL => Some(Federation::IPL),
-            Federation::GPU => Some(Federation::WPU),
+            Federation::GPU => {
+                // German IPL affiliate from 2022
+                if date.year() >= 2022 {
+                    Some(Federation::IPL)
+                } else {
+                    Some(Federation::WPU)
+                }
+            }
             Federation::GRAWA => Some(Federation::IRP),
             Federation::GSFBelarus => None,
             Federation::Hardcore => None,
@@ -3427,6 +3455,7 @@ impl Federation {
             Federation::UPCGermany => Some(Federation::UPC),
             Federation::UKPU => None,
             Federation::UkrainePF => Some(Federation::IPF),
+            Federation::UKUA => None,
             Federation::UPL => Some(Federation::IPL),
             Federation::URPF => Some(Federation::WRPF),
             Federation::USABA => Some(Federation::IBSA),
@@ -3481,6 +3510,7 @@ impl Federation {
             Federation::WPIndia => Some(Federation::WP),
             Federation::WPNauru => Some(Federation::WP),
             Federation::WPNiue => Some(Federation::WP),
+            Federation::WPSL => Some(Federation::WP),
             Federation::WPUSA => Some(Federation::WP),
             Federation::WPA => None,
             Federation::WPAGEO => Some(Federation::WPA),
@@ -3557,6 +3587,7 @@ impl Federation {
             Federation::WRPFLithuania => Some(Federation::WRPF),
             Federation::WRPFMEX => Some(Federation::WRPF),
             Federation::WRPFNIC => Some(Federation::WRPF),
+            Federation::WRPFPeru => Some(Federation::WRPF),
             Federation::WRPFPOL => Some(Federation::WRPF),
             Federation::WRPFQatar => Some(Federation::WRPF),
             Federation::WRPFPortugal => Some(Federation::WRPF),
@@ -3787,7 +3818,14 @@ impl Federation {
             Federation::GPCCRO => PointsSystem::Glossbrenner,
             Federation::GPF => PointsSystem::Wilks,
             Federation::GPL => PointsSystem::Dots,
-            Federation::GPU => PointsSystem::Wilks,
+            Federation::GPU => {
+                // German IPL affiliate from 2022
+                if date.year() >= 2022 {
+                    Federation::ipl_rules_on(date)
+                } else {
+                    PointsSystem::Wilks
+                }
+            }
             Federation::GRAWA => PointsSystem::Wilks,
             Federation::GSFBelarus => PointsSystem::Wilks,
             Federation::Hardcore => PointsSystem::Wilks,
@@ -3998,6 +4036,7 @@ impl Federation {
             Federation::UgandaPF => Federation::wp_rules_on(date),
             Federation::UkrainePA => PointsSystem::Wilks,
             Federation::UkrainePO => PointsSystem::Wilks,
+            Federation::UKUA => PointsSystem::Wilks,
             Federation::UnifiedSA => PointsSystem::Wilks,
             Federation::UPA => PointsSystem::Wilks,
             Federation::UPC => PointsSystem::Wilks,
@@ -4051,6 +4090,7 @@ impl Federation {
             Federation::WPIndia => Federation::wp_rules_on(date),
             Federation::WPNauru => Federation::wp_rules_on(date),
             Federation::WPNiue => Federation::wp_rules_on(date),
+            Federation::WPSL => Federation::wp_rules_on(date),
             Federation::WPUSA => Federation::wp_rules_on(date),
             Federation::WPA => PointsSystem::Wilks,
             Federation::WPAGEO => PointsSystem::Wilks,
@@ -4133,6 +4173,7 @@ impl Federation {
             Federation::WRPFLithuania => PointsSystem::Wilks,
             Federation::WRPFMEX => PointsSystem::Wilks,
             Federation::WRPFNIC => PointsSystem::Wilks,
+            Federation::WRPFPeru => PointsSystem::Wilks,
             Federation::WRPFPOL => PointsSystem::Wilks,
             Federation::WRPFQatar => PointsSystem::Wilks,
             Federation::WRPFPortugal => PointsSystem::Wilks,

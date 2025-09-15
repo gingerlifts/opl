@@ -13,7 +13,7 @@ Place,Name,Sex,BirthDate,Age,Equipment,Division,BodyweightKg,WeightClassKg,Squat
 1,Phyllis McLouth,F,,58,Raw,F-M4,68.5,70,,,,82.5,,,,62.5,,,,115,260,SBD
 1,Carolyn Beck,F,,62,Raw,F-M5,66.6,70,,,,80,,,,55,,,,95,230,SBD
 1,Charlotte Penney,F,,29,Raw,F-O,78.5,80,,,,155,,,,85,,,,192.5,432.5,SBD
-1,Emma Campbell,F,,19,Raw,F-T3,74.9,80,,,,151,,,,77.5,,,,170,398.5,SBD
+1,Emma Campbell #2,F,,19,Raw,F-T3,74.9,80,,,,151,,,,77.5,,,,170,398.5,SBD
 1,Claire Stott-Barrett,F,,45,Raw,F-M2,89.7,90,,,,125,,,,75,,,,157.5,357.5,SBD
 1,Robin Rogan,F,,44,Raw,F-M1,89.8,90,,,,110,,,,55,,,,147.5,312.5,SBD
 1,Polly Thompson,F,,51,Raw,F-M3,105.8,110,,,,160,,,,67.5,,,,201,428.5,SBD
@@ -32,7 +32,7 @@ DQ,Rachel Mayes,F,,61,Raw,F-M5,135.1,110+,,,,,,,,60,,,,125,,SBD
 1,Phillipe Boudot,M,,67,Raw,M-M6,73.6,75,,,,135,,,,115,,,,160,410,SBD
 1,Rodney Seckman,M,,71,Raw,M-M7,73.6,75,,,,105,,,,97.5,,,,132.5,335,SBD
 2,Robert Herbst,M,,66,Raw,M-M6,72.9,75,,,,60,,,,60,,,,150,270,SBD
-1,Joshua Howell,M,,34,Raw,M-O,82.1,82.5,,,,205,,,,132.5,,,,225,562.5,SBD
+1,Joshua Howell #1,M,,34,Raw,M-O,82.1,82.5,,,,205,,,,132.5,,,,225,562.5,SBD
 2,Adam Hart,M,,27,Raw,M-O,78.3,82.5,,,,162.5,,,,135,,,,222.5,520,SBD
 1,Tobin Jones,M,,14,Raw,M-T1,80.6,82.5,,,,140,,,,102.5,,,,162.5,405,SBD
 1,David Vaughen,M,,70,Raw,M-M7,79.9,82.5,,,,120,,,,100,,,,155,375,SBD

@@ -71,7 +71,7 @@ Place,WeightClassKg,Name,Country,BirthDate,Age,Division,BodyweightKg,Best3SquatK
 2,110,Robert Mason,UK,,44,M-M1,108.4,210,165,250,625,SBD,M,Raw
 3,110,Ashley Cutter,UK,,20,M-JR,102.6,210,150,260,620,SBD,M,Raw
 1,110,Steven Lambert,UK,,58,M-M4,108.8,217.5,127.5,265,610,SBD,M,Raw
-1,110,Connor O'Donnell,UK,,15,M-T1,108.7,207.5,135,260,602.5,SBD,M,Raw
+1,110,Connor O'Donnell #1,UK,,15,M-T1,108.7,207.5,135,260,602.5,SBD,M,Raw
 4,110,Luke Young #1,UK,,20,M-JR,107.4,195,160,240,595,SBD,M,Raw
 5,110,Claudiu Chiper,UK,,29,M-O,106.2,200,147.5,222.5,570,SBD,M,Raw
 5,110,Alexander Hamilton,UK,,20,M-JR,101.4,230,110,220,560,SBD,M,Raw
@@ -122,13 +122,13 @@ G,53,Shinann Buckley O'Sullivan,Ireland,,28,F-O,52,72.5,50,107.5,230,SBD,F,Raw
 2,63,Dionne McIntyre Wilson,UK,,29,F-O,62,110,80,165,355,SBD,F,Raw
 3,63,Catherine Phipps,UK,,28,F-O,62.8,117.5,67.5,162.5,347.5,SBD,F,Raw
 4,63,Claire Hodgson,UK,,35,F-O,62.2,120,60,165,345,SBD,F,Raw
-5,63,Cheryl Mitchell,UK,,29,F-O,62.8,127.5,57.5,145,330,SBD,F,Raw
+5,63,Cheryl Mitchell #1,UK,,29,F-O,62.8,127.5,57.5,145,330,SBD,F,Raw
 6,63,Steph McLoughlin,UK,,29,F-O,62.2,115,65,140,320,SBD,F,Raw
 1,63,Victoria Rincon,UK,,23,F-JR,61.4,120,65,125,310,SBD,F,Raw
 7,63,Olivia Whinton,UK,,35,F-O,61.3,105,52.5,135,292.5,SBD,F,Raw
 8,63,Felicity Williams-Harris,UK,,36,F-O,61,95,62.5,115,272.5,SBD,F,Raw
 9,63,Chelsea Brown,UK,,31,F-O,62,105,50,105,260,SBD,F,Raw
-1,63,Suzan Walker,UK,,69,F-M6,60.8,75,50,110,235,SBD,F,Raw
+1,63,Susan Walker,UK,,69,F-M6,60.8,75,50,110,235,SBD,F,Raw
 1,63,Isabel Rodwell,UK,,19,F-T3,61.8,80,50,100,230,SBD,F,Raw
 2,63,Emma Ashfield,UK,,21,F-JR,59.9,85,40,102.5,227.5,SBD,F,Raw
 2,63,Evie Fleck,UK,,19,F-T3,62.2,67.5,32.5,105,205,SBD,F,Raw
