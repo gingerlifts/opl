@@ -48,7 +48,7 @@ def clean_meet_name(name: str, year: int) -> str:
     """
     Standardises meet name.
 
-    e.g. "2025 APA National Championships " → "National Championships"
+    e.g. "2025 APA National Championships " ??? "National Championships"
     """
     if not name:
         return ""
@@ -75,7 +75,7 @@ def clean_lifter_name(name: str) -> str:
     """
     Standardises lifter name.
 
-    e.g. "john  smith." → "John Smith"
+    e.g. "john  smith." ??? "John Smith"
     """
     if not name:
         return ""
@@ -94,7 +94,7 @@ def clean_equipment(equipment_str: str) -> str:
     """
     Standardises lifter equipment.
 
-    e.g. "equipped" → "Single-ply"
+    e.g. "equipped" ??? "Single-ply"
     """
     equipment_str = equipment_str.lower().replace(" ", "")
 
@@ -113,7 +113,7 @@ def clean_division(division_str: str) -> str:
     """
     Standardises lifter division.
 
-    e.g. "SUB JUNIOR WOMEN" → "Sub-Junior"
+    e.g. "SUB JUNIOR WOMEN" ??? "Sub-Junior"
     """
     if not division_str or not isinstance(division_str, str):
         return ""
@@ -170,7 +170,7 @@ def clean_weightclass(bw: str) -> str:
     """
     Standardises lifter weight class.
 
-    e.g. "U84 KG" → "84"
+    e.g. "U84 KG" ??? "84"
     """
     if not bw:
         return ""
