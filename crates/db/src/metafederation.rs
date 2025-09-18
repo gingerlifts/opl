@@ -482,6 +482,14 @@ pub enum MetaFederation {
     #[strum(to_string = "iplchina-tested")]
     IPLChinaTested,
 
+    /// IPL-Russia, plus IPL results for Russian lifters.
+    #[strum(to_string = "ipl-russia")]
+    IPLRussia,
+
+    /// IPL-Russia MetaFederation, but only for Tested entries.
+    #[strum(to_string = "iplrussia-tested")]
+    IPLRussiaTested,
+
     /// IranBBF, but with international results also.
     #[strum(to_string = "iranbbf")]
     IranBBF,

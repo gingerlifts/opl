@@ -786,6 +786,11 @@ pub enum Federation {
     #[strum(to_string = "IPL-China", serialize = "ipl-china")]
     IPLChina,
 
+    /// International Powerlifting League, Russia
+    #[serde(rename = "IPL-Russia")]
+    #[strum(to_string = "IPL-Russia", serialize = "ipl-russia")]
+    IPLRussia,
+
     /// International Powerlifting League, Italy
     #[serde(rename = "IPL-Italy")]
     #[strum(to_string = "IPL-Italy", serialize = "ipl-italy")]
@@ -2263,6 +2268,7 @@ impl Federation {
             Federation::IPFChina => FULLY_TESTED,
             Federation::IPL => false,
             Federation::IPLChina => false,
+            Federation::IPLRussia => false,
             Federation::IPLItaly => false,
             Federation::IPLNZ => false,
             Federation::IPLSpain => false,
@@ -2736,6 +2742,7 @@ impl Federation {
             Federation::IPFChina => Some(Country::China),
             Federation::IPL => None,
             Federation::IPLChina => Some(Country::China),
+            Federation::IPLRussia => Some(Country::China),
             Federation::IPLItaly => Some(Country::Italy),
             Federation::IPLNZ => Some(Country::NewZealand),
             Federation::IPLSpain => Some(Country::Spain),
@@ -3276,6 +3283,7 @@ impl Federation {
             Federation::IPFChina => Some(Federation::IPF),
             Federation::IPL => Some(Federation::IPL),
             Federation::IPLChina => Some(Federation::IPL),
+            Federation::IPLRussia => Some(Federation::IPL),
             Federation::IPLItaly => Some(Federation::IPL),
             Federation::IPLNZ => Some(Federation::IPL),
             Federation::IPLSpain => Some(Federation::IPL),
@@ -3856,6 +3864,7 @@ impl Federation {
             Federation::IPFChina => Federation::ipf_rules_on(date),
             Federation::IPL => Federation::ipl_rules_on(date),
             Federation::IPLChina => Federation::ipl_rules_on(date),
+            Federation::IPLRussia => Federation::ipl_rules_on(date),
             Federation::IPLItaly => Federation::ipl_rules_on(date),
             Federation::IPLNZ => Federation::ipl_rules_on(date),
             Federation::IPLSpain => Federation::ipl_rules_on(date),
