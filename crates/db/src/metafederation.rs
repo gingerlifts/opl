@@ -1166,6 +1166,11 @@ impl MetaFederation {
             MetaFederation::IPLChinaTested => {
                 entry.tested && MetaFederation::IPLChina.contains(entry, meets)
             }
+            MetaFederation::IPLRussia => affiliation!(meet, entry, IPLRussia, IPL),
+            MetaFederation::IPLRussiaTested => {
+                entry.tested && MetaFederation::IPLRussia.contains(entry, meets)
+            }
+            MetaFederation::IranBBF => affiliation!(meet, entry, IranBBF, IPF, AsianPF),
             MetaFederation::UKIPL => affiliation!(meet, entry, UKIPL, IPL),
             MetaFederation::UKIPLTested => {
                 entry.tested && MetaFederation::UKIPL.contains(entry, meets)
