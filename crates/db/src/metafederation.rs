@@ -482,6 +482,14 @@ pub enum MetaFederation {
     #[strum(to_string = "iplchina-tested")]
     IPLChinaTested,
 
+    /// IPL-Russia, plus IPL results for Russian lifters.
+    #[strum(to_string = "ipl-russia")]
+    IPLRussia,
+
+    /// IPL-Russia MetaFederation, but only for Tested entries.
+    #[strum(to_string = "iplrussia-tested")]
+    IPLRussiaTested,
+
     /// IranBBF, but with international results also.
     #[strum(to_string = "iranbbf")]
     IranBBF,
@@ -773,6 +781,11 @@ pub enum MetaFederation {
     #[strum(to_string = "wrpf-can-tested")]
     #[serde(rename = "WRPF-CAN-Tested")]
     WRPFCANTested,
+
+    /// WRPF-UK, but only for Tested entries.
+    #[strum(to_string = "wrpf-uk-tested")]
+    #[serde(rename = "WRPF-UK-Tested")]
+    WRPFUKTested,
 
     /// WRPF-USA.
     #[strum(to_string = "wrpf-usa")]
@@ -1153,6 +1166,11 @@ impl MetaFederation {
             MetaFederation::IPLChinaTested => {
                 entry.tested && MetaFederation::IPLChina.contains(entry, meets)
             }
+            MetaFederation::IPLRussia => affiliation!(meet, entry, IPLRussia, IPL),
+            MetaFederation::IPLRussiaTested => {
+                entry.tested && MetaFederation::IPLRussia.contains(entry, meets)
+            }
+            MetaFederation::IranBBF => affiliation!(meet, entry, IranBBF, IPF, AsianPF),
             MetaFederation::UKIPL => affiliation!(meet, entry, UKIPL, IPL),
             MetaFederation::UKIPLTested => {
                 entry.tested && MetaFederation::UKIPL.contains(entry, meets)
@@ -1268,6 +1286,7 @@ impl MetaFederation {
                 meet.federation.sanctioning_body(meet.date) == Some(Federation::WRPF)
             }
             MetaFederation::WRPFCANTested => meet.federation == Federation::WRPFCAN && entry.tested,
+            MetaFederation::WRPFUKTested => meet.federation == Federation::WRPFUK && entry.tested,
             MetaFederation::WRPFUSA => match meet.federation {
                 Federation::WRPF => match entry.lifter_country {
                     Some(Country::USA) => true,
