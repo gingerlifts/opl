@@ -6,11 +6,11 @@ Place,Name,BirthYear,BodyweightKg,Best3BenchKg,WeightClassKg,Sex,CyrillicName,Di
 3,Frenchko Vasyl Mykolayovych,1998,73.2,145,74,M,Френчко Василь Миколайович,Sub-Juniors,B,145,Single-ply
 4,Ripka Ostap Yuriyovych,1993,71.6,115,74,M,Ріпка Остап Юрійович,Juniors,B,115,Single-ply
 1,Vitaliy Shvarz,1991,82.4,185,83,M,Віталій Чорний,Open,B,185,Single-ply
-2,Mysnyk Pavlo Yaroslavovych #2,1995,82.0,180,83,M,Мисник Павло Ярославович,Juniors,B,180,Single-ply
+2,Mysnyk Pavlo Yaroslavovych,1995,82.0,180,83,M,Мисник Павло Ярославович,Juniors,B,180,Single-ply
 3,Gladkiy Viktor Yaroslavovych,1998,81.4,150,83,M,Гладкий Віктор Ярославович,Sub-Juniors,B,150,Single-ply
 4,Kovalchuk Dmytro Vasiliovych,2000,83.0,130,83,M,Ковальчук Дмитро Васільович,Sub-Juniors,B,130,Single-ply
 1,Maksymyak Stepan Vasiliovych,1986,87.6,230,93,M,Максимяк Степан Васільович,Open,B,230,Single-ply
-2,Vovk Volodymyr Igorovych #2,1994,87.0,220,93,M,Вовк Володимир Ігорович,Juniors,B,220,Single-ply
+2,Vovk Volodymyr Igorovych,1994,87.0,220,93,M,Вовк Володимир Ігорович,Juniors,B,220,Single-ply
 3,Bodnar Roman Olegovich,1984,93.0,200,93,M,Боднар Роман Олегович,Open,B,200,Single-ply
 1,Mazepa Roksolana Bohdanivna,1998,51.0,40,52,F,Мазепа Роксолана Богданівна,Sub-Juniors,B,40,Raw
 1,Chykalina Yuliya Mykhaylivna,1998,57.0,65,57,F,Чикаліна Юлія Михайлівна,Sub-Juniors,B,65,Raw
@@ -48,13 +48,13 @@ Place,Name,BirthYear,BodyweightKg,Best3BenchKg,WeightClassKg,Sex,CyrillicName,Di
 1,Vasilevych Roman Ivanovych,1997,64.5,95,66,M,Василевич Роман Іванович,Juniors,B,95,Raw
 1,Krasnytsia Oleh Serhiyovych,1995,70.0,95,74,M,Красниця Олег Сергійович,Juniors,B,95,Raw
 2,Kolych Oleksandr Mykhaylovych,1997,69.0,75,74,M,Колич Олександр Михайлович,Juniors,B,75,Raw
-1,Mysnyk Pavlo Yaroslavovych #1,1995,82.0,160,83,M,Мисник Павло Ярославович,Juniors,B,160,Raw
+1,Mysnyk Pavlo Yaroslavovych,1995,82.0,160,83,M,Мисник Павло Ярославович,Juniors,B,160,Raw
 2,Husak Dmytro Volodymyrovych,1995,82.0,150,83,M,Гусак Дмитро Володимирович,Juniors,B,150,Raw
 3,Hnidenko Ostap Ivanovych,1997,80.0,132.5,83,M,Гніденко Остап Іванович,Juniors,B,132.5,Raw
 4,Nikolin Roman Zenoviyovych,1994,76.0,127.5,83,M,Ніколін Роман Зеновійович,Juniors,B,127.5,Raw
 5,Khodak Yaroslav Yaroslavovych,1996,79.0,125,83,M,Ходак Ярослав Ярославович,Juniors,B,125,Raw
 6,Pashkovskiy Mykola Ruslanovych,1996,80.0,90,83,M,Пашковський Микола Русланович,Juniors,B,90,Raw
-1,Vovk Volodymyr Igorovych #1,1994,87.0,160,93,M,Вовк Володимир Ігорович,Juniors,B,160,Raw
+1,Vovk Volodymyr Igorovych,1994,87.0,160,93,M,Вовк Володимир Ігорович,Juniors,B,160,Raw
 2,Kukhar Petro Mykolayovych,1993,86.9,150,93,M,Кухар Петро Миколайович,Juniors,B,150,Raw
 3,Medvid Pavlo Orestovych,1995,87.0,147.5,93,M,Медвідь Павло Орестович,Juniors,B,147.5,Raw
 4,Seletskiy Ivan Vasiliovych,1994,92.0,147.5,93,M,Селецький Іван Васільович,Juniors,B,147.5,Raw
