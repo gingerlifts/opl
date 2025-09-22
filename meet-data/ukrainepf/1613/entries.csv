@@ -1,0 +1,82 @@
+Place,Name,BirthYear,BodyweightKg,Best3BenchKg,WeightClassKg,Sex,CyrillicName,Division,Event,TotalKg,Equipment
+1,Skop Mikhaylo Andriyovych,1997,59.0,105,59,M,Скоп Михайло Андрійович,Juniors,B,105,Single-ply
+1,Shchabel Roman Igorovych,1993,65.0,125,66,M,Щабель Роман Ігорович,Juniors,B,125,Single-ply
+1,Dakh Andriy Yaroslavovych,1996,74.0,182.5,74,M,Дах Андрій Ярославович,Juniors,B,182.5,Single-ply
+2,Manastyrskiy Andriy Stepanovych,1998,72.0,175,74,M,Манастирський Андрій Степанович,Sub-Juniors,B,175,Single-ply
+3,Frenchko Vasyl Mykolayovych,1998,73.2,145,74,M,Френчко Василь Миколайович,Sub-Juniors,B,145,Single-ply
+4,Ripka Ostap Yuriyovych,1993,71.6,115,74,M,Ріпка Остап Юрійович,Juniors,B,115,Single-ply
+1,Vitaliy Shvarz,1991,82.4,185,83,M,Віталій Чорний,Open,B,185,Single-ply
+2,Mysnyk Pavlo Yaroslavovych #2,1995,82.0,180,83,M,Мисник Павло Ярославович,Juniors,B,180,Single-ply
+3,Gladkiy Viktor Yaroslavovych,1998,81.4,150,83,M,Гладкий Віктор Ярославович,Sub-Juniors,B,150,Single-ply
+4,Kovalchuk Dmytro Vasiliovych,2000,83.0,130,83,M,Ковальчук Дмитро Васільович,Sub-Juniors,B,130,Single-ply
+1,Maksymyak Stepan Vasiliovych,1986,87.6,230,93,M,Максимяк Степан Васільович,Open,B,230,Single-ply
+2,Vovk Volodymyr Igorovych #2,1994,87.0,220,93,M,Вовк Володимир Ігорович,Juniors,B,220,Single-ply
+3,Bodnar Roman Olegovich,1984,93.0,200,93,M,Боднар Роман Олегович,Open,B,200,Single-ply
+1,Mazepa Roksolana Bohdanivna,1998,51.0,40,52,F,Мазепа Роксолана Богданівна,Sub-Juniors,B,40,Raw
+1,Chykalina Yuliya Mykhaylivna,1998,57.0,65,57,F,Чикаліна Юлія Михайлівна,Sub-Juniors,B,65,Raw
+2,Herych Nina Petrivna,1999,53.1,50,57,F,Герич Ніна Петрівна,Sub-Juniors,B,50,Raw
+3,Kravchenko Snizhana Mykolayivna,2000,55.9,35,57,F,Кравченко Сніжана Миколаївна,Sub-Juniors,B,35,Raw
+1,Skhab Andriy Mykolayovych,2000,45.9,35,53,M,Схаб Андрій Миколайович,Sub-Juniors,B,35,Raw
+1,Dzyuba Vitaliy Romanovych,2000,50.9,62.5,53,M,Дзюба Віталій Романович,Sub-Juniors,B,62.5,Raw
+1,Voynatel Yuriy Yuriyovych,1998,58.0,95,59,M,Войнател Юрій Юрійович,Sub-Juniors,B,95,Raw
+2,Kukhar Vasyl Yaroslavovych,1998,58.2,80,59,M,Кухар Василь Ярославович,Sub-Juniors,B,80,Raw
+3,Saprykin Maryan Yuriyovych,1998,57.9,75,59,M,Саприкін Мар'ян Юрійович,Sub-Juniors,B,75,Raw
+4,Korobiy Markiyan Andriyovych,1998,56.9,65,59,M,Коробій Маркіян Андрійович,Sub-Juniors,B,65,Raw
+1,Dub Igor Ivanovych,1998,60.8,97.5,66,M,Дуб Ігор Іванович,Sub-Juniors,B,97.5,Raw
+2,Shafer Yuriy Mykhaylovych,2000,65.2,80,66,M,Шафер Юрій Михайлович,Sub-Juniors,B,80,Raw
+3,Ilchyshyn Nazar Bohdanovych,1998,66.0,75,66,M,Ільчишин Назар Богданович,Sub-Juniors,B,75,Raw
+4,Prykhidko Vladyslav Olehovych,2000,61.0,70,66,M,Прихідько Владислав Олегович,Sub-Juniors,B,70,Raw
+5,Teodorovych Pavlo Mykhaylovych,2000,63.0,70,66,M,Теодорович Павло Михайлович,Sub-Juniors,B,70,Raw
+6,Myrosh Ruslan Yuriyovych,2001,63.0,65,66,M,Мирош Руслан Юрійович,Sub-Juniors,B,65,Raw
+1,Botsyurko Vitaliy Romanovych,1998,73.0,115,74,M,Боцюрко Віталій Романович,Sub-Juniors,B,115,Raw
+2,Nesterenko Viktor Anatoliyovych,2000,71.0,100,74,M,Нестеренко Віктор Анатолійович,Sub-Juniors,B,100,Raw
+3,Hnatyuk Andriy Konstantynovych,2000,74.0,92.5,74,M,Гнатюк Андрій Константинович,Sub-Juniors,B,92.5,Raw
+4,Kutsiy Ivan Pavlovych,1999,71.0,85,74,M,Куций Іван Павлович,Sub-Juniors,B,85,Raw
+5,Savka Vasyl Vasilyovych,1998,67.0,80,74,M,Савка Василь Васльович,Sub-Juniors,B,80,Raw
+6,Prots Yaroslav Vitaliyovych,2001,69.5,80,74,M,Проць Ярослав Віталійович,Sub-Juniors,B,80,Raw
+7,Shnayder Nazar Romanovych,2003,71.0,50,74,M,Шнайдер Назар Романович,Sub-Juniors,B,50,Raw
+1,Petriv Viktor Vasiliovych,1998,82.0,120,83,M,Петрів Віктор Васільович,Sub-Juniors,B,120,Raw
+2,Selnichek Dmytro Volodymyrovych,2000,76.0,80,83,M,Сельнічек Дмитро Володимирович,Sub-Juniors,B,80,Raw
+3,Orlyk Stanislav Ivanovych,1999,76.0,77.5,83,M,Орлик Станіслав Іванович,Sub-Juniors,B,77.5,Raw
+4,Rovenskiy Rostyslav Ivanovych,2001,75.6,75,83,M,Ровеньский Ростислав Іванович,Sub-Juniors,B,75,Raw
+5,Volchanskiy Vitaliy Volodymyrovych,2000,83.0,70,83,M,Волчанський Віталій Володимирович,Sub-Juniors,B,70,Raw
+1,Panko Nazar Mykhaylovych,2000,92.0,65,93,M,Панько Назар Михайлович,Sub-Juniors,B,65,Raw
+1,Kozak Dmytro Serhiyovych,1998,104.0,160,105,M,Козак Дмитро Сергійович,Sub-Juniors,B,160,Raw
+2,Logvin Viktor Volodymyrovych,1998,95.6,110,105,M,Логвін Віктор Володимирович,Sub-Juniors,B,110,Raw
+1,Detko Andriy Vitaliyovych,1999,135.8,87.5,120+,M,Детко Андрій Віталійович,Sub-Juniors,B,87.5,Raw
+1,Mykytiak Vasyl Yuliyanovych,1995,58.3,102.5,59,M,Микитяк Василь Юліанович,Juniors,B,102.5,Raw
+1,Vasilevych Roman Ivanovych,1997,64.5,95,66,M,Василевич Роман Іванович,Juniors,B,95,Raw
+1,Krasnytsia Oleh Serhiyovych,1995,70.0,95,74,M,Красниця Олег Сергійович,Juniors,B,95,Raw
+2,Kolych Oleksandr Mykhaylovych,1997,69.0,75,74,M,Колич Олександр Михайлович,Juniors,B,75,Raw
+1,Mysnyk Pavlo Yaroslavovych #1,1995,82.0,160,83,M,Мисник Павло Ярославович,Juniors,B,160,Raw
+2,Husak Dmytro Volodymyrovych,1995,82.0,150,83,M,Гусак Дмитро Володимирович,Juniors,B,150,Raw
+3,Hnidenko Ostap Ivanovych,1997,80.0,132.5,83,M,Гніденко Остап Іванович,Juniors,B,132.5,Raw
+4,Nikolin Roman Zenoviyovych,1994,76.0,127.5,83,M,Ніколін Роман Зеновійович,Juniors,B,127.5,Raw
+5,Khodak Yaroslav Yaroslavovych,1996,79.0,125,83,M,Ходак Ярослав Ярославович,Juniors,B,125,Raw
+6,Pashkovskiy Mykola Ruslanovych,1996,80.0,90,83,M,Пашковський Микола Русланович,Juniors,B,90,Raw
+1,Vovk Volodymyr Igorovych #1,1994,87.0,160,93,M,Вовк Володимир Ігорович,Juniors,B,160,Raw
+2,Kukhar Petro Mykolayovych,1993,86.9,150,93,M,Кухар Петро Миколайович,Juniors,B,150,Raw
+3,Medvid Pavlo Orestovych,1995,87.0,147.5,93,M,Медвідь Павло Орестович,Juniors,B,147.5,Raw
+4,Seletskiy Ivan Vasiliovych,1994,92.0,147.5,93,M,Селецький Іван Васільович,Juniors,B,147.5,Raw
+5,Banakh Igor Ivanovych,1994,90.0,145,93,M,Банах Ігор Іванович,Juniors,B,145,Raw
+6,Fedyshyn Oleksandr Oleksandrovych,1996,93.0,110,93,M,Федишин Олександр Олександрович,Juniors,B,110,Raw
+1,Kachmar Andriy Nazarovych,1995,101.5,170,105,M,Качмар Андрій Назарович,Juniors,B,170,Raw
+2,Rohozhynskiy Roman Volodymyrovych,1995,103.0,160,105,M,Рогожинський Роман Володимирович,Juniors,B,160,Raw
+1,Klosterykh Olena Volodymyrivna,1990,43.9,40,47,F,Клострейх Олена Володимирівна,Open,B,40,Raw
+1,Kashchak Maryana Yaroslavivna,1986,57.0,62.5,57,F,Кащак Маряна Ярославівна,Open,B,62.5,Raw
+1,Dopilka Oksana Viktorivna,1978,62.0,70,63,F,Допілка Оксана Вікторівна,Open,B,70,Raw
+1,Korchynskiy Ruslan Olehovych,1993,58.0,155,59,M,Корчинський Руслан Олегович,Juniors,B,155,Raw
+1,Chyruk Andriy Ivanovych,1984,64.0,115,66,M,Чирук Андрій Іванович,Open,B,115,Raw
+1,Khymyak Mykola Oleksandrovych,1985,73.8,157.5,74,M,Химяк Микола Олександрович,Open,B,157.5,Raw
+2,Pankiv Roman Stepanovych,1979,74.0,150,74,M,Паньків Роман Степанович,Open,B,150,Raw
+1,Savchak Oleh Mykolayovych,1986,83.0,170,83,M,Савчак Олег Миколайовіч,Open,B,170,Raw
+2,Hrynyak Nazar Romanovych,1977,83.0,155,83,M,Гриняк Назар Романович,Open,B,155,Raw
+1,Zamykhivskiy Volodymyr Yosypovych,1979,92.6,150,93,M,Замихівський Володимир Йосипович,Open,B,150,Raw
+1,Yaremchuk Igor Yevhenovych,1975,105.0,195,105,M,Яремчук Ігор Євгенович,Open,B,195,Raw
+2,Khorko Bohdan Yaroslavovych,1989,99.0,180,105,M,Хорко Богдан Ярославович,Open,B,180,Raw
+3,Voytiv Oleh Romanovych,1982,105.0,135,105,M,Войтів Олег Романович,Open,B,135,Raw
+1,Smuk Mykhaylo Mykhaylovych,1980,115.0,192.5,120,M,Смук Михайло Михайлович,Open,B,192.5,Raw
+2,Tsvirkun Oleksandr Petrovych,1983,118.0,160,120,M,Цвіркун Олександр Петрович,Open,B,160,Raw
+3,Kandziyuba Oleksandr Vitaliyovych,1991,106.6,150,120,M,Кандзюба Олександр Віталійович,Open,B,150,Raw
+1,Tynkalyuk Oleksiy Mykolayovych,1980,126.4,190,120+,M,Тинкалюк Олексій Миколайович,Open,B,190,Raw
+1,Chala Yaroslav Yuriyovych,1948,93.0,145,93,M,Чала Ярослав Юрійович,Masters 3,B,145,Raw

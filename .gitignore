@@ -11,6 +11,8 @@ book/book/
 # Avoid committing binary meet data files.
 /meet-data/**/*.pdf
 /meet-data/**/*.PDF
+*.pdf
+*.PDF
 /meet-data/**/*.xls
 /meet-data/**/*.XLS
 /meet-data/**/*.xlsx
@@ -48,6 +50,7 @@ install.Unix.sh
 *.swo
 *.~*
 .idea/
+.github/
 __pycache__
 npm-debug.log
 geckodriver.log
