@@ -44,6 +44,7 @@
 
     <table>
       <thead><tr>
+        <th>Actual name (and #?)</th>
         <th>{{strings.columns.place}}</th>
         <th>{{strings.columns.federation}}</th>
         <th>{{strings.columns.date}}</th>
@@ -72,6 +73,7 @@
       <tbody>
       {% for this in meet_results %}
         <tr{% if this.sanctioned == false %} class="unsanctioned"{% endif %}>
+          <td><input type="text" class="input-text" data-index="{{loop.index}}"></td>
           <td>{{this.place}}</td>
           <td>{{this.federation}}</td>
           <td>{{this.date}}</td>
@@ -109,5 +111,39 @@
       {% endfor %}
       </tbody>
     </table>
+
+    <button id="export-button">Export name changes</button>
+
   </div>
+
+  <script>
+    document.getElementById('export-button').addEventListener('click', function() {
+        var inputData = [];
+        var textInputs = document.querySelectorAll('.input-text');
+        
+        textInputs.forEach(function(input) {
+            if (input.value.trim() !== '') {
+                var row = input.closest('tr');
+                var oldLifterName = document.querySelector('h1 span').innerText;
+                var meetName = row.cells[5].innerText;
+                var meetDate = row.cells[3].innerText;
+                var rowData = {
+                    oldLifterName: oldLifterName,
+                    newLifterName: input.value,
+                    meetName: meetName,
+                    meetDate: meetDate
+                };
+                inputData.push(rowData);
+            }
+        });
+
+        var dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(inputData));
+        var downloadAnchorNode = document.createElement('a');
+        downloadAnchorNode.setAttribute("href", dataStr);
+        downloadAnchorNode.setAttribute("download", "disambiguation_data.json");
+        document.body.appendChild(downloadAnchorNode); // required for firefox
+        downloadAnchorNode.click();
+        downloadAnchorNode.remove();
+    });
+  </script>
 {% endblock body %}

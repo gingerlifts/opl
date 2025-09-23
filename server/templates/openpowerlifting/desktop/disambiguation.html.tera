@@ -11,13 +11,14 @@
 {% block body %}
   <div class="mixed-content">
 
-    <h1>Lifter Disambiguation</h1>
+    <h1>Lifter Disambiguation3</h1>
 
     {% for variant in variants %}
       <h2><a href="{{urlprefix | safe}}u/{{variant.lifter.username}}"><span class="{{variant.lifter.color}}">{{variant.localized_name}}</span> ({{variant.lifter_sex}}){% if variant.lifter.instagram %}<a href="https://instagram.com/{{variant.lifter.instagram}}/" class="instagram" rel="noopener" target="_blank"><i class="iglogo"></i></a>{% endif %}</a></h2>
 
       <table>
         <thead><tr>
+          <th>Actual name (and #?)</th>
           <th>{{strings.columns.place}}</th>
           <th>{{strings.columns.federation}}</th>
           <th>{{strings.columns.date}}</th>
@@ -37,6 +38,7 @@
         <tbody>
         {% for this in variant.meet_results %}
           <tr>
+            <td><input type="text" class="input-text" data-index="{{loop.index}}"></td>
             <td>{{this.place}}</td>
             <td>{{this.federation}}</td>
             <td>{{this.date}}</td>
@@ -57,5 +59,45 @@
         </tbody>
       </table>
     {% endfor %}
+    
+    <button id="export-button">Export name changes</button>
+
   </div>
+
+<script>
+    document.getElementById('export-button').addEventListener('click', function() {
+        var inputData = [];
+        var textInputs = document.querySelectorAll('.input-text');
+
+        textInputs.forEach(function(input) {
+            if (input.value.trim() !== '') {
+                var row = input.closest('tr');
+                var h2Element = input.closest('table').previousElementSibling;
+                while (h2Element && h2Element.tagName !== 'H2') {
+                    h2Element = h2Element.previousElementSibling;
+                }
+                var oldLifterName = h2Element.querySelector('span').innerText;
+
+                var meetName = row.cells[5].innerText;
+                var meetDate = row.cells[3].innerText;
+                var rowData = {
+                    oldLifterName: oldLifterName,
+                    newLifterName: input.value,
+                    meetName: meetName,
+                    meetDate: meetDate
+                };
+                inputData.push(rowData);
+            }
+        });
+
+        var dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(inputData));
+        var downloadAnchorNode = document.createElement('a');
+        downloadAnchorNode.setAttribute("href", dataStr);
+        downloadAnchorNode.setAttribute("download", "disambiguation_data.json");
+        document.body.appendChild(downloadAnchorNode);
+        downloadAnchorNode.click();
+        downloadAnchorNode.remove();
+    });
+</script>
+
 {% endblock body %}
