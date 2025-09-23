@@ -1,4 +1,4 @@
-Place,Name,Sex,Birth Date,Age,Country,Equipment,Division,BodyweightKg,WeightClassKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Squat4Kg,Bench1Kg,Bench2Kg,Bench3Kg,Bench4Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Deadlift4Kg,Best3DeadliftKg,TotalKg,Event,Team
+Place,Name,Sex,BirthDate,Age,Country,Equipment,Division,BodyweightKg,WeightClassKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Squat4Kg,Bench1Kg,Bench2Kg,Bench3Kg,Bench4Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Deadlift4Kg,Best3DeadliftKg,TotalKg,Event,Team
 1,Charlotte Evans,F,,30,GBR,Sleeves,Open,87.6,90,115,120,-130,120,,62.5,-70,-70,,62.5,120,135,142.5,150,142.5,325,SBD,Hells Bells Powerlifting
 1,Jenna Bennett,F,,46,GBR,Sleeves,M45-49,84.95,90,,,,,,,,,,,95,-105,105,,105,105,D,BPF Academy
 1,Nichola Cox,F,,45,GBR,Sleeves,M45-49,117.5,110,,,,,,,,,,,95,105,-112.5,,105,105,D,Bpf academy
