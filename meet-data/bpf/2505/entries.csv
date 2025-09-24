@@ -1,7 +1,7 @@
 Place,Name,Sex,BirthDate,Age,Country,Equipment,Division,BodyweightKg,WeightClassKg,Squat1Kg,Squat2Kg,Squat3Kg,Best3SquatKg,Squat4Kg,Bench1Kg,Bench2Kg,Bench3Kg,Bench4Kg,Best3BenchKg,Deadlift1Kg,Deadlift2Kg,Deadlift3Kg,Deadlift4Kg,Best3DeadliftKg,TotalKg,Event,Tested,Team
 1,Charlotte Evans,F,,30,UK,Sleeves,Open,87.6,90,115,120,-130,120,,62.5,-70,-70,,62.5,120,135,142.5,150,142.5,325,SBD,,Hells Bells Powerlifting
 1,Jenna Bennett,F,,46,UK,Sleeves,M45-49,84.95,90,,,,,,,,,,,95,-105,105,,105,105,D,,BPF Academy
-1,Nichola Cox,F,,45,UK,Sleeves,M45-49,117.5,125,,,,,,,,,,,95,105,-112.5,,105,105,D,,Bpf academy
+1,Nichola Cox,F,,45,UK,Sleeves,M45-49,117.5,110+,,,,,,,,,,,95,105,-112.5,,105,105,D,,Bpf academy
 1,Evelyn Hutchinson Collier,F,,16,UK,Sleeves,T16-17,56.4,60,,,,,,,,,,,55,65,80,,80,80,D,,BPF Academy
 NS,Andrew Ross,M,,41,UK,Sleeves,M40-44,,,,,,,,,,,,,,,,,,,SBD,,Hells Bells Powerlifting
 1,William Drysdale,M,,70,UK,Sleeves,M70-74,87.9,90,60,70,80,80,,80,90,-95,,90,120,130,140,,140,310,SBD,,BPF SCOTLAND
