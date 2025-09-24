@@ -562,16 +562,25 @@ fn make_tables_by_points<'db>(
 ) -> Vec<Table<'db>> {
     let meets = opldb.meets();
 
-    // Display at most one entry for each lifter.
+    // Group entries by lifter_id and adjusted equipment
     let groups = opldb
         .entries_for_meet(meet_id)
         .into_iter()
-        .group_by(|e| e.lifter_id);
+        .group_by(|e| {
+            let adjusted_equipment = match e.equipment {
+                Equipment::Wraps => Equipment::Raw,
+                other => other
+            };
+        (e.lifter_id, adjusted_equipment)
+    });
 
+    // Select the best entry (by Wilks score) for each group
     // FIXME: This should use the current PointsSystem, not Wilks.
     let mut entries: Vec<&opldb::Entry> = groups
         .into_iter()
-        .map(|(_key, group)| group.max_by_key(|x| x.wilks).unwrap())
+        .map(|((_lifter_id, _adjusted_equipment), group)| {
+            group.max_by_key(|x| x.wilks).unwrap()
+        })
         .collect();
 
     // The points system to be used for display.
