@@ -126,6 +126,9 @@ def parse_sheetname(s):
             assert not federation
             federation = 'GPC-RUS'
             tested = 'Yes'
+        elif word in ['upr']:
+            assert not federation
+            federation = 'UPR-RUS'
         elif word in ['wpa']:
             assert not federation
             federation = 'WPA-RUS'
