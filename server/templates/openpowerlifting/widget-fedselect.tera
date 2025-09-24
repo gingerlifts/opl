@@ -574,6 +574,7 @@
   <option value="fbpd" {% if selection.federation == "FBPD" %}selected{% endif %}>FBPD - Federation Bench Press Double Event</option>
   <option value="fpr" {% if selection.federation == "FPR" %}selected{% endif %}>FPR - Russian Powerlifting Federation [IPF]</option>
   <option value="gpc-rus" {% if selection.federation == "GPC-RUS" %}selected{% endif %}>GPC-RUS - GPC Russia [GPC]</option>
+  <option value="upr-rus" {% if selection.federation == "UPR-RUS" %}selected{% endif %}>UPR-RUS - UPR Russia [UPR]</option>
   <option value="nap" {% if selection.federation == "NAP" %}selected{% endif %}>NAP - National Association of Powerlifting [IPA]</option>
   <option value="rpu" {% if selection.federation == "RPU" %}selected{% endif %}>RPU - Russian Powerlifting Union</option>
   <option value="sct" {% if selection.federation == "SCT" %}selected{% endif %}>SCT - Super-Cup of Titans (Single-ply)</option>

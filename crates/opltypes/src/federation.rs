@@ -642,6 +642,11 @@ pub enum Federation {
     #[strum(to_string = "GPC-RUS", serialize = "gpc-rus")]
     GPCRUS,
 
+    /// Russian branch of the UPR.
+    #[serde(rename = "UPR-RUS")]
+    #[strum(to_string = "UPR-RUS", serialize = "upr-rus")]
+    UPRRUS,
+
     /// Croatian branch of the GPC. Successor to HPO.
     #[serde(rename = "GPC-CRO")]
     #[strum(to_string = "GPC-CRO", serialize = "gpc-cro")]
@@ -2228,6 +2233,7 @@ impl Federation {
             Federation::GPCUKR => false,
             Federation::GPCUSA => false,
             Federation::GPCRUS => false,
+            Federation::UPRRUS => false,
             Federation::GPCCRO => false,
             Federation::GPF => false,
             Federation::GPL => false,
@@ -2708,6 +2714,7 @@ impl Federation {
             Federation::GPCUKR => Some(Country::Ukraine),
             Federation::GPCUSA => Some(Country::USA),
             Federation::GPCRUS => Some(Country::Russia),
+            Federation::UPRRUS => Some(Country::Russia),
             Federation::GPCCRO => Some(Country::Croatia),
             Federation::GPF => None,
             Federation::GPL => Some(Country::Greece),
@@ -3235,6 +3242,7 @@ impl Federation {
             Federation::GPCUKR => Some(Federation::GPC),
             Federation::GPCUSA => Some(Federation::GPC),
             Federation::GPCRUS => Some(Federation::GPC),
+            Federation::UPRRUS => Some(Federation::UPR),
             Federation::GPCCRO => Some(Federation::GPC),
             Federation::GPF => None,
             Federation::GPL => Some(Federation::IPL),
@@ -3823,6 +3831,7 @@ impl Federation {
             Federation::GPCUKR => PointsSystem::Glossbrenner,
             Federation::GPCUSA => PointsSystem::Glossbrenner,
             Federation::GPCRUS => PointsSystem::Glossbrenner,
+            Federation::UPRRUS => PointsSystem::Glossbrenner,
             Federation::GPCCRO => PointsSystem::Glossbrenner,
             Federation::GPF => PointsSystem::Wilks,
             Federation::GPL => PointsSystem::Dots,
